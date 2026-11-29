@@ -17,5 +17,5 @@ class SearchTitleTests(unittest.TestCase):
                     self.assertIn('<title>'+title+' | ABREDA</title>',text,str(p))
                     self.assertRegex(text,r'<h1[^>]*>'+re.escape(title)+r'</h1>')
             home=(out/'index.html').read_text()
-            self.assertIn('<h3>파일명 일괄 변경기</h3>',home)
+            self.assertIn('<h3>'+escape(TITLES['bulk-file-renamer'][0])+'</h3>',home)
             self.assertNotIn('파일명 일괄 정리왕',home)

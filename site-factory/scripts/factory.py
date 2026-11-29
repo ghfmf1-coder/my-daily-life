@@ -35,7 +35,7 @@ class PageParser(HTMLParser):
         if tag == 'title':
             self.title = True
         if tag == 'meta' and attrs.get('name','').lower() == 'description' and attrs.get('content','').strip():
-            self.description = True
+            self.description = attrs['content'].strip()
         if tag == 'meta' and attrs.get('name','').lower() == 'viewport':
             self.viewport = True
         if tag in ('script', 'img', 'link'):
@@ -69,6 +69,11 @@ def read_site(slug: str, require_approval: bool = False) -> tuple[dict, Path]:
     for key in ('title','description'):
         if not isinstance(data.get(key),str) or len(data[key].strip()) < 3:
             raise SiteError(f'{slug}: {key} 필수')
+    if 'title_en' in data and (
+        not isinstance(data['title_en'],str) or len(data['title_en'].strip())<3
+        or re.search(r'[가-힣]',data['title_en'])
+    ):
+        raise SiteError(f'{slug}: title_en에는 실제 영어 도구 이름을 입력하세요.')
     measurement_id = data.get('ga4_measurement_id')
     if measurement_id is not None and (not isinstance(measurement_id, str) or not re.fullmatch(r'G-[A-Z0-9]{6,20}', measurement_id)):
         raise SiteError(f'{slug}: ga4_measurement_id must be a real G- measurement ID')
@@ -127,6 +132,11 @@ def validate_locale_pages(data: dict, public: Path) -> list[str]:
 
 def validate_site(slug: str, require_approval: bool = False) -> dict:
     data, site = read_site(slug, require_approval)
+    if data['approved'] and data.get('deploy_mode')=='hub_only' and data.get('title_en'):
+        manifest=json.loads((ROOT/'ops'/'visit-sites.json').read_text(encoding='utf-8'))
+        entries=[row for row in manifest['sites'] if row.get('siteId')==data['project']]
+        if len(entries)!=1 or entries[0].get('url')!='https://abreda.com/tools/'+slug+'/':
+            raise SiteError(f'{slug}: register the canonical visit source in ops/visit-sites.json')
     if data.get('blog_required') and data.get('approved'):
         blog_file=site/'blog.json'
         if not blog_file.is_file() or blog_file.is_symlink():
@@ -212,11 +222,13 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
     # people and crawlers; no thin keyword pages, hidden content or fake links.
     if slug == 'toolbox-hub':
         from marketing import build_packets
+        from hub_domains import canonical_pair
         items=build_packets()['sites']
         category_map={'my-daily-life':'routine','csv-merge-studio':'data',
                       'novel-planner':'writing','manuscript-lens':'writing','subtitle-sync-studio':'data'}
         def cards(language: str) -> str:
             blocks=[]
+            titles={}
             for site in items:
                 if site['slug'] == 'toolbox-hub':
                     continue
@@ -235,15 +247,20 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                 local_entry=EDITORIAL.get(site['slug']) if site['slug'] in NATIVE_ROOT_TOOLS else None
                 name=(local_entry[0] if language=='en' and local_entry else None) or localized_titles.get(site['slug'],{}).get(language) or info.get('title') or site['title']
                 from search_titles import name as search_name
-                name=search_name(site['slug'],language,name)
+                name=search_name(site['slug'],language,site.get('title_en') if language=='en' and site.get('title_en') else name)
                 # No raw slug or generic English title may leak into the Korean catalogue.
                 if language=='ko' and not re.search(r'[가-힣]',name):
                     continue
                 if language=='en' and re.search(r'[가-힣]',name):
                     continue
                 intro=(local_entry[1] if language=='en' and local_entry else None) or info.get('copy') or (site['description'] if language=='ko' else '')
-                if language=='en' and not info.get('title') and site['slug'] not in localized_titles and not local_entry:
+                if language=='en' and not (site.get('title_en') or info.get('title') or site['slug'] in localized_titles or local_entry):
                     continue  # Only allow explicitly translated English titles
+                title_key=' '.join(name.split()).casefold()
+                prior=titles.get(title_key)
+                if prior and (prior.get('title_en') or site.get('title_en')):
+                    raise SiteError(f"{language}: duplicate tool title for {prior['slug']} and {site['slug']}")
+                titles[title_key]=site
                 category=category_map.get(site['slug'],'other')
                 slug=site['slug'].lower()
                 if any(word in slug for word in ('csv','tsv','json','jsonl','table','column','row','data')):
@@ -258,10 +275,11 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                     'ko':{'routine':'일상·루틴','data':'데이터·파일','writing':'웹소설·글쓰기','other':'기타 도구'},
                     'en':{'routine':'Daily life','data':'Data & files','writing':'Writing','other':'Other tools'},
                 }[language][category]
-                # Only migrated tools use the unified domain; other tools keep their verified URLs.
-                unified_slugs={'csv-column-extractor','csv-empty-row-remover','jsonl-validator','srt-sdh-cleaner','vtt-cleaner'} | set(NATIVE_ROOT_TOOLS)
-                if site['slug'] in unified_slugs:
+                pair=canonical_pair(site['slug'])
+                if site['slug'] in {'csv-column-extractor','csv-empty-row-remover','jsonl-validator','srt-sdh-cleaner','vtt-cleaner'} or site['slug'] in NATIVE_ROOT_TOOLS:
                     target='https://abreda.com/'+('en/' if language=='en' else '')+'tools/'+site['slug']+'/'
+                elif pair and site.get('title_en'):
+                    target=pair[0 if language=='ko' else 1]
                 else:
                     target=site['url'].rstrip('/')+'/' if language=='ko' else site['url'].rstrip('/')+'/en/'
                 label='바로 사용하기 ↗' if language=='ko' else 'Open tool ↗'
@@ -335,7 +353,9 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                   'subtitle-sync-studio':('<rect x="19" y="27" width="122" height="73" rx="9" fill="#203d67"/><path d="m62 47 24 16-24 16z" fill="#fff"/><path d="M35 89h91" stroke="#92b1e6" stroke-width="3"/><circle cx="85" cy="89" r="6" fill="#f3c264"/><path d="M38 17v15M52 17v15M66 17v15" stroke="#e2a95b" stroke-width="3"/>'),
                   'vtt-cleaner':('<path d="M30 22h100v81H30z" rx="7" fill="#fff" stroke="#9277c8" stroke-width="3"/><rect x="42" y="35" width="76" height="25" rx="6" fill="#6246b9"/><text x="57" y="54" font-size="17" font-weight="bold" fill="#fff">VTT</text><path d="M46 75h67M46 88h43" stroke="#b6a3dc" stroke-width="4"/><path d="m112 88 9 8 13-17" stroke="#32bdad" stroke-width="5" fill="none"/>'),
                 }
-                if slug in artwork:
+                if site.get('title_en') and slug not in artwork:
+                    motif=''
+                elif slug in artwork:
                     motif=artwork[slug]
                 elif 'csv' in slug:
                     motif='<rect x="22" y="23" width="116" height="82" rx="10" fill="#fff" stroke="#76a7c7" stroke-width="3"/><path d="M22 45h116M22 67h116M60 23v82M99 23v82" stroke="#b3d3e8" stroke-width="3"/><circle cx="118" cy="83" r="13" fill="#e4a849"/>'
@@ -347,7 +367,7 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                     # Never silently reuse a generic checkmark for unrelated tools.
                     # An unillustrated site is a build error until unique artwork exists.
                     raise SiteError('toolbox-hub: missing unique card artwork for '+slug)
-                visual='<div class="tool-art" aria-hidden="true"><svg viewBox="0 0 160 124" role="presentation" focusable="false" xmlns="http://www.w3.org/2000/svg">'+motif+'</svg></div>'
+                visual='<div class="tool-art" aria-hidden="true"><svg viewBox="0 0 160 124" role="presentation" focusable="false" xmlns="http://www.w3.org/2000/svg">'+motif+'</svg></div>' if motif else ''
                 blocks.append(
                     '<article class="tool" data-category="'+escape(category,quote=True)+'" data-search="'+
                     escape(' '.join((name,site['title'],site['description'],intro,site['slug'])),quote=True)+'">'+
@@ -667,6 +687,7 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
     # AUTO_ADMIN_CATALOG: build a current, non-sensitive catalog for the manager.
     # New approved public sites appear automatically after the manager redeploys.
     if slug == 'toolbox-admin':
+        from hub_domains import canonical_pair
         catalog = []
         for other in site_list():
             if other in {'toolbox-admin', 'deployment-check'}:
@@ -674,11 +695,12 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
             site_config, _ = read_site(other)
             if not site_config.get('approved'):
                 continue
+            pair=canonical_pair(other) if site_config.get('deploy_mode')=='hub_only' else None
             catalog.append({
                 'slug': other,
                 'title': site_config['title'],
                 'description': site_config['description'],
-                'url': ('https://abreda.com/tools/'+other+'/' if other in NATIVE_ROOT_TOOLS else (site_config.get('canonical_url') or f"https://{site_config['project']}.pages.dev") + '/'),
+                'url': pair[0] if pair else ('https://abreda.com/tools/'+other+'/' if other in NATIVE_ROOT_TOOLS else (site_config.get('canonical_url') or f"https://{site_config['project']}.pages.dev") + '/'),
                 'repo': 'https://github.com/ghfmf1-coder/my-daily-life',
                 'category': '공개 도구',
                 'locales': site_config.get('locales', ['ko'])
