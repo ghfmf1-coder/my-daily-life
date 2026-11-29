@@ -68,7 +68,11 @@ def image_tag(post,lang,cls='',is_hero=False,photo=None):
     """Actual licensed photo selected and credited for this exact article."""
     photo=photo or photo_set(post,lang)[0]
     src=sized_url(photo['url'],1200 if is_hero else 720)
+    widths=(480,720,960,1200) if is_hero else (320,480,720)
+    srcset=', '.join(sized_url(photo['url'],w)+' '+str(w)+'w' for w in widths)
+    sizes='(max-width: 650px) 100vw, 1200px' if is_hero else ('(max-width: 650px) 100vw, 720px' if photo != photo_set(post,lang)[0] else '(max-width: 650px) 50vw, 360px')
     return ('<img'+(' class="'+cls+'"' if cls else '')+' src="'+E(src)+'" '
+            'srcset="'+E(srcset)+'" sizes="'+E(sizes)+'" '
             'alt="'+E(photo['alt'][lang])+'" '
             'width="1200" height="675" decoding="async"'
             +(' fetchpriority="high"' if is_hero else ' loading="lazy"')+'>')
@@ -112,7 +116,7 @@ def mast(lang):
     return '<header class="mast"><div class="wrap mast-in"><a class="brand" href="'+('/' if ko else '/en/')+'">'+label(lang,'아브레다','ABREDA')+'<small>THE PRACTICAL WEB</small></a><nav class="nav" aria-label="'+label(lang,'사이트 메뉴','Site menu')+'"><a href="'+href(lang)+'" aria-current="page">'+label(lang,'매거진','Magazine')+'</a><a href="'+('/' if ko else '/en/')+'">'+label(lang,'무료 도구','Free tools')+'</a><a class="switch" href="'+href('en' if ko else 'ko')+'" hreflang="'+('en' if ko else 'ko')+'">'+label(lang,'English','한국어')+'</a></nav></div></header>'
 def foot(lang):
     root='/en/' if lang=='en' else '/'
-    return '<footer class="wrap footer">© ABREDA · <a href="'+root+'privacy">'+label(lang,'개인정보처리방침','Privacy policy')+'</a> · <a href="'+root+'contact">'+label(lang,'문의','Contact')+'</a> · <a href="'+href(lang)+'">'+label(lang,'전체 글','All articles')+'</a></footer>'
+    return '<footer class="wrap footer">© ABREDA · <a href="'+root+'privacy">'+label(lang,'개인정보처리방침','Privacy policy')+'</a> · <a href="'+root+'contact/">'+label(lang,'문의','Contact')+'</a> · <a href="'+href(lang)+'">'+label(lang,'전체 글','All articles')+'</a></footer>'
 def tile(p,lang):
     d=p[lang];link=href(lang,p['slug'])
     return ('<article class="tile" data-category="'+E(p['media']['category'])+'" data-search="'+E(d['title']+' '+d['description'])+'">'
