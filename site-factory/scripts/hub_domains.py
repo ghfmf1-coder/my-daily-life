@@ -6,6 +6,7 @@ Old projects retain their application and use canonical links to the same conten
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from html import escape, unescape
+from search_titles import patch_page
 import json,re,shutil,tempfile
 ROOT=Path(__file__).resolve().parents[2]
 def manual_hub_routes(sites_root):
@@ -77,14 +78,16 @@ def mount_html(text,row,language,config):
     return text.replace('</head>',tags+'</head>',1)
 
 def integrate(out,config):
-    from factory import prepare
+    from factory import PageParser, prepare
     from bilingual_en import generate_work
     for row in ROUTES:
         slug=row['slug']
         with tempfile.TemporaryDirectory() as tmp:
             source=Path(tmp)/'public'
-            if row['source']=='factory':prepare(slug,source)
+            if row['source']=='factory':
+                site_config,_=prepare(slug,source)
             else:
+                site_config={}
                 shutil.copytree(ROOT/'work-sites'/slug/'public',source)
                 generate_work(slug,public_root=source)
             ko=out/'tools'/slug;en=out/'en/tools'/slug
@@ -93,7 +96,19 @@ def integrate(out,config):
             shutil.copytree(source,ko,ignore=shutil.ignore_patterns("*.html", "robots.txt", "sitemap.xml"));en.mkdir(parents=True)
             for language,target in [('ko',ko),('en',en)]:
                 original=source/('index.html' if language=='ko' else 'en/index.html')
-                (target/'index.html').write_text(mount_html(original.read_text(),row,language,config))
+                text=mount_html(original.read_text(),row,language,config)
+                if site_config.get('title_en'):
+                    title=site_config['title_en' if language=='en' else 'title']
+                    text=patch_page(text,slug,language,title)
+                    if not re.search(r'"@type"\s*:\s*"(?:Web|Software)Application"',text):
+                        parser=PageParser()
+                        parser.feed(text)
+                        schema={'@context':'https://schema.org','@type':'WebApplication',
+                                'name':title,'description':parser.description,'inLanguage':language,
+                                'url':row[language+'_url'],'operatingSystem':'Any'}
+                        payload=json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')
+                        text=text.replace('</head>','<script type="application/ld+json">'+payload+'</script></head>',1)
+                (target/'index.html').write_text(text)
     # Update catalogues, blog tool links, JSON-LD and published navigation together.
     for path in out.rglob('*'):
         if path.is_file() and path.suffix in ('.html','.xml','.json'):

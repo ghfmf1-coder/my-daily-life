@@ -30,6 +30,7 @@ def build_packets():
     packets=[]
     all_slugs=["my-daily-life"]+[s for s in site_list() if s not in ("toolbox-admin","deployment-check","toolbox-hub")]
     for slug in all_slugs:
+        title_en=None
         if slug=="my-daily-life":
             url="https://my-daily-life.pages.dev/"
             guid_base=url
@@ -41,7 +42,7 @@ def build_packets():
             if not info["approved"]:continue
             url=(info.get("canonical_url") or f"https://{info['project']}.pages.dev")+"/"
             guid_base=f"https://{info['project']}.pages.dev/"
-            title=info["title"];description=info["description"]
+            title=info["title"];description=info["description"];title_en=info.get("title_en")
             langs=info.get("locales",["ko"])
         copy=briefs.get(slug,{})
         from search_titles import name
@@ -56,6 +57,7 @@ def build_packets():
                              for lang in langs} for channel in selected}
         packets.append({
            "slug":slug,"title":title,"description":description,"url":url,"guid_base":guid_base,
+           **({"title_en":title_en} if title_en else {}),
            "langs":langs,"status":"draft-ready" if verified_copy else "needs-editorial-review",
            "copy":{lang:copy[lang] for lang in langs} if verified_copy else {},
            "recommendedChannels":selected,"shareLinks":sharelinks

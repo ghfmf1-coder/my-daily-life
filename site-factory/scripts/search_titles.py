@@ -367,8 +367,8 @@ TITLES = {
 def name(slug,lang,default=None):
     return TITLES[slug][0 if lang=='ko' else 1] if slug in TITLES else default
 
-def patch_page(html,slug,lang):
-    title=name(slug,lang)
+def patch_page(html,slug,lang,default=None):
+    title=name(slug,lang,default)
     if not title:return html
     label=escape(title)
     full=label+' | ABREDA'

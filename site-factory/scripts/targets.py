@@ -34,7 +34,7 @@ else:
         all(n in blog_release_paths or n.startswith('site-factory/content/blog/') or n=='site-factory/content/blog-media.json' or
             n.startswith('site-factory/sites/toolbox-hub/public/') or
             n.startswith('site-factory/tests/test_blog_articles.py') or
-            n.startswith('site-factory/tests/blog-browser.mjs') for n in changed)
+            n.startswith('site-factory/tests/blog-browser.mjs') or n.startswith('docs/') for n in changed)
     )
     # Editorial-only changes affect the public hub, not standalone Pages projects.
     hub_only_editorial=bool(changed) and all(n in blog_release_paths or n=='site-factory/scripts/seo_quality.py' or n.startswith('site-factory/content/blog/') or (n.startswith('site-factory/sites/') and n.endswith('/blog.json')) or n=='site-factory/tests/test_blog_articles.py' or n in {'site-factory/ops/blog_index_audit.py','site-factory/ops/seo-revision-20261125.md','.github/workflows/work-registry-readonly-audit.yml'} for n in changed)
@@ -47,13 +47,22 @@ else:
             if len(parts)<4:return False
             try:return read_site(parts[2])[0].get('deploy_mode')=='hub_only'
             except SiteError:return False
-        return n in {'site-factory/scripts/factory.py','site-factory/scripts/blog_articles.py','site-factory/scripts/blog_magazine.py','site-factory/scripts/targets.py','site-factory/marketing/briefs.json','site-factory/content/blog-media.json','site-factory/ops/visit-sites.json','site-factory/ops/consumer-release-20261127.md','site-factory/ops/consumer-photo-review-20261128.json','site-factory/tests/test_consumer_tools_20261127.py','site-factory/tests/blog-browser.mjs','.github/workflows/abreda-blog-browser.yml'} or n.startswith('site-factory/content/blog/')
+        return n in {'site-factory/scripts/factory.py','site-factory/scripts/blog_articles.py','site-factory/scripts/blog_magazine.py','site-factory/scripts/targets.py','site-factory/marketing/briefs.json','site-factory/content/blog-media.json','site-factory/ops/visit-sites.json','site-factory/ops/consumer-release-20261127.md','site-factory/ops/consumer-photo-review-20261128.json','site-factory/tests/test_consumer_tools_20261127.py','site-factory/tests/blog-browser.mjs','.github/workflows/abreda-blog-browser.yml'} or n.startswith(('site-factory/content/blog/','docs/'))
     hub_rollout=bool(changed) and any(n.startswith('site-factory/sites/') for n in changed) and all(hub_rollout_path(n) for n in changed)
     if hub_rollout:shared=False
     new_blog=any(n.startswith('site-factory/content/blog/') or n=='site-factory/content/blog-media.json' or n=='site-factory/marketing/briefs.json' or n.startswith('work-sites/') and n.endswith('/blog.json') for n in changed)
     selected=['toolbox-hub'] if blog_release else all_sites if shared else sorted(set(p.split('/')[2] for p in changed if p.startswith('site-factory/sites/') and len(p.split('/'))>=4))
     title_release=any(n in changed for n in ('site-factory/scripts/search_titles.py','site-factory/scripts/bilingual_en.py','site-factory/tests/test_bilingual_fleet.py')) and all(n in {'site-factory/scripts/search_titles.py','site-factory/scripts/factory.py','site-factory/scripts/bilingual_en.py','site-factory/scripts/marketing.py','site-factory/scripts/targets.py','site-factory/tests/test_search_titles.py','site-factory/tests/test_bilingual_fleet.py','docs/CURRENT-STATE.md','docs/SEO-PUBLISHING-PRINCIPLES.md','site-factory/sites/bulk-file-renamer/site.json','site-factory/sites/bulk-file-renamer/public/index.html'} for n in changed)
-    if hub_rollout or title_release:
+    publishing_repair_paths=blog_release_paths | {
+        'site-factory/scripts/hub_domains.py','site-factory/scripts/marketing.py',
+        'site-factory/scripts/search_titles.py','site-factory/tests/test_search_titles.py',
+        'site-factory/tests/test_blog_articles.py','site-factory/tests/blog-browser.mjs',
+        'site-factory/tests/test_consumer_tools_20261127.py'
+    }
+    publishing_repair=bool(changed) and 'site-factory/scripts/hub_domains.py' in changed and all(
+        n in publishing_repair_paths or n.startswith('docs/') for n in changed
+    )
+    if hub_rollout or title_release or publishing_repair:
         selected=[s for s in ('toolbox-hub','toolbox-admin') if s in all_sites]
     if new_blog and 'toolbox-hub' in all_sites:
         selected=sorted(set(selected+['toolbox-hub']))
