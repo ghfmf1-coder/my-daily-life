@@ -15,7 +15,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
+from search_titles import name as search_name
 EDITORIAL=json.loads((ROOT/'site-factory/ops/bilingual-editorial-content.json').read_text(encoding='utf-8'))['sites']
+EDITORIAL={slug:[search_name(slug,'en',entry[0]),*entry[1:]] for slug,entry in EDITORIAL.items()}
 KOREAN=json.loads((ROOT/'site-factory/ops/korean-editorial-content.json').read_text(encoding='utf-8'))['sites']
 NATIVE=set(('privacy-redactor','submission-auditor','shift-calendar','worktime-analyzer','label-sheet-maker','cut-plan-optimizer','recurring-payment-finder','meal-timeline','handover-checklist','group-order-summary','image-compress-lab','pdf-page-workshop','bulk-file-renamer','room-layout-planner','quote-document-maker','warranty-deadline-tracker','share-qr-card','seller-profit-math','color-contrast-audit','document-scan-studio'))
 

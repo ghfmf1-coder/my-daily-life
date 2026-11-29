@@ -10,6 +10,8 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'site-factory/scripts'))
 from factory import prepare,NATIVE_ROOT_TOOLS,validate_site
 from bilingual_en import EDITORIAL,NATIVE,generate_work,render_native
+from search_titles import name as search_name
+from html import escape
 class BilingualFleetTests(unittest.TestCase):
     def test_complete_metadata_without_duplicates(self):
         self.assertEqual(set(NATIVE_ROOT_TOOLS),NATIVE)
@@ -38,7 +40,7 @@ class BilingualFleetTests(unittest.TestCase):
                     self.assertTrue(en.is_file())
                     doc=en.read_text(encoding='utf8')
                     self.assertIn('<html lang="en"',doc)
-                    self.assertIn(EDITORIAL[slug][0],doc)
+                    self.assertIn(escape(search_name(slug,'en')),doc)
                     self.assertIn(__import__("html").escape(EDITORIAL[slug][4]),doc)
                     self.assertIn('href="https://abreda.com/en/tools/'+slug+'/"',doc)
                     self.assertIn('hreflang="ko"',doc)
@@ -58,7 +60,7 @@ class BilingualFleetTests(unittest.TestCase):
                 source=(ROOT/'work-sites'/slug/'public/index.html').read_text()
                 localized=generate_work(slug,write=False)
                 self.assertIn('lang="en"',localized)
-                self.assertIn(EDITORIAL[slug][0],localized)
+                self.assertIn(escape(search_name(slug,'en')),localized)
                 self.assertIn(__import__('html').escape(EDITORIAL[slug][2]),localized)
                 self.assertIn('hreflang="ko"',localized)
                 self.assertIn('hreflang="en"',localized)

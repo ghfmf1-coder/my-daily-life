@@ -52,7 +52,7 @@ else:
     if hub_rollout:shared=False
     new_blog=any(n.startswith('site-factory/content/blog/') or n=='site-factory/content/blog-media.json' or n=='site-factory/marketing/briefs.json' or n.startswith('work-sites/') and n.endswith('/blog.json') for n in changed)
     selected=['toolbox-hub'] if blog_release else all_sites if shared else sorted(set(p.split('/')[2] for p in changed if p.startswith('site-factory/sites/') and len(p.split('/'))>=4))
-    title_release='site-factory/scripts/search_titles.py' in changed and all(n in {'site-factory/scripts/search_titles.py','site-factory/scripts/factory.py','site-factory/scripts/bilingual_en.py','site-factory/scripts/marketing.py','site-factory/scripts/targets.py','site-factory/tests/test_search_titles.py','docs/CURRENT-STATE.md','docs/SEO-PUBLISHING-PRINCIPLES.md','site-factory/sites/bulk-file-renamer/site.json','site-factory/sites/bulk-file-renamer/public/index.html'} for n in changed)
+    title_release=any(n in changed for n in ('site-factory/scripts/search_titles.py','site-factory/scripts/bilingual_en.py','site-factory/tests/test_bilingual_fleet.py')) and all(n in {'site-factory/scripts/search_titles.py','site-factory/scripts/factory.py','site-factory/scripts/bilingual_en.py','site-factory/scripts/marketing.py','site-factory/scripts/targets.py','site-factory/tests/test_search_titles.py','site-factory/tests/test_bilingual_fleet.py','docs/CURRENT-STATE.md','docs/SEO-PUBLISHING-PRINCIPLES.md','site-factory/sites/bulk-file-renamer/site.json','site-factory/sites/bulk-file-renamer/public/index.html'} for n in changed)
     if hub_rollout or title_release:
         selected=[s for s in ('toolbox-hub','toolbox-admin') if s in all_sites]
     if new_blog and 'toolbox-hub' in all_sites:
