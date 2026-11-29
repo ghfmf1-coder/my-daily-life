@@ -50,3 +50,23 @@ assert.equal(l.d1.language.unknown.pageviews,null);assert.equal(l.d1.language.ko
 const missing=integrateVisitWindows({date:'2026-10-20',entries:entries.map(e=>({...e}))},windowSource).entries[2].visitWindows;
 assert.equal(missing.d1.language.ko.pageviews,null);assert.equal(missing.d1.language.unknown.pageviews,null);
 console.log('PASS: reported Korean/English page language, unknown history, bot exclusion and no legacy double count');
+
+const formerAudio='https://tb-audio-quality.pages.dev/';
+const currentAudio='https://abreda.com/tools/audio-quality/';
+const audioEntries=[{serviceId:'existing-audio-id',url:formerAudio},{serviceId:'hub',url:'https://abreda.com/'}];
+const audioTraffic={
+ available:true,
+ sites:[{id:'legacy-audio',url:formerAudio}],
+ classifiedTraffic:[{site_id:'legacy-audio',visit_day:'2026-10-20',category:'unknown',visits:2,pageviews:2,updated_at:checked}],
+ publicSites:[{site_id:'tb-audio-quality',url:currentAudio}],
+ publicTraffic:[{site_id:'tb-audio-quality',visit_day:'2026-10-20',category:'unknown',visits:3,pageviews:4,updated_at:checked}],
+};
+const audioReport=buildPerformance(audioEntries,[{url:'https://abreda.com/en/tools/audio-quality/',clicks:1,impressions:4}],[],[],'2026-10-20');
+const audio=integrateVisitWindows(integratePerformance(audioReport,audioTraffic),audioTraffic).entries[0];
+assert.equal(audio.serviceId,'existing-audio-id');
+assert.equal(audio.url,currentAudio);
+assert.equal(audio.search.impressions,4);
+assert.equal(audio.visitors.classification.unknown.sessions,3);
+assert.equal(audio.visitWindows.d1.unknownPageviews,4);
+assert.equal(buildPerformance([...audioEntries,{serviceId:'current-audio-id',url:currentAudio}],[],[],[],'2026-10-20').entries.filter(e=>e.url===currentAudio).length,1);
+console.log('PASS: verified canonical tool aliases keep IDs and avoid double counting');

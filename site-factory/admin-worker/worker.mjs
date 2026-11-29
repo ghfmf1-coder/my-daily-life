@@ -116,7 +116,13 @@ function sourceState(row){
  const stale=connected===true&&(!row.last_check_at||!Number.isFinite(Date.parse(row.last_check_at))||Date.now()-Date.parse(row.last_check_at)>9*3600000);
  return {...meta,status:stale?'stale':row.status,connected,checkedAt:row.last_check_at||null};
 }
-function visitUrl(raw){try{return new URL(raw).toString()}catch{return null}}
+const visitAliases=new Map([
+  ['https://tb-audio-quality.pages.dev/','https://abreda.com/tools/audio-quality/'],
+  ['https://tb-trip-supplies.pages.dev/','https://abreda.com/tools/trip-supplies/'],
+ ]);
+function visitUrl(raw){
+ try{const url=new URL(raw).toString();return visitAliases.get(url)||url}catch{return null}
+}
 function metricOwner(raw,entries){
  try{const u=new URL(raw);if(u.protocol!=='https:'||u.username||u.password)return null;
  const path=u.pathname.replace(/^\/en(?=\/)/,'');
@@ -151,6 +157,11 @@ function integratePerformance(report,legacy){
  return report;
 }
 function buildPerformance(entries,gsc,ads,sync,date){
+ const knownUrls=new Set(entries.map(entry=>entry.url));
+ entries=entries.map(entry=>{
+  const canonical=visitAliases.get(entry.url);
+  return canonical&&!knownUrls.has(canonical)?{...entry,url:canonical}:entry;
+ });
  const states=Object.fromEntries(sync.map(r=>[r.source,sourceState(r)])),search=aggregatePages(gsc,entries,['clicks','impressions']),money=aggregatePages(ads,entries,['earnings']);
  const fallback=(s,empty)=>s?.status==='error'?'error':s?.status==='stale'?'stale':s?.connected===true?empty:s?.connected===false?'source_unconnected':'unverified';
  const end=states.GSC?.end||new Date(Date.now()-3*86400000).toISOString().slice(0,10);
