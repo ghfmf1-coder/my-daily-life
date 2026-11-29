@@ -760,6 +760,8 @@ def generate_work_catalog(directory):
     items=sorted(((slug,data) for slug,data in EDITORIAL.items() if slug not in NATIVE))
     cards=[]
     for slug,(title,summary,how,output,limits) in items:
+        from search_titles import name
+        title=name(slug,'en',title)
         url='https://tb-'+slug+'.pages.dev/en/'
         cards.append('<article class="entry"><h2>'+escape(title)+'</h2><p>'+escape(summary)+'</p><p class="detail">'+escape(output)+'</p>'
                      '<a href="'+escape(url,quote=True)+'" rel="noopener">Open '+escape(title)+'</a></article>')

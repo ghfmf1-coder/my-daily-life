@@ -46,3 +46,6 @@
 - AI 작성 초안은 사실관계, 링크 유효성, 제품 기능, 지역별 설명을 검수한 뒤 공개한다. 인위적인 분량·발행량 목표 때문에 품질 검수를 생략하지 않는다.
 - 기존에 공개된 2026-11-11 기사 20편(한국어/영어 각 20편)은 독립적인 언어별 편집 심사를 아직 통과한 것으로 간주하지 않는다. 단순 번역·반복 문단·주제 부적합 이미지가 발견되면 수정 또는 색인 보류를 우선한다.
 - 참고: Google Search Central, Spam policies https://developers.google.com/search/docs/essentials/spam-policies ; Managing multi-regional and multilingual sites https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+
+## 2026-11-29 기능 중심 제목
+- 도구의 별명(정리왕, 수리점, 다이어트 등) 대신 실제 입력·작업·결과를 설명하는 한국어·영어 명칭을 사용한다. URL과 서비스 ID는 보존한다. `search_titles.py`가 공개 허브 제목과 카탈로그의 공통 기준이다. 검색량을 검증한 명칭이라고 주장하지 않는다.

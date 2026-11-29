@@ -83,6 +83,8 @@ def read_site(slug: str, require_approval: bool = False) -> tuple[dict, Path]:
             raise SiteError(f'{slug}: canonical_url에는 https 홈페이지 주소만 입력')
         if u.hostname not in (f"{data['project']}.pages.dev", domain):
             raise SiteError(f'{slug}: canonical_url은 배포 주소 또는 확인된 도메인이어야 합니다.')
+    from search_titles import name
+    data['title']=name(slug,'ko',data['title'])
     return data, directory
 
 def validate_locale_pages(data: dict, public: Path) -> list[str]:
@@ -232,6 +234,8 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                 from bilingual_en import EDITORIAL
                 local_entry=EDITORIAL.get(site['slug']) if site['slug'] in NATIVE_ROOT_TOOLS else None
                 name=(local_entry[0] if language=='en' and local_entry else None) or localized_titles.get(site['slug'],{}).get(language) or info.get('title') or site['title']
+                from search_titles import name as search_name
+                name=search_name(site['slug'],language,name)
                 # No raw slug or generic English title may leak into the Korean catalogue.
                 if language=='ko' and not re.search(r'[가-힣]',name):
                     continue
@@ -382,6 +386,8 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                     raise SiteError('Directory metadata missing: ' + site)
                 import html as html_lib
                 title = html_lib.unescape(heading.group(1)).split(' | ')[0].strip()
+                from search_titles import name as search_name
+                title=search_name(site,'ko',title)
                 desc = html_lib.unescape(description.group(1)).strip()
                 if not title or len(desc)<18 or ' - 브라우저' in desc:
                     raise SiteError('Directory description is generic: ' + site)
@@ -688,6 +694,8 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
     if slug == 'toolbox-hub':
         from hub_domains import integrate
         integrate(out,data)
+        from search_titles import patch_hub
+        patch_hub(out)
         from seo_quality import improve_hub
         improve_hub(out)
         # AdSense ownership verification: only the public ABREDA hub, including

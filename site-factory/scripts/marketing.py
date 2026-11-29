@@ -44,6 +44,11 @@ def build_packets():
             title=info["title"];description=info["description"]
             langs=info.get("locales",["ko"])
         copy=briefs.get(slug,{})
+        from search_titles import name
+        copy={**copy}
+        for lang in langs:
+            if isinstance(copy.get(lang),dict) and copy[lang].get('title'):
+                copy[lang]={**copy[lang],'title':name(slug,lang,copy[lang]['title'])}
         verified_copy=all(k in copy and isinstance(copy[k],dict) and copy[k].get("copy") and copy[k].get("title") for k in langs)
         selected=copy.get("channels",["community"]) if verified_copy else []
         if not set(selected).issubset(allowed):raise ValueError("Unknown channel in "+slug)
