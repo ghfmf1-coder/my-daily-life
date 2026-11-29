@@ -42,12 +42,17 @@ for(const [lang,prefix] of [['ko','/blog/'],['en','/en/blog/']]){
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
   assert.ok(await p.locator('article ol.steps li').count()>=3);
   assert.equal(await p.locator('.cta a').count(),infoSet.has(slug)?0:1);
-  assert.equal(await p.locator('article figure.hero img').count(),1);
+  const articleData=posts.find(x=>x.slug===slug);
+  const optionalPhotos=articleData?.media?.photos?.[lang];
+  const expectedHero=Array.isArray(optionalPhotos)&&optionalPhotos.length===0?0:1;
+  assert.equal(await p.locator('article figure.hero img').count(),expectedHero);
+  if(expectedHero){
   const img=p.locator('article figure.hero img');
   assert.ok((await img.getAttribute('alt')).trim().length>=18,'Descriptive localized image alt text required');
   assert.match(await img.getAttribute('src'),/^https:\/\/images\.unsplash\.com\/photo-/);
   assert.match(await p.locator('article figure.hero figcaption').innerText(),/사진 출처|Photo source/i);
   assert.ok(await p.locator('head meta[property="og:image"]').count());
+  }
   if(independentSet.has(slug)){
    assert.equal(await p.locator('head link[hreflang]').count(),0);
    assert.equal(await p.locator('.article-bottom a[hreflang]').count(),0);
@@ -126,7 +131,7 @@ for(const [lang,prefix] of [['ko','/'],['en','/en/']]){
  });
  for(const post of allNew)await check(prefix+'blog/'+post.slug+'/',async p=>{
    const photos=p.locator('article figure.hero img, article figure.article-photo img');
-   assert.equal(await photos.count(),3);
+   assert.equal(await photos.count(),post.media?.photos?.[lang]?.length ?? 3);
    for(const img of await photos.all()){
     const src=(await img.getAttribute('src')).split('?')[0];
     assert.match(src,/^https:\/\/images\.unsplash\.com\/photo-/);

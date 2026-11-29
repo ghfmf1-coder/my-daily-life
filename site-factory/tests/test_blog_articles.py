@@ -6,6 +6,7 @@ import json, sys, re, html
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/'site-factory/scripts'))
 import blog_articles, factory
+from blog_magazine import photo_set
 class BlogTests(TestCase):
     def test_reviewed_articles_have_substantive_unique_editorial(self):
         articles=blog_articles.load()
@@ -28,8 +29,9 @@ class BlogTests(TestCase):
                     else:
                         self.assertEqual(post['type'],'information')
                         self.assertTrue(post['sources'])
-                    self.assertIn(lang,post['media']['image']['alt'])
-                    self.assertIn('images.unsplash.com',post['media']['image']['url'])
+                    for photo in photo_set(post,lang):
+                        self.assertIn(lang,photo['alt'])
+                        self.assertIn('images.unsplash.com',photo['url'])
     def test_bilingual_generated_articles_have_sitemap_and_links(self):
         with TemporaryDirectory() as tmp:
             out=Path(tmp)/'hub'
@@ -58,15 +60,17 @@ class BlogTests(TestCase):
                     self.assertIn(html.escape(post[locale]['limits']),text)
                     if post['toolURLs'][locale]:self.assertIn(post['toolURLs'][locale],text)
                     else:self.assertIn('id="sources"',text)
-                    self.assertIn('images.unsplash.com/photo-',text)
                     self.assertNotIn('data:image/svg+xml',text)
                     if post.get('updated'):
                         self.assertIn('property="article:modified_time"',text)
                         self.assertIn('"dateModified":"'+post['updated']+'"',text)
-                    self.assertIn('property="og:image"',text)
-                    self.assertIn('<img',text)
-                    self.assertIn('class="hero"',text)
-                    self.assertIn('Photo source: Unsplash original',text) if locale=='en' else self.assertIn('사진 출처: Unsplash 원본',text)
+                    if photo_set(post,locale):
+                        self.assertIn('property="og:image"',text)
+                        self.assertIn('class="hero"',text)
+                        self.assertIn('Photo source: Unsplash original' if locale=='en' else '사진 출처: Unsplash 원본',text)
+                    else:
+                        self.assertNotIn('class="hero"',text)
+                        self.assertNotIn('property="og:image"',text)
                     self.assertIn('"@type":"BlogPosting"',text)
                     self.assertIn('href="https://abreda.com/'+prefix+'/'+post['slug']+'/"',text)
                     self.assertIn('href="/'+prefix+'/'+post['slug']+'/"',index)

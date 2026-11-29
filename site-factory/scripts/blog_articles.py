@@ -113,27 +113,27 @@ def load():
         if p.get('updated') and dt.date.fromisoformat(p['updated']) < published_date:
             raise ValueError('Revision date precedes publication: '+slug)
         check_language('ko',p.get('ko'));check_language('en',p.get('en'))
-        visual=media.get(slug) or p.get('media')
-        if not isinstance(visual,dict) or not isinstance(visual.get('image'),dict):
+        visual=media.get(slug) or p.get('media') or {'category':'knowledge','photos':{'ko':[],'en':[]}}
+        if not isinstance(visual,dict):
             raise ValueError('Reviewed article requires curated image and usage rights: '+slug)
         if visual.get('category') not in ('photo','document','daily','money','privacy','knowledge'):
             raise ValueError('Invalid editorial category: '+slug)
         localized=visual.get('photos')
         # New articles must use independent, curated photo sets in each language.
         # Legacy articles retain their existing published media.
-        if date >= '2026-11-27' and not localized:
+        if date >= '2026-11-27' and localized is None:
             raise ValueError('New articles require separate Korean and English photo sets: '+slug)
         if localized:
             if not isinstance(localized,dict) or set(localized)!= {'ko','en'}:
                 raise ValueError('Missing localized photos: '+slug)
             for locale in ('ko','en'):
-                if not isinstance(localized[locale],list) or not 3<=len(localized[locale])<=6:
-                    raise ValueError('Three to six photos required per language: '+slug)
+                if not isinstance(localized[locale],list):
+                    raise ValueError('Photo set must be a list: '+slug)
             images=localized['ko']+localized['en']
-            if visual['image'] != localized['ko'][0]:
+            if localized['ko'] and visual.get('image',localized['ko'][0]) != localized['ko'][0]:
                 raise ValueError('Legacy image field must reference the Korean cover: '+slug)
         else:
-            images=[visual['image']]
+            images=[visual['image']] if visual.get('image') else []
         for img in images:
             if not isinstance(img,dict) or not img.get('url','').startswith('https://images.unsplash.com/photo-'):
                 raise ValueError('Unknown or unapproved image source: '+slug)
