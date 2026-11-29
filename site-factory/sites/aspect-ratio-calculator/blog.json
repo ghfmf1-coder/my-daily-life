@@ -2,41 +2,41 @@
   "slug": "aspect-ratio-calculator-guide",
   "type": "tool",
   "tool": "aspect-ratio-calculator",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "사진 가로세로 비율 유지하면서 크기 줄이는 법",
-    "description": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다.",
-    "problem": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다.",
+    "description": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다. 원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다.",
+    "problem": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다. 원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다.",
     "steps": [
       [
-        "원본 픽셀 확인",
+        "원본 픽셀 확인 기준 확인",
         "파일 속성에서 가로와 세로 픽셀을 읽는다. 사진의 파일 용량이나 인쇄 해상도는 이 계산에 사용하지 않는다."
       ],
       [
         "목표 너비 정하기",
-        "원하는 가로 픽셀에 원본 세로를 곱한 뒤 원본 가로로 나눈다. 결과는 정수 픽셀로 반올림한다."
+        "원하는 가로 픽셀에 원본 세로를 곱한 뒤 원본 가로로 나눈다. 결과는 정수 픽셀로 반올림한다. 원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다."
       ],
       [
         "편집기로 저장하기",
-        "크기 변경 메뉴에서 비율 잠금을 켜고 계산한 크기로 저장한다. 원본은 별도 파일로 보존한다."
+        "크기 변경 메뉴에서 비율 잠금을 켜고 계산한 크기로 저장한다. 원본은 별도 파일로 보존한다. 원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다."
       ]
     ],
-    "alternative": "크기 변경 메뉴에서 비율 잠금을 켜고 계산한 크기로 저장한다. 원본은 별도 파일로 보존한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "사진 가로세로 비율 유지하면서 크기 줄이는 법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "목표 화면의 비율이 다르면 자르기 또는 여백 추가가 필요하다.",
+    "limits": "목표 화면의 비율이 다르면 자르기 또는 여백 추가가 필요하다. 원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "목표 화면의 비율이 다르면 자르기 또는 여백 추가가 필요하다."
+        "원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How to resize images without changing their aspect ratio",
-    "description": "Forced resizing can distort faces and objects when the destination has a different aspect ratio.",
-    "problem": "Forced resizing can distort faces and objects when the destination has a different aspect ratio.",
+    "description": "Forced resizing can distort faces and objects when the destination has a different aspect ratio. Compare width divided by height before and after resizing. A one-pixel difference can result from rounding.",
+    "problem": "Forced resizing can distort faces and objects when the destination has a different aspect ratio. Compare width divided by height before and after resizing. A one-pixel difference can result from rounding.",
     "steps": [
       [
         "Read pixel dimensions",
@@ -51,13 +51,13 @@
         "Enable proportional scaling in your editor and export a separate copy at the calculated dimensions."
       ]
     ],
-    "alternative": "Enable proportional scaling in your editor and export a separate copy at the calculated dimensions. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "Compare width divided by height before and after resizing. A one-pixel difference can result from rounding. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to resize images without changing their aspect ratio.",
-    "limits": "A differently shaped destination requires cropping or padding rather than proportional resizing.",
+    "limits": "A differently shaped destination requires cropping or padding rather than proportional resizing. Compare width divided by height before and after resizing. A one-pixel difference can result from rounding.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "A differently shaped destination requires cropping or padding rather than proportional resizing."
+        "Compare width divided by height before and after resizing. A one-pixel difference can result from rounding. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }

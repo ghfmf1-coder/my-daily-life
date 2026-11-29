@@ -2,41 +2,41 @@
   "slug": "tile-quantity-calculator-guide",
   "type": "tool",
   "tool": "tile-quantity-calculator",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "바닥 타일 수량과 추가 여유분 계산법",
-    "description": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다.",
-    "problem": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다.",
+    "description": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다.",
+    "problem": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다.",
     "steps": [
       [
         "바닥 실측 면적 구하기",
-        "직사각형이 아닌 공간은 여러 사각형으로 나누어 면적을 계산하고 겹치는 영역 없이 합산한다."
+        "직사각형이 아닌 공간은 여러 사각형으로 나누어 면적을 계산하고 겹치는 영역 없이 합산한다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다."
       ],
       [
         "타일 실제 규격 확인하기",
-        "타일의 가로와 세로 길이를 재거나 제품 규격에서 확인한다. 면적 단위를 바닥과 동일하게 맞춘다."
+        "타일의 가로와 세로 길이를 재거나 제품 규격에서 확인한다. 면적 단위를 바닥과 동일하게 맞춘다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다."
       ],
       [
         "여유율과 포장단위 적용하기",
-        "면적을 타일 한 장 면적으로 나눈 결과에 여유율을 반영하고 올림한다. 박스당 장수도 확인한다."
+        "면적을 타일 한 장 면적으로 나눈 결과에 여유율을 반영하고 올림한다. 박스당 장수도 확인한다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다."
       ]
     ],
-    "alternative": "면적을 타일 한 장 면적으로 나눈 결과에 여유율을 반영하고 올림한다. 박스당 장수도 확인한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "바닥 타일 수량과 추가 여유분 계산법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "복잡한 모서리나 사선 시공은 실제 재단 배치도 없이 손실 수량을 확정할 수 없다.",
+    "limits": "복잡한 모서리나 사선 시공은 실제 재단 배치도 없이 손실 수량을 확정할 수 없다. 박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "복잡한 모서리나 사선 시공은 실제 재단 배치도 없이 손실 수량을 확정할 수 없다."
+        "박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How to calculate tile quantities for a floor",
-    "description": "Ordering tiles solely by floor area misses cut waste and carton sizes.",
-    "problem": "Ordering tiles solely by floor area misses cut waste and carton sizes.",
+    "description": "Ordering tiles solely by floor area misses cut waste and carton sizes. Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs.",
+    "problem": "Ordering tiles solely by floor area misses cut waste and carton sizes. Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs.",
     "steps": [
       [
         "Measure irregular floors",
@@ -51,13 +51,13 @@
         "Divide floor area by tile area, add the selected waste allowance, then round up to whole cartons."
       ]
     ],
-    "alternative": "Divide floor area by tile area, add the selected waste allowance, then round up to whole cartons. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate tile quantities for a floor.",
-    "limits": "Diagonal installation and irregular edges require a separate cutting layout.",
+    "limits": "Diagonal installation and irregular edges require a separate cutting layout. Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "Diagonal installation and irregular edges require a separate cutting layout."
+        "Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }

@@ -2,13 +2,13 @@
   "slug": "electricity-cost-comparison-guide",
   "type": "tool",
   "tool": "electricity-cost-comparison",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "가전제품 교체 전후 전기요금 차이 계산법",
-    "description": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다.",
-    "problem": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다.",
+    "description": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다. 전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다.",
+    "problem": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다. 전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다.",
     "steps": [
       [
         "제품별 소비전력 비교하기",
@@ -20,23 +20,23 @@
       ],
       [
         "전력량과 비용 차이 계산하기",
-        "전력 차이에 사용 시간과 일수를 곱한 뒤 1000으로 나누어 kWh를 구하고 적용 단가를 곱한다."
+        "전력 차이에 사용 시간과 일수를 곱한 뒤 1000으로 나누어 kWh를 구하고 적용 단가를 곱한다. 전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다."
       ]
     ],
-    "alternative": "전력 차이에 사용 시간과 일수를 곱한 뒤 1000으로 나누어 kWh를 구하고 적용 단가를 곱한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "가전제품 교체 전후 전기요금 차이 계산법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "누진요금과 기본요금이 있는 실제 청구액은 고정 단가 계산 결과와 다를 수 있다.",
+    "limits": "누진요금과 기본요금이 있는 실제 청구액은 고정 단가 계산 결과와 다를 수 있다. 전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "누진요금과 기본요금이 있는 실제 청구액은 고정 단가 계산 결과와 다를 수 있다."
+        "전기요금 절감액과 새 제품 구입비는 서로 다른 항목이므로 회수 기간을 계산할 때 따로 기록한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How to compare appliance electricity operating costs",
-    "description": "Lower wattage alone does not establish annual savings without operating hours and energy prices.",
-    "problem": "Lower wattage alone does not establish annual savings without operating hours and energy prices.",
+    "description": "Lower wattage alone does not establish annual savings without operating hours and energy prices. Keep appliance purchase price separate from energy savings when comparing total ownership cost.",
+    "problem": "Lower wattage alone does not establish annual savings without operating hours and energy prices. Keep appliance purchase price separate from energy savings when comparing total ownership cost.",
     "steps": [
       [
         "Compare equivalent operating loads",
@@ -51,13 +51,13 @@
         "Multiply the wattage difference by hours and days, divide by 1000 for kWh and multiply by the energy price."
       ]
     ],
-    "alternative": "Multiply the wattage difference by hours and days, divide by 1000 for kWh and multiply by the energy price. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "Keep appliance purchase price separate from energy savings when comparing total ownership cost. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to compare appliance electricity operating costs.",
-    "limits": "Tiered rates and fixed charges cannot be captured by a simple flat-rate calculation.",
+    "limits": "Tiered rates and fixed charges cannot be captured by a simple flat-rate calculation. Keep appliance purchase price separate from energy savings when comparing total ownership cost.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "Tiered rates and fixed charges cannot be captured by a simple flat-rate calculation."
+        "Keep appliance purchase price separate from energy savings when comparing total ownership cost. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }

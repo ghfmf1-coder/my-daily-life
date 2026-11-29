@@ -3,11 +3,14 @@
   "project": "tb-reading-time-calculator",
   "title": "책 읽는 시간 계산기",
   "description": "남은 페이지,시간당 읽는 페이지을 입력하여 남은 시간(시간)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Book Reading Time Calculator"
+  "title_en": "Book Reading Time Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

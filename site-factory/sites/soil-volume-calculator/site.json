@@ -3,11 +3,14 @@
   "project": "tb-soil-volume-calculator",
   "title": "화분 흙 용량 계산기",
   "description": "내부 길이(cm),내부 너비(cm),흙 깊이(cm)을 입력하여 흙 용량(L)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Planter Soil Volume Calculator"
+  "title_en": "Planter Soil Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

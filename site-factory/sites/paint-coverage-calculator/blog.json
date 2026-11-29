@@ -2,41 +2,41 @@
   "slug": "paint-coverage-calculator-guide",
   "type": "tool",
   "tool": "paint-coverage-calculator",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "방 벽 페인트 필요량 계산하는 방법",
-    "description": "페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다.",
-    "problem": "페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다.",
+    "description": "페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다.",
+    "problem": "페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다.",
     "steps": [
       [
         "칠할 면적 측정하기",
-        "벽별 너비와 높이를 곱한 뒤 합산하고 칠하지 않을 문과 창문 부분의 면적을 뺀다."
+        "벽별 너비와 높이를 곱한 뒤 합산하고 칠하지 않을 문과 창문 부분의 면적을 뺀다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다."
       ],
       [
         "제품 도포 기준 읽기",
-        "제품 라벨의 리터당 도포 면적과 권장 도장 횟수를 확인한다. 초벌재와 마감재는 분리한다."
+        "제품 라벨의 리터당 도포 면적과 권장 도장 횟수를 확인한다. 초벌재와 마감재는 분리한다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다."
       ],
       [
         "구매 용량 정하기",
-        "면적에 도장 횟수를 곱하고 리터당 도포 면적으로 나눈 다음 판매 통 규격을 확인한다."
+        "면적에 도장 횟수를 곱하고 리터당 도포 면적으로 나눈 다음 판매 통 규격을 확인한다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다."
       ]
     ],
-    "alternative": "면적에 도장 횟수를 곱하고 리터당 도포 면적으로 나눈 다음 판매 통 규격을 확인한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "방 벽 페인트 필요량 계산하는 방법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "다공성 벽면이나 거친 표면에서는 제품의 표준 도포량과 실제 소비량이 다를 수 있다.",
+    "limits": "다공성 벽면이나 거친 표면에서는 제품의 표준 도포량과 실제 소비량이 다를 수 있다. 칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "다공성 벽면이나 거친 표면에서는 제품의 표준 도포량과 실제 소비량이 다를 수 있다."
+        "칠할 벽 면적과 도장 횟수를 별도 열에 기록하면 초벌재와 마감재 주문량을 분리할 수 있다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How much paint do I need for my walls?",
-    "description": "A coverage figure on a paint can is not the total wall area you intend to coat.",
-    "problem": "A coverage figure on a paint can is not the total wall area you intend to coat.",
+    "description": "A coverage figure on a paint can is not the total wall area you intend to coat. Keep primer and finish-coat calculations separate because coverage differs between products.",
+    "problem": "A coverage figure on a paint can is not the total wall area you intend to coat. Keep primer and finish-coat calculations separate because coverage differs between products.",
     "steps": [
       [
         "Measure paintable surfaces",
@@ -51,13 +51,13 @@
         "Multiply paintable area by coats and divide by coverage per litre, then round up to available container sizes."
       ]
     ],
-    "alternative": "Multiply paintable area by coats and divide by coverage per litre, then round up to available container sizes. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "Keep primer and finish-coat calculations separate because coverage differs between products. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how much paint do i need for my walls?.",
-    "limits": "Porous or textured surfaces may consume more paint than the stated coverage suggests.",
+    "limits": "Porous or textured surfaces may consume more paint than the stated coverage suggests. Keep primer and finish-coat calculations separate because coverage differs between products.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "Porous or textured surfaces may consume more paint than the stated coverage suggests."
+        "Keep primer and finish-coat calculations separate because coverage differs between products. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }

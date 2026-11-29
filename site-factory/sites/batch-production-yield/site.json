@@ -3,11 +3,14 @@
   "project": "tb-batch-production-yield",
   "title": "생산 양품률 계산기",
   "description": "전체 생산 수량,양품 수량을 입력하여 양품률(%)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Production Yield Calculator"
+  "title_en": "Production Yield Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

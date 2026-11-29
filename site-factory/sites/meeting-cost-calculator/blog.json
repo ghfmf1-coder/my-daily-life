@@ -2,41 +2,41 @@
   "slug": "meeting-cost-calculator-guide",
   "type": "tool",
   "tool": "meeting-cost-calculator",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "회의 참석자 인건비로 회의 비용 계산하기",
-    "description": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다.",
-    "problem": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다.",
+    "description": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다.",
+    "problem": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다.",
     "steps": [
       [
         "참석 인원과 단가 확인하기",
-        "실제 참석자의 시간당 인건비를 같은 기준으로 기록한다. 서로 다른 단가라면 각각 합산한다."
+        "실제 참석자의 시간당 인건비를 같은 기준으로 기록한다. 서로 다른 단가라면 각각 합산한다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다."
       ],
       [
         "실제 회의 시간 기록하기",
-        "회의 시작부터 종료까지 걸린 분을 기록하고 60으로 나눈다. 준비 시간은 별도로 구분한다."
+        "회의 시작부터 종료까지 걸린 분을 기록하고 60으로 나눈다. 준비 시간은 별도로 구분한다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다."
       ],
       [
         "총 인건비 계산하기",
-        "참석자의 시간당 비용 합계와 회의 시간을 곱한다. 후속 업무 비용은 필요할 때 추가한다."
+        "참석자의 시간당 비용 합계와 회의 시간을 곱한다. 후속 업무 비용은 필요할 때 추가한다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다."
       ]
     ],
-    "alternative": "참석자의 시간당 비용 합계와 회의 시간을 곱한다. 후속 업무 비용은 필요할 때 추가한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "회의 참석자 인건비로 회의 비용 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "급여 외 복리후생비나 간접비를 제외하면 전체 사업 비용과 일치하지 않는다.",
+    "limits": "급여 외 복리후생비나 간접비를 제외하면 전체 사업 비용과 일치하지 않는다. 참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "급여 외 복리후생비나 간접비를 제외하면 전체 사업 비용과 일치하지 않는다."
+        "참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How to calculate the labor cost of a meeting",
-    "description": "Meeting duration alone ignores the combined working time of all attendees.",
-    "problem": "Meeting duration alone ignores the combined working time of all attendees.",
+    "description": "Meeting duration alone ignores the combined working time of all attendees. When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them.",
+    "problem": "Meeting duration alone ignores the combined working time of all attendees. When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them.",
     "steps": [
       [
         "Identify actual attendees",
@@ -51,13 +51,13 @@
         "Multiply the combined hourly rate by the duration and add follow-up work only if it belongs in the cost scope."
       ]
     ],
-    "alternative": "Multiply the combined hourly rate by the duration and add follow-up work only if it belongs in the cost scope. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate the labor cost of a meeting.",
-    "limits": "Salary-only calculations exclude employer contributions and overhead.",
+    "limits": "Salary-only calculations exclude employer contributions and overhead. When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "Salary-only calculations exclude employer contributions and overhead."
+        "When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }

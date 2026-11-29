@@ -3,11 +3,14 @@
   "project": "tb-water-tank-volume",
   "title": "원통형 물탱크 용량 계산기",
   "description": "내부 지름(cm),물 높이(cm)을 입력하여 물 용량(L)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Cylindrical Tank Volume Calculator"
+  "title_en": "Cylindrical Tank Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

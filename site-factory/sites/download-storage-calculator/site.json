@@ -3,11 +3,14 @@
   "project": "tb-download-storage-calculator",
   "title": "영상 저장 공간 계산기",
   "description": "영상 비트레이트(Mbps),영상 길이(분)을 입력하여 저장 공간(GB)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Video Storage Calculator"
+  "title_en": "Video Storage Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

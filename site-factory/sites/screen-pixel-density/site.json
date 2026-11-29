@@ -3,11 +3,14 @@
   "project": "tb-screen-pixel-density",
   "title": "모니터 픽셀 밀도 계산기",
   "description": "가로 픽셀,세로 픽셀,화면 대각선(inch)을 입력하여 픽셀 밀도(PPI)을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Screen Pixel Density Calculator"
+  "title_en": "Screen Pixel Density Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

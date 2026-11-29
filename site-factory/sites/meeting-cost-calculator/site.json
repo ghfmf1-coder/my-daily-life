@@ -3,11 +3,14 @@
   "project": "tb-meeting-cost-calculator",
   "title": "회의 인건비 계산기",
   "description": "참석 인원,평균 시간당 인건비,회의 시간(분)을 입력하여 총 인건비을 계산합니다.",
-  "approved": false,
+  "approved": true,
   "locales": [
     "ko",
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Meeting Labor Cost Calculator"
+  "title_en": "Meeting Labor Cost Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
 }

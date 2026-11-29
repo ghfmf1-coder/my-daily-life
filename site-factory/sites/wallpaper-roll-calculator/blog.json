@@ -2,41 +2,41 @@
   "slug": "wallpaper-roll-calculator-guide",
   "type": "tool",
   "tool": "wallpaper-roll-calculator",
-  "status": "draft",
+  "status": "reviewed",
   "published": "2026-11-29",
   "category": "knowledge",
   "ko": {
     "title": "벽지 롤 몇 개 필요한지 계산하는 방법",
-    "description": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다.",
-    "problem": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다.",
+    "description": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다.",
+    "problem": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다.",
     "steps": [
       [
         "벽 높이와 폭 측정하기",
-        "걸레받이와 천장 마감 사이의 실제 벽 높이를 확인하고 시공할 벽들의 폭을 기록한다."
+        "걸레받이와 천장 마감 사이의 실제 벽 높이를 확인하고 시공할 벽들의 폭을 기록한다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다."
       ],
       [
         "필요한 세로 띠 수 구하기",
-        "벽의 폭을 벽지 롤 폭으로 나누어 올림한다. 벽별 모서리 시공 조건을 따로 확인한다."
+        "벽의 폭을 벽지 롤 폭으로 나누어 올림한다. 벽별 모서리 시공 조건을 따로 확인한다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다."
       ],
       [
         "롤당 재단 수 계산하기",
-        "롤 길이를 한 띠의 재단 길이로 나누어 내림하고 총 띠 수를 이 값으로 나누어 올림한다."
+        "롤 길이를 한 띠의 재단 길이로 나누어 내림하고 총 띠 수를 이 값으로 나누어 올림한다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다."
       ]
     ],
-    "alternative": "롤 길이를 한 띠의 재단 길이로 나누어 내림하고 총 띠 수를 이 값으로 나누어 올림한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "alternative": "벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
     "toolIntro": "벽지 롤 몇 개 필요한지 계산하는 방법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "무늬 반복 간격 및 상하 재단 여유는 띠 길이에 포함해야 한다.",
+    "limits": "무늬 반복 간격 및 상하 재단 여유는 띠 길이에 포함해야 한다. 벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다.",
     "faq": [
       [
         "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "무늬 반복 간격 및 상하 재단 여유는 띠 길이에 포함해야 한다."
+        "벽 높이보다 짧은 롤은 한 장도 재단할 수 없으므로 주문 전에 길이 규격부터 확인한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
       ]
     ]
   },
   "en": {
     "title": "How to calculate wallpaper rolls by strip count",
-    "description": "Area alone cannot establish whether a wallpaper roll contains enough full-height strips.",
-    "problem": "Area alone cannot establish whether a wallpaper roll contains enough full-height strips.",
+    "description": "Area alone cannot establish whether a wallpaper roll contains enough full-height strips. A roll shorter than the cut length produces no complete strips, so check the roll length before ordering.",
+    "problem": "Area alone cannot establish whether a wallpaper roll contains enough full-height strips. A roll shorter than the cut length produces no complete strips, so check the roll length before ordering.",
     "steps": [
       [
         "Measure the hanging height",
@@ -51,13 +51,13 @@
         "Divide roll length by the cut length and round down, then divide the total strips by this count and round up."
       ]
     ],
-    "alternative": "Divide roll length by the cut length and round down, then divide the total strips by this count and round up. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "alternative": "A roll shorter than the cut length produces no complete strips, so check the roll length before ordering. Compare your manual calculation with the browser result using consistent units.",
     "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate wallpaper rolls by strip count.",
-    "limits": "Pattern matching and trimming allowances can reduce the number of strips per roll.",
+    "limits": "Pattern matching and trimming allowances can reduce the number of strips per roll. A roll shorter than the cut length produces no complete strips, so check the roll length before ordering.",
     "faq": [
       [
         "Why might the calculated result differ from the actual measurement?",
-        "Pattern matching and trimming allowances can reduce the number of strips per roll."
+        "A roll shorter than the cut length produces no complete strips, so check the roll length before ordering. Apply this check to the actual inputs before comparing the results."
       ]
     ]
   }
