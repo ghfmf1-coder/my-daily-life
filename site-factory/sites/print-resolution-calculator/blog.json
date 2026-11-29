@@ -1,0 +1,64 @@
+{
+  "slug": "print-resolution-calculator-guide",
+  "type": "tool",
+  "tool": "print-resolution-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "사진 픽셀과 PPI로 인쇄 크기 계산하기",
+    "description": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다.",
+    "problem": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다. 같은 사진도 출력 해상도를 낮추면 더 크게 인쇄되므로 원하는 크기와 선명도가 맞는지 확인해야 한다.",
+    "steps": [
+      [
+        "원본 픽셀 수 확인하기",
+        "이미지 속성에서 가로와 세로 픽셀 수를 각각 확인한다. 파일의 MB 용량은 이 계산에 쓰지 않는다."
+      ],
+      [
+        "인쇄 목표 PPI 확인하기",
+        "인쇄 업체에서 요구하는 이미지 픽셀 밀도를 확인한다. 프린터 잉크 점의 DPI와 구분한다. 인쇄소에서 지정한 해상도가 있으면 그 값을 우선 사용하고 별도 안내가 없으면 출력 방식에 맞춰 확인한다."
+      ],
+      [
+        "인치와 센티미터 계산하기",
+        "픽셀 수를 목표 PPI로 나누면 인치가 된다. 여기에 2.54를 곱하면 센티미터로 변환된다. 가로와 세로 크기가 모두 필요할 때는 같은 PPI를 유지한 채 각 방향의 픽셀을 따로 입력한다."
+      ]
+    ],
+    "alternative": "인쇄 업체가 재단 여백을 요구한다면 최종 완성 크기와 제출할 이미지 크기를 별도로 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 2,400 / 300 값을 넣으면 20.32cm 결과를 확인할 수 있다.",
+    "limits": "흐릿한 이미지나 과도하게 보간한 이미지는 픽셀 수만으로 인쇄 품질을 판단할 수 없다.",
+    "faq": [
+      [
+        "픽셀 수를 늘리면 작은 원본도 선명해지나요?",
+        "보간은 픽셀 개수를 늘리지만 원본에 없던 디테일을 복구하지 못합니다. 출력 전에 실물 크기의 일부를 확인하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate photo print dimensions from pixels",
+    "description": "The pixel dimensions of a photo do not directly specify its physical print size.",
+    "problem": "The pixel dimensions of a photo do not directly specify its physical print size.",
+    "steps": [
+      [
+        "Find the original pixels",
+        "Read the horizontal and vertical pixel counts in image properties, rather than using the compressed file size in megabytes."
+      ],
+      [
+        "Select the target PPI",
+        "Ask the print provider for its required image pixels per inch and distinguish this from the printer's ink-dot DPI."
+      ],
+      [
+        "Convert to physical dimensions",
+        "Divide pixels by target PPI to obtain inches for each axis; multiply by 2.54 to convert to centimetres."
+      ]
+    ],
+    "alternative": "Check any required bleed separately from the final trimmed print dimensions.",
+    "toolIntro": "Enter 2,400 / 300 in the fields shown below, in order. The result expressed to two decimal places or fewer is 20.32 cm.",
+    "limits": "Blurred or heavily interpolated images may not print sharply despite sufficient pixel counts.",
+    "faq": [
+      [
+        "Does upsampling guarantee a sharper print?",
+        "Adding pixels does not restore detail missing from the original. Check a crop at the intended print size before ordering."
+      ]
+    ]
+  }
+}

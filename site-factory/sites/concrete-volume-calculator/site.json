@@ -1,0 +1,16 @@
+{
+  "slug": "concrete-volume-calculator",
+  "project": "tb-concrete-volume-calculator",
+  "title": "콘크리트 부피 계산기",
+  "description": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Concrete Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

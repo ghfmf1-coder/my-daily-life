@@ -1,0 +1,16 @@
+{
+  "slug": "pace-speed-converter",
+  "project": "tb-pace-speed-converter",
+  "title": "달리기 페이스 계산기",
+  "description": "평균 페이스는 속도와 표현 방식이 다르며 이동 시간과 경과 시간 선택에도 영향을 받는다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Running Pace Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

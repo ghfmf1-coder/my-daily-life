@@ -1,0 +1,64 @@
+{
+  "slug": "batch-production-yield-guide",
+  "type": "tool",
+  "tool": "batch-production-yield",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "생산 수량과 양품 수량으로 양품률 계산하기",
+    "description": "양품률을 비교할 때 검사 기간과 재작업 처리 기준이 다르면 같은 공정도 다른 수치로 표시된다.",
+    "problem": "양품률을 비교할 때 검사 기간과 재작업 처리 기준이 다르면 같은 공정도 다른 수치로 표시된다. 같은 공정을 비교하려면 먼저 분모에 들어가는 수량과 합격 처리 시점을 통일한다.",
+    "steps": [
+      [
+        "검사 대상 총수량 확정하기",
+        "같은 생산 기간과 공정에서 검사한 대상 수량을 확인한다. 미검사 제품은 검사 완료 수량과 구분한다."
+      ],
+      [
+        "합격 수량 기준 확인하기",
+        "정해진 검사 기준을 충족한 제품을 센다. 재작업 후 합격품을 최초 합격품에 중복 포함하지 않는다. 재검사가 끝난 제품은 이중 합산하지 말고 최종 판정에 따라 한 번만 센다."
+      ],
+      [
+        "양품률과 배치 합산 계산하기",
+        "합격 수량을 검사 수량으로 나누어 100을 곱한다. 여러 배치는 합격 수량과 검사 수량을 합산한 뒤 계산한다."
+      ]
+    ],
+    "alternative": "양품률과 최초 합격률을 구분하려면 재작업 전후의 합격 수량을 별도 항목으로 기록한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 200 / 187 값을 넣으면 93.5% 결과를 확인할 수 있다.",
+    "limits": "표본 검사만 진행했거나 합격 수량을 중복 집계하면 전체 생산 양품률을 나타내지 못한다.",
+    "faq": [
+      [
+        "두 생산 배치의 양품률을 평균 내도 되나요?",
+        "배치 크기가 다르면 각 배치의 양품 수와 검사 수를 각각 합산해 비율을 다시 구하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate manufacturing yield from accepted units",
+    "description": "Yield comparisons are misleading when inspection periods or rework counting rules differ.",
+    "problem": "Yield comparisons are misleading when inspection periods or rework counting rules differ.",
+    "steps": [
+      [
+        "Define the inspected population",
+        "Use the inspected units from one process and period, separating units that have not yet been inspected."
+      ],
+      [
+        "Count accepted units consistently",
+        "Apply the specified acceptance criteria and distinguish first-pass accepts from units accepted after rework."
+      ],
+      [
+        "Calculate the count-based yield",
+        "Divide accepted units by inspected units and multiply by 100; aggregate batches by counts, not by averaging percentages."
+      ]
+    ],
+    "alternative": "Track accepted-after-rework units separately when reporting first-pass yield alongside final yield.",
+    "toolIntro": "Enter 200 / 187 in the fields shown below, in order. The result expressed to two decimal places or fewer is 93.5 %.",
+    "limits": "Sampling or double-counted rework can misrepresent the yield of the entire production population.",
+    "faq": [
+      [
+        "Can I average the yields of two unequal batches?",
+        "Sum the accepted counts and divide by the sum of the inspected counts. Otherwise a small batch receives too much weight."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "meeting-cost-calculator-guide",
+  "type": "tool",
+  "tool": "meeting-cost-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "회의 참석자 인건비로 회의 비용 계산하기",
+    "description": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다.",
+    "problem": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다. 회의 비용을 비교하려면 자리에 있던 사람별 참석 시간과 적용할 인건비 범위를 정해야 한다.",
+    "steps": [
+      [
+        "참석 인원과 단가 확인하기",
+        "실제 참석자의 시간당 인건비를 같은 기준으로 기록한다. 서로 다른 단가라면 각각 합산한다. 외부 참석자의 시간을 포함할지는 기록 목적에 따라 정하고 직접 인건비와 구분한다."
+      ],
+      [
+        "실제 회의 시간 기록하기",
+        "회의 시작부터 종료까지 걸린 분을 기록하고 60으로 나눈다. 준비 시간은 별도로 구분한다. 예정 종료시간 대신 실제 종료시각을 적고 잠깐 참석한 사람은 별도의 기록으로 남긴다."
+      ],
+      [
+        "총 인건비 계산하기",
+        "참석자의 시간당 비용 합계와 회의 시간을 곱한다. 후속 업무 비용은 필요할 때 추가한다. 발표 준비나 회의록 작성 시간은 구분해 기록하면 회의 자체의 참석 비용을 따로 비교할 수 있다."
+      ]
+    ],
+    "alternative": "참석자별 단가가 다르면 평균을 사용하기 전에 전체 단가 합계를 인원수로 나눈 값인지 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 4 / 24,000 / 30 값을 넣으면 48,000원 결과를 확인할 수 있다.",
+    "limits": "급여 외 복리후생비나 간접비를 제외하면 전체 사업 비용과 일치하지 않는다.",
+    "faq": [
+      [
+        "일부 인원이 회의 중간에 나가면 어떻게 합산하나요?",
+        "참석 시간의 길이가 같은 사람끼리 묶거나, 각 사람의 시간과 단가를 곱한 후 개별 금액을 모두 더하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate the labor cost of a meeting",
+    "description": "Meeting duration alone ignores the combined working time of all attendees.",
+    "problem": "Meeting duration alone ignores the combined working time of all attendees.",
+    "steps": [
+      [
+        "Identify actual attendees",
+        "Record hourly labor rates on a consistent basis and sum individual rates when they differ."
+      ],
+      [
+        "Measure meeting duration",
+        "Convert the actual start-to-finish duration from minutes to hours, recording preparation separately."
+      ],
+      [
+        "Calculate direct labor cost",
+        "Multiply the combined hourly rate by the duration and add follow-up work only if it belongs in the cost scope."
+      ]
+    ],
+    "alternative": "When hourly rates differ, use their arithmetic mean or calculate each person's cost and add them.",
+    "toolIntro": "Enter 4 / 24,000 / 30 in the fields shown below, in order. The result expressed to two decimal places or fewer is 48,000 currency units.",
+    "limits": "Salary-only calculations exclude employer contributions and overhead.",
+    "faq": [
+      [
+        "What if some attendees leave early?",
+        "Group people by time actually attended, or calculate the cost separately for each person and sum the amounts."
+      ]
+    ]
+  }
+}

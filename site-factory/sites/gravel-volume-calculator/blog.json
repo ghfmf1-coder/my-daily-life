@@ -1,0 +1,64 @@
+{
+  "slug": "gravel-volume-calculator-guide",
+  "type": "tool",
+  "tool": "gravel-volume-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "마당 자갈 시공 면적과 두께로 필요 부피 계산하기",
+    "description": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다.",
+    "problem": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다. 정원 길에 깔 자갈을 주문하기 전에 시공 후 층 깊이와 업체가 판매하는 단위를 맞춰야 한다.",
+    "steps": [
+      [
+        "자갈 시공 면적 측정하기",
+        "산책로와 마당의 자갈을 깔 영역을 측정한다. 불규칙한 공간은 사각형으로 나누어 더한다. 길 폭이 구간마다 다르면 비슷한 너비끼리 나눠 면적을 구하고 곡선 구역은 따로 표시한다."
+      ],
+      [
+        "완성 층 두께 정하기",
+        "필요한 자갈층의 완성 후 두께를 확인하고 센티미터 단위를 미터로 환산한다. 다진 바닥에서 완성된 자갈층 윗면까지 필요한 깊이를 기준으로 치수를 기록한다."
+      ],
+      [
+        "필요 부피와 주문 단위 확인하기",
+        "면적과 깊이를 곱하여 세제곱미터를 구한다. 무게로 주문할 경우 판매처가 제시한 밀도를 확인한다. 공급처에 주문 단위가 부피인지 무게인지 확인하고 변환이 필요한 경우 상품의 환산값을 쓴다."
+      ]
+    ],
+    "alternative": "판매처가 포대 단위로 판매한다면 포대당 부피를 확인한 후 전체 부피를 나누어 올림한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 12 / 5 값을 넣으면 0.6m³ 결과를 확인할 수 있다.",
+    "limits": "다짐 전후 부피, 함수율 및 자갈의 공극은 재료별로 다르다.",
+    "faq": [
+      [
+        "계산한 부피를 포대 무게로 바로 바꿀 수 있나요?",
+        "같은 부피라도 재질과 수분에 따라 무게가 달라집니다. 제품의 포대당 부피나 공급업체 환산값을 확인하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate gravel volume for a garden path",
+    "description": "Gravel may be sold by volume or weight, so the order unit matters before calculating quantities.",
+    "problem": "Gravel may be sold by volume or weight, so the order unit matters before calculating quantities.",
+    "steps": [
+      [
+        "Measure the covered area",
+        "Split irregular paths and garden sections into measurable shapes and add the non-overlapping areas."
+      ],
+      [
+        "Set the finished depth",
+        "Determine the desired installed gravel depth and convert centimetres to metres before multiplying."
+      ],
+      [
+        "Calculate volume and order units",
+        "Multiply area by depth for cubic metres and obtain the supplier's bulk density for any weight conversion."
+      ]
+    ],
+    "alternative": "For bagged gravel, divide required volume by the stated volume per bag and round up.",
+    "toolIntro": "Enter 12 / 5 in the fields shown below, in order. The result expressed to two decimal places or fewer is 0.6 m³.",
+    "limits": "Compaction, moisture and voids vary by material and installation method.",
+    "faq": [
+      [
+        "Can I convert cubic metres directly to bags by weight?",
+        "Use the product’s stated coverage or supplied bulk density. A bag weight alone does not tell you how much area it covers."
+      ]
+    ]
+  }
+}

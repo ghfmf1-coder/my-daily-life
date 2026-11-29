@@ -1,0 +1,64 @@
+{
+  "slug": "aspect-ratio-calculator-guide",
+  "type": "tool",
+  "tool": "aspect-ratio-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "사진 가로세로 비율 유지하면서 크기 줄이는 법",
+    "description": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다.",
+    "problem": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다. 가로만 줄일 때는 원본의 픽셀 비율을 기준으로 세로 크기를 함께 정해야 한다.",
+    "steps": [
+      [
+        "원본 이미지 픽셀 크기 확인하기",
+        "파일 속성에서 가로와 세로 픽셀을 읽는다. 사진의 파일 용량이나 인쇄 해상도는 이 계산에 사용하지 않는다."
+      ],
+      [
+        "목표 너비 정하기",
+        "원하는 가로 픽셀에 원본 세로를 곱한 뒤 원본 가로로 나눈다. 결과는 정수 픽셀로 반올림한다. 너비를 두 번 줄일 때는 첫 번째로 줄인 파일 대신 원본 크기에서 다시 계산한다."
+      ],
+      [
+        "편집기로 저장하기",
+        "크기 변경 메뉴에서 비율 잠금을 켜고 계산한 크기로 저장한다. 원본은 별도 파일로 보존한다. 내보내기 창에 실제 가로·세로 픽셀이 계산한 값과 같은지 확인한다."
+      ]
+    ],
+    "alternative": "원본과 출력 이미지의 가로세로 비율을 각각 나눠 비교한다. 픽셀 반올림 때문에 마지막 한 픽셀 차이는 생길 수 있다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 1,920 / 1,080 / 800 값을 넣으면 450px 결과를 확인할 수 있다.",
+    "limits": "목표 화면의 비율이 다르면 자르기 또는 여백 추가가 필요하다.",
+    "faq": [
+      [
+        "새 높이가 1픽셀보다 작으면 어떻게 하나요?",
+        "출력 너비를 높이거나 다른 크기로 저장하세요. 높이가 0픽셀인 이미지 파일은 만들 수 없습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to resize images without changing their aspect ratio",
+    "description": "Forced resizing can distort faces and objects when the destination has a different aspect ratio.",
+    "problem": "Forced resizing can distort faces and objects when the destination has a different aspect ratio.",
+    "steps": [
+      [
+        "Read pixel dimensions",
+        "Use the image properties to find width and height in pixels, not the file size or print resolution."
+      ],
+      [
+        "Choose output width",
+        "Multiply the target width by the original height and divide by the original width, then round to whole pixels."
+      ],
+      [
+        "Export without distortion",
+        "Enable proportional scaling in your editor and export a separate copy at the calculated dimensions."
+      ]
+    ],
+    "alternative": "Compare width divided by height before and after resizing. A one-pixel difference can result from rounding.",
+    "toolIntro": "Enter 1,920 / 1,080 / 800 in the fields shown below, in order. The result expressed to two decimal places or fewer is 450 px.",
+    "limits": "A differently shaped destination requires cropping or padding rather than proportional resizing.",
+    "faq": [
+      [
+        "What if the calculated height is less than one pixel?",
+        "Increase the target width if the rounded height would be zero. A raster image needs at least one pixel on each axis."
+      ]
+    ]
+  }
+}

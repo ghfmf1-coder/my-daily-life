@@ -1,0 +1,16 @@
+{
+  "slug": "gravel-volume-calculator",
+  "project": "tb-gravel-volume-calculator",
+  "title": "자갈 필요 부피 계산기",
+  "description": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Gravel Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

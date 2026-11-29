@@ -1,0 +1,16 @@
+{
+  "slug": "wallpaper-roll-calculator",
+  "project": "tb-wallpaper-roll-calculator",
+  "title": "벽지 롤 수량 계산기",
+  "description": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Wallpaper Roll Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

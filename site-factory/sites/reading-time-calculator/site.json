@@ -1,0 +1,16 @@
+{
+  "slug": "reading-time-calculator",
+  "project": "tb-reading-time-calculator",
+  "title": "책 읽는 시간 계산기",
+  "description": "같은 페이지 수라도 책의 난이도와 독자의 읽는 속도에 따라 완료 시간이 달라진다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Book Reading Time Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

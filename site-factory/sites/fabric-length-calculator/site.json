@@ -1,0 +1,16 @@
+{
+  "slug": "fabric-length-calculator",
+  "project": "tb-fabric-length-calculator",
+  "title": "원단 필요 길이 계산기",
+  "description": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Fabric Length Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

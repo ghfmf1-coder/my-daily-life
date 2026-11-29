@@ -1,0 +1,16 @@
+{
+  "slug": "screen-pixel-density",
+  "project": "tb-screen-pixel-density",
+  "title": "모니터 픽셀 밀도 계산기",
+  "description": "같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Screen Pixel Density Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

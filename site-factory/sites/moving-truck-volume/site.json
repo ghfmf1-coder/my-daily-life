@@ -1,0 +1,16 @@
+{
+  "slug": "moving-truck-volume",
+  "project": "tb-moving-truck-volume",
+  "title": "이삿짐 박스 총 부피 계산기",
+  "description": "박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Moving Box Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

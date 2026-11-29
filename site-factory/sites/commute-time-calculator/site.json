@@ -1,0 +1,16 @@
+{
+  "slug": "commute-time-calculator",
+  "project": "tb-commute-time-calculator",
+  "title": "월간 출퇴근 시간 계산기",
+  "description": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Monthly Commute Time Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

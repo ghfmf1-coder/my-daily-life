@@ -1,0 +1,16 @@
+{
+  "slug": "soil-volume-calculator",
+  "project": "tb-soil-volume-calculator",
+  "title": "화분 흙 용량 계산기",
+  "description": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Planter Soil Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

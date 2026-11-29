@@ -1,0 +1,16 @@
+{
+  "slug": "electricity-cost-comparison",
+  "project": "tb-electricity-cost-comparison",
+  "title": "가전제품 전기요금 차이 계산기",
+  "description": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Appliance Energy Cost Comparison",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

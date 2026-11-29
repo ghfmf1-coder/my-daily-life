@@ -15,6 +15,13 @@
       ]
     },
     {
+      "siteId": "tb-aspect-ratio-calculator",
+      "url": "https://abreda.com/tools/aspect-ratio-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-audio-quality",
       "url": "https://abreda.com/tools/audio-quality/",
       "origins": [
@@ -24,6 +31,20 @@
     {
       "siteId": "tb-base64-text-codec",
       "url": "https://abreda.com/tools/base64-text-codec/"
+    },
+    {
+      "siteId": "tb-batch-production-yield",
+      "url": "https://abreda.com/tools/batch-production-yield/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-battery-runtime-calculator",
+      "url": "https://abreda.com/tools/battery-runtime-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
     },
     {
       "siteId": "tb-bulk-file-renamer",
@@ -82,6 +103,20 @@
       ]
     },
     {
+      "siteId": "tb-commute-time-calculator",
+      "url": "https://abreda.com/tools/commute-time-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-concrete-volume-calculator",
+      "url": "https://abreda.com/tools/concrete-volume-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-csv-column-extractor",
       "url": "https://abreda.com/tools/csv-column-extractor/",
       "origins": [
@@ -131,10 +166,24 @@
       ]
     },
     {
+      "siteId": "tb-download-storage-calculator",
+      "url": "https://abreda.com/tools/download-storage-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-dst-embroidery",
       "url": "https://abreda.com/tools/dst-embroidery/",
       "origins": [
         "https://tb-dst-embroidery.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-electricity-cost-comparison",
+      "url": "https://abreda.com/tools/electricity-cost-comparison/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -159,6 +208,13 @@
       ]
     },
     {
+      "siteId": "tb-fabric-length-calculator",
+      "url": "https://abreda.com/tools/fabric-length-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-file-transfer-time-calculator",
       "url": "https://abreda.com/tools/file-transfer-time-calculator/",
       "origins": [
@@ -177,6 +233,13 @@
       "url": "https://abreda.com/tools/gem-photo-inspection/",
       "origins": [
         "https://tb-gem-photo-inspection.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-gravel-volume-calculator",
+      "url": "https://abreda.com/tools/gravel-volume-calculator/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -262,6 +325,13 @@
       ]
     },
     {
+      "siteId": "tb-meeting-cost-calculator",
+      "url": "https://abreda.com/tools/meeting-cost-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-move-evidence",
       "url": "https://abreda.com/tools/move-evidence/",
       "origins": [
@@ -276,10 +346,31 @@
       ]
     },
     {
+      "siteId": "tb-moving-truck-volume",
+      "url": "https://abreda.com/tools/moving-truck-volume/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-option-combinations",
       "url": "https://abreda.com/tools/option-combinations/",
       "origins": [
         "https://tb-option-combinations.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-pace-speed-converter",
+      "url": "https://abreda.com/tools/pace-speed-converter/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-paint-coverage-calculator",
+      "url": "https://abreda.com/tools/paint-coverage-calculator/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -318,6 +409,13 @@
       ]
     },
     {
+      "siteId": "tb-print-resolution-calculator",
+      "url": "https://abreda.com/tools/print-resolution-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-privacy-redactor",
       "url": "https://abreda.com/tools/privacy-redactor/",
       "origins": [
@@ -346,6 +444,13 @@
       ]
     },
     {
+      "siteId": "tb-reading-time-calculator",
+      "url": "https://abreda.com/tools/reading-time-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-recipe-serving-calculator",
       "url": "https://abreda.com/tools/recipe-serving-calculator/",
       "origins": [
@@ -364,6 +469,13 @@
       "url": "https://abreda.com/tools/room-layout-planner/",
       "origins": [
         "https://tb-room-layout-planner.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-screen-pixel-density",
+      "url": "https://abreda.com/tools/screen-pixel-density/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -424,6 +536,13 @@
       "url": "https://abreda.com/tools/sneaker-condition-lab/",
       "origins": [
         "https://tb-sneaker-condition-lab.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-soil-volume-calculator",
+      "url": "https://abreda.com/tools/soil-volume-calculator/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -491,6 +610,13 @@
       ]
     },
     {
+      "siteId": "tb-tile-quantity-calculator",
+      "url": "https://abreda.com/tools/tile-quantity-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-tournament-maker",
       "url": "https://abreda.com/tools/tournament-maker/",
       "origins": [
@@ -548,6 +674,13 @@
       ]
     },
     {
+      "siteId": "tb-wallpaper-roll-calculator",
+      "url": "https://abreda.com/tools/wallpaper-roll-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-warranty-deadline-tracker",
       "url": "https://abreda.com/tools/warranty-deadline-tracker/",
       "origins": [
@@ -559,6 +692,13 @@
       "url": "https://watch-inspection-lab.abreda.com/",
       "origins": [
         "https://tb-watch-inspection-lab.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-water-tank-volume",
+      "url": "https://abreda.com/tools/water-tank-volume/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {

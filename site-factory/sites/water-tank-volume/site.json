@@ -1,0 +1,16 @@
+{
+  "slug": "water-tank-volume",
+  "project": "tb-water-tank-volume",
+  "title": "원통형 물탱크 용량 계산기",
+  "description": "물통의 최대 용량과 현재 물이 차 있는 용량은 다르다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Cylindrical Tank Volume Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

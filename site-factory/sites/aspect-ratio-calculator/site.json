@@ -1,0 +1,16 @@
+{
+  "slug": "aspect-ratio-calculator",
+  "project": "tb-aspect-ratio-calculator",
+  "title": "이미지 가로세로 비율 계산기",
+  "description": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Aspect Ratio Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

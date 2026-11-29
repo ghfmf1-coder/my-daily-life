@@ -1,0 +1,16 @@
+{
+  "slug": "batch-production-yield",
+  "project": "tb-batch-production-yield",
+  "title": "생산 양품률 계산기",
+  "description": "양품률을 비교할 때 검사 기간과 재작업 처리 기준이 다르면 같은 공정도 다른 수치로 표시된다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Production Yield Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

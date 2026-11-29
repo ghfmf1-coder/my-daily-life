@@ -1,0 +1,16 @@
+{
+  "slug": "meeting-cost-calculator",
+  "project": "tb-meeting-cost-calculator",
+  "title": "회의 인건비 계산기",
+  "description": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Meeting Labor Cost Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "battery-runtime-calculator",
+  "project": "tb-battery-runtime-calculator",
+  "title": "배터리 사용 시간 계산기",
+  "description": "배터리 정격 에너지와 연결 기기가 실제로 사용할 수 있는 에너지는 다를 수 있다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Battery Runtime Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

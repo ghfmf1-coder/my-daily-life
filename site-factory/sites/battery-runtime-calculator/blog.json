@@ -1,0 +1,64 @@
+{
+  "slug": "battery-runtime-calculator-guide",
+  "type": "tool",
+  "tool": "battery-runtime-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "배터리 Wh와 소비전력 W로 사용시간 계산하기",
+    "description": "배터리 정격 에너지와 연결 기기가 실제로 사용할 수 있는 에너지는 다를 수 있다.",
+    "problem": "배터리 정격 에너지와 연결 기기가 실제로 사용할 수 있는 에너지는 다를 수 있다. 비상전원이나 야외 장비를 계획할 때는 기기 쪽에서 실제로 꺼낼 수 있는 에너지가 필요하다.",
+    "steps": [
+      [
+        "사용 가능한 에너지 확인하기",
+        "정격 Wh와 제조사가 안내하는 사용 가능 에너지를 구분한다. 변환 손실도 에너지 기준에 반영한다. 배터리 제품 설명에 명목 용량과 사용 가능 용량이 따로 적혀 있으면 사용 가능 값을 옮긴다."
+      ],
+      [
+        "기기 소비전력 확인하기",
+        "실제 연결할 기기의 소비전력을 와트로 기록한다. 여러 기기를 동시에 사용한다면 합산한다. 최대 소비전력과 장시간 사용할 때의 평균 소비전력은 기록지에서 다른 칸에 둔다."
+      ],
+      [
+        "배터리 작동 시간 계산하기",
+        "사용 가능 에너지를 소비전력으로 나눈다. 부하가 일정하지 않으면 시간대별로 에너지 사용량을 따로 계산한다."
+      ]
+    ],
+    "alternative": "기기 전력 소비를 측정할 때 대기 상태와 실제 작동 상태의 소비전력을 구분한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 480 / 120 값을 넣으면 4시간 결과를 확인할 수 있다.",
+    "limits": "온도, 배터리 노화와 보호회로 차단은 실제 작동 시간에 영향을 준다.",
+    "faq": [
+      [
+        "배터리 표기에 Ah만 있으면 어떻게 계산하나요?",
+        "정격 전압과 Ah를 곱해 명목 Wh를 구하고 변환 손실과 사용 가능 잔량을 별도로 확인하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate battery runtime in hours",
+    "description": "A battery's rated energy is not necessarily the energy available to the connected device.",
+    "problem": "A battery's rated energy is not necessarily the energy available to the connected device.",
+    "steps": [
+      [
+        "Find usable watt-hours",
+        "Distinguish rated capacity from manufacturer-stated usable energy and account for applicable conversion losses."
+      ],
+      [
+        "Measure the device load",
+        "Use operating power in watts and add the loads of devices running simultaneously from the same battery."
+      ],
+      [
+        "Divide energy by power",
+        "Divide usable watt-hours by watts for runtime in hours; variable loads require an energy budget over time."
+      ]
+    ],
+    "alternative": "Measure standby and active power separately when a device cycles between operating states.",
+    "toolIntro": "Enter 480 / 120 in the fields shown below, in order. The result expressed to two decimal places or fewer is 4 hours.",
+    "limits": "Temperature, battery aging and protection cutoffs can change real runtime.",
+    "faq": [
+      [
+        "What if the battery label gives amp-hours only?",
+        "Multiply amp-hours by nominal voltage to get rated watt-hours. Check the usable output separately before entering it."
+      ]
+    ]
+  }
+}

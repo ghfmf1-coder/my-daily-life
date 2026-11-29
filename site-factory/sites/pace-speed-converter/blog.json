@@ -1,0 +1,64 @@
+{
+  "slug": "pace-speed-converter-guide",
+  "type": "tool",
+  "tool": "pace-speed-converter",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "달리기 거리와 기록으로 평균 페이스 계산하기",
+    "description": "평균 페이스는 속도와 표현 방식이 다르며 이동 시간과 경과 시간 선택에도 영향을 받는다.",
+    "problem": "평균 페이스는 속도와 표현 방식이 다르며 이동 시간과 경과 시간 선택에도 영향을 받는다. 훈련 기록을 비교하려면 거리 단위, 정지시간 포함 여부와 화면에 표시하는 분·초 형식을 일치시켜야 한다.",
+    "steps": [
+      [
+        "실제 달린 거리 확인하기",
+        "코스 표기나 기록 앱에서 달린 거리의 단위를 확인한다. 킬로미터와 마일을 혼용하지 않는다. 운동 기록이 미터 단위라면 1,000으로 나눠 킬로미터로 바꾼 뒤 도구에 입력한다."
+      ],
+      [
+        "소요 시간을 분으로 바꾸기",
+        "시간과 분과 초로 된 기록을 분 단위로 변환한다. 정지 시간을 포함할지 기준을 먼저 정한다. 기록 앱의 경과 시간과 이동 시간 중 어느 쪽을 비교할지 먼저 정하고 같은 기준을 적용한다."
+      ],
+      [
+        "거리당 소요 시간 계산하기",
+        "전체 분을 거리로 나누면 단위 거리당 페이스가 된다. 소수점 아래 분에 60을 곱해 초로 읽는다. 완주 페이스를 분과 초로 기록하려면 계산값의 소수점 아래에 60을 곱해 초를 구한다."
+      ]
+    ],
+    "alternative": "기록 앱과 비교할 때 킬로미터당 페이스인지 마일당 페이스인지 먼저 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 10 / 52.5 값을 넣으면 5.25분/km 결과를 확인할 수 있다.",
+    "limits": "GPS 측정 오차나 자동 일시정지 설정은 기록 앱과 계산 결과에 차이를 만들 수 있다.",
+    "faq": [
+      [
+        "5.25분/km는 5분 25초라는 뜻인가요?",
+        "소수점 뒤 0.25에 60을 곱하면 15초입니다. 따라서 1km에 5분 15초를 달린 페이스입니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate running pace from distance and time",
+    "description": "Average pace is expressed as time per distance, unlike speed, and depends on how stops are counted.",
+    "problem": "Average pace is expressed as time per distance, unlike speed, and depends on how stops are counted.",
+    "steps": [
+      [
+        "Confirm the recorded distance",
+        "Use the race course distance or your tracked distance and keep kilometres and miles separate."
+      ],
+      [
+        "Convert elapsed time",
+        "Express hours, minutes and seconds as decimal minutes and decide whether stationary time is included."
+      ],
+      [
+        "Calculate time per distance",
+        "Divide elapsed minutes by distance; multiply the fractional part of the pace by 60 to express it in seconds."
+      ]
+    ],
+    "alternative": "Check whether the tracking app displays minutes per mile or per kilometre before comparing results.",
+    "toolIntro": "Enter 10 / 52.5 in the fields shown below, in order. The result expressed to two decimal places or fewer is 5.25 min/km.",
+    "limits": "GPS errors and auto-pause settings can produce differences from a tracking app.",
+    "faq": [
+      [
+        "Does a pace of 5.25 mean 5 minutes 25 seconds?",
+        "Multiply the fractional minute by 60. A quarter of a minute is 15 seconds, so the pace is 5:15 per kilometre."
+      ]
+    ]
+  }
+}

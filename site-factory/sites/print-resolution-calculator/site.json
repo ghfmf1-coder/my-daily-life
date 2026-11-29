@@ -1,0 +1,16 @@
+{
+  "slug": "print-resolution-calculator",
+  "project": "tb-print-resolution-calculator",
+  "title": "사진 인쇄 크기 계산기",
+  "description": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Photo Print Size Calculator",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

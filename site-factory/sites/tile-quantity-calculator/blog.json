@@ -1,0 +1,64 @@
+{
+  "slug": "tile-quantity-calculator-guide",
+  "type": "tool",
+  "tool": "tile-quantity-calculator",
+  "status": "reviewed",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "바닥 타일 수량과 추가 여유분 계산법",
+    "description": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다.",
+    "problem": "바닥 면적만으로 타일 주문량을 결정하면 재단 손실이나 박스 단위 구매를 놓칠 수 있다. 필요 타일 장수와 구매 박스 수를 구분하면 규격이 비슷한 제품을 비교할 때 주문 수량이 뒤섞이지 않는다.",
+    "steps": [
+      [
+        "바닥 실측 면적 구하기",
+        "직사각형이 아닌 공간은 여러 사각형으로 나누어 면적을 계산하고 겹치는 영역 없이 합산한다. 기둥이나 붙박이장 아래를 시공하지 않으면 해당 면적을 제외하고 별도 시공 구역은 더한다."
+      ],
+      [
+        "타일 실제 규격 확인하기",
+        "타일의 가로와 세로 길이를 재거나 제품 규격에서 확인한다. 면적 단위를 바닥과 동일하게 맞춘다. 상품명에 적힌 규격과 실물 크기가 다를 수 있으므로 포장이나 기술 자료의 실측 치수를 확인한다."
+      ],
+      [
+        "여유율과 포장단위 적용하기",
+        "면적을 타일 한 장 면적으로 나눈 결과에 여유율을 반영하고 올림한다. 박스당 장수도 확인한다. 실제 재단 손실을 반영한 장수를 먼저 확정하고, 박스당 장수로 나눈 값은 마지막에 올림한다."
+      ]
+    ],
+    "alternative": "박스 단위 올림은 마지막에 적용한다. 남은 타일은 같은 색상과 생산 로트의 보수용으로 보관할 수 있다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 10 / 25 / 25 / 10 값을 넣으면 176장 결과를 확인할 수 있다.",
+    "limits": "복잡한 모서리나 사선 시공은 실제 재단 배치도 없이 손실 수량을 확정할 수 없다.",
+    "faq": [
+      [
+        "타일이 박스 단위로 판매되면 몇 박스를 주문하나요?",
+        "계산한 장수를 한 박스의 장수로 나눈 후 올림하세요. 서로 다른 규격이나 색상은 별도로 주문량을 계산합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate tile quantities for a floor",
+    "description": "Ordering tiles solely by floor area misses cut waste and carton sizes.",
+    "problem": "Ordering tiles solely by floor area misses cut waste and carton sizes.",
+    "steps": [
+      [
+        "Measure irregular floors",
+        "Divide the room into non-overlapping rectangles and add their measured areas."
+      ],
+      [
+        "Read actual tile dimensions",
+        "Use the product dimensions rather than the nominal tile name and convert all lengths to consistent units."
+      ],
+      [
+        "Apply waste and cartons",
+        "Divide floor area by tile area, add the selected waste allowance, and round up to a whole tile."
+      ]
+    ],
+    "alternative": "Round to carton sizes only after calculating tile count and waste; retain matching spare tiles for repairs.",
+    "toolIntro": "Enter 10 / 25 / 25 / 10 in the fields shown below, in order. The result expressed to two decimal places or fewer is 176 tiles.",
+    "limits": "Diagonal installation and irregular edges require a separate cutting layout.",
+    "faq": [
+      [
+        "How do I turn the tile count into a carton order?",
+        "Divide by the number of tiles per carton and round up. Treat different colors or dimensions as separate orders."
+      ]
+    ]
+  }
+}
