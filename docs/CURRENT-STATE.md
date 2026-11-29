@@ -2,7 +2,10 @@
 
 - 19:55 KST GitHub 확인. 기존 `main` 9b697c554451bde9d4fd652595361338d95b21cf와 [초안 커밋](https://github.com/ghfmf1-coder/my-daily-life/commit/f6d68e453ce1bc37a45ae28f6c525832a43d5f45)은 423c3a7ff7081d647b50f8c4f03f18b5b89cc3cf에서 분기했습니다. 강제 갱신을 사용하지 않으며 초안은 운영 배포 대상에서 제외합니다.
 - [기존 실패 로그](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46234889283)에서 영문 제목 불일치 13건을 확인했고, 수정이 포함된 `main`에서 Python 회귀 테스트 86개가 통과했습니다.
-- 블로그 사진 수량 강제를 제거합니다. 사진 출처와 중복 검사를 유지하고 한영 카드 등록 절차는 [운영 안내](CHATGPT-OPERATIONS.md#아브레다-신규-콘텐츠-등록-및-배포)에 정리했습니다. 해당 변경의 운영 반영은 Actions 및 운영 URL 확인 결과를 따릅니다.
+- 블로그 사진 수량 강제를 제거합니다. 사진 출처와 중복 검사를 유지하고 한영 카드 등록 절차는 [운영 안내](CHATGPT-OPERATIONS.md#아브레다-신규-콘텐츠-등록-및-배포)에 정리했습니다.
+
+- 20:02 KST [PR 33](https://github.com/ghfmf1-coder/my-daily-life/pull/33)의 검증 5개 및 [main 자동 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46254998966) 성공. 배포 SHA `4b74ee7ff06ff338fab86542980ca2f6ff92b828`. Python 87개, CSV·자막·동의 및 Chromium 회귀 통과. 기존 toolbox-hub와 toolbox-admin Pages 프로젝트 사용.
+- 운영 한영 블로그와 대표 앱의 HTTP 응답·canonical·통계 태그를 확인했습니다. [운영 사이트맵](https://abreda.com/sitemap.xml)의 고유 URL 298개에 계산기 초안은 없습니다. Supabase 대표 앱 dry-run 202 및 `accepted:false` 확인. 이 세션에서 일반 ChatGPT 대화의 도구 제공 여부와 Cloudflare Access 안쪽의 관제 UI는 확인하지 못했습니다.
 
 # 2026-11-29 제목 기준 통일 및 발행 차단 수정
 - 사용자 결정: 별명형 제목 및 이전 제목 고정 기준 폐기. 기능 중심 한영 제목을 검색 의도에 맞춰 작성. 기존 URL·서비스 ID 유지.
