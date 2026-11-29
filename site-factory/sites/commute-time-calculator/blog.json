@@ -7,36 +7,36 @@
   "category": "knowledge",
   "ko": {
     "title": "한 달 출퇴근에 쓰는 시간 계산하기",
-    "description": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다.",
-    "problem": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다.",
+    "description": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다.",
+    "problem": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다. 근무표가 바뀌거나 집을 옮길 때는 한 번의 이동 시간보다 실제 한 달에 쓴 시간이 비교하기 쉽다.",
     "steps": [
       [
         "문에서 직장까지 기록하기",
-        "출발부터 직장 도착까지 걸리는 시간을 기록한다. 대중교통 환승과 도보도 포함할지 결정한다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다."
+        "출발부터 직장 도착까지 걸리는 시간을 기록한다. 대중교통 환승과 도보도 포함할지 결정한다. 버스나 지하철을 이용한다면 정류장까지 걷는 시간과 환승 대기 시간도 기록한다."
       ],
       [
         "실제 출근일 확인하기",
-        "달력에서 현장에 출근하는 날을 센다. 휴가와 재택근무일은 출근 횟수에서 제외한다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다."
+        "달력에서 현장에 출근하는 날을 센다. 휴가와 재택근무일은 출근 횟수에서 제외한다. 휴일 근무일도 출근했다면 포함하고 휴가나 재택근무일은 출근일에서 제외한다."
       ],
       [
         "왕복 시간을 월간 합산하기",
-        "편도 소요 시간이 같다면 편도 분에 2와 출근일을 곱한 뒤 60으로 나누어 시간을 구한다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다."
+        "편도 소요 시간이 같다면 편도 분에 2와 출근일을 곱한 뒤 60으로 나누어 시간을 구한다. 하루에 여러 차례 오가는 근무라면 실제 이동별 분을 모두 더하고 마지막에 시간으로 환산한다."
       ]
     ],
-    "alternative": "출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
-    "toolIntro": "한 달 출퇴근에 쓰는 시간 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "왕복 시간과 근무일별 이동 시간이 다르면 각 경로를 따로 합산해야 한다. 출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다.",
+    "alternative": "출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 45 / 20 값을 넣으면 30시간 결과를 확인할 수 있다.",
+    "limits": "왕복 시간과 근무일별 이동 시간이 다르면 각 경로를 따로 합산해야 한다.",
     "faq": [
       [
-        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "출근과 퇴근 시간이 다른 날에는 각각의 분을 기록해 월간 합계에서 편도 두 배 공식을 대신한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
+        "재택근무한 날은 출근일에 포함하나요?",
+        "실제로 이동이 발생한 날만 셉니다. 출근과 퇴근이 다른 날에 이루어졌다면 이동별로 시간을 더하세요."
       ]
     ]
   },
   "en": {
     "title": "How many hours do you commute each month?",
-    "description": "A daily commute is easier to evaluate when its cumulative monthly duration is visible. Record inbound and outbound minutes separately for days with asymmetric travel times.",
-    "problem": "A daily commute is easier to evaluate when its cumulative monthly duration is visible. Record inbound and outbound minutes separately for days with asymmetric travel times.",
+    "description": "A daily commute is easier to evaluate when its cumulative monthly duration is visible.",
+    "problem": "A daily commute is easier to evaluate when its cumulative monthly duration is visible.",
     "steps": [
       [
         "Record door-to-door time",
@@ -51,13 +51,13 @@
         "For equal outbound and return durations, double the one-way minutes, multiply by workdays and divide by 60."
       ]
     ],
-    "alternative": "Record inbound and outbound minutes separately for days with asymmetric travel times. Compare your manual calculation with the browser result using consistent units.",
-    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how many hours do you commute each month?.",
-    "limits": "Different return routes or shift schedules require separate daily totals. Record inbound and outbound minutes separately for days with asymmetric travel times.",
+    "alternative": "Record inbound and outbound minutes separately for days with asymmetric travel times.",
+    "toolIntro": "Enter 45 / 20 in the fields shown below, in order. The result expressed to two decimal places or fewer is 30 hours.",
+    "limits": "Different return routes or shift schedules require separate daily totals.",
     "faq": [
       [
-        "Why might the calculated result differ from the actual measurement?",
-        "Record inbound and outbound minutes separately for days with asymmetric travel times. Apply this check to the actual inputs before comparing the results."
+        "Do work-from-home days count as commute days?",
+        "Count journeys that actually occurred. If a shift produces trips on different dates, add each journey once."
       ]
     ]
   }

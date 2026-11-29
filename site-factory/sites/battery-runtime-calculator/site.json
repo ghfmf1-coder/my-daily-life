@@ -2,7 +2,7 @@
   "slug": "battery-runtime-calculator",
   "project": "tb-battery-runtime-calculator",
   "title": "배터리 사용 시간 계산기",
-  "description": "사용 가능 에너지(Wh),소비 전력(W)을 입력하여 사용 시간(시간)을 계산합니다.",
+  "description": "배터리 정격 에너지와 연결 기기가 실제로 사용할 수 있는 에너지는 다를 수 있다.",
   "approved": true,
   "locales": [
     "ko",

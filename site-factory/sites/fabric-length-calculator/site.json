@@ -2,7 +2,7 @@
   "slug": "fabric-length-calculator",
   "project": "tb-fabric-length-calculator",
   "title": "원단 필요 길이 계산기",
-  "description": "한 장 길이(cm),필요 장수,여유 길이(cm)을 입력하여 원단 길이(m)을 계산합니다.",
+  "description": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다.",
   "approved": true,
   "locales": [
     "ko",

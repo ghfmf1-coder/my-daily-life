@@ -49,7 +49,8 @@ class ConsumerTools(unittest.TestCase):
         from blog_articles import load
         from blog_magazine import head,photo_set
         posts=[p for p in load() if p['published']>='2026-11-27']
-        original=[p for p in posts if p['published']=='2026-11-27']
+        # The historical rollout spans November 27 and 28.
+        original=[p for p in posts if p['published']<'2026-11-29']
         self.assertEqual(len(original),14)
         ids=[]
         for post in posts:

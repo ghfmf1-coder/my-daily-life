@@ -2,7 +2,7 @@
   "slug": "screen-pixel-density",
   "project": "tb-screen-pixel-density",
   "title": "모니터 픽셀 밀도 계산기",
-  "description": "가로 픽셀,세로 픽셀,화면 대각선(inch)을 입력하여 픽셀 밀도(PPI)을 계산합니다.",
+  "description": "같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다.",
   "approved": true,
   "locales": [
     "ko",

@@ -2,7 +2,7 @@
   "slug": "aspect-ratio-calculator",
   "project": "tb-aspect-ratio-calculator",
   "title": "이미지 가로세로 비율 계산기",
-  "description": "원본 너비,원본 높이,새 너비을 입력하여 새 높이을 계산합니다.",
+  "description": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다.",
   "approved": true,
   "locales": [
     "ko",

@@ -7,36 +7,36 @@
   "category": "knowledge",
   "ko": {
     "title": "콘크리트 타설 면적과 두께로 부피 계산하기",
-    "description": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다.",
-    "problem": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다.",
+    "description": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다.",
+    "problem": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다. 거푸집의 내부 면적과 실제 타설 깊이까지 같은 기준에서 재야 주문 수량을 시공팀과 검토할 수 있다.",
     "steps": [
       [
         "거푸집 내부 길이 측정하기",
-        "타설할 구역의 내부 길이와 너비를 미터 단위로 확인한다. 서로 다른 구역은 구분한다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다."
+        "타설할 구역의 내부 길이와 너비를 미터 단위로 확인한다. 서로 다른 구역은 구분한다. 거푸집 바깥쪽에 댄 줄자의 값에는 판 두께가 들어가므로 타설면 양쪽 안쪽을 기준으로 잰다."
       ],
       [
         "실제 타설 두께 확인하기",
-        "설계상 콘크리트 두께를 확인한다. 굴착 깊이 전체를 콘크리트 두께로 사용하지 않는다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다."
+        "설계상 콘크리트 두께를 확인한다. 굴착 깊이 전체를 콘크리트 두께로 사용하지 않는다. 도면에 깊이가 여러 개라면 각 층의 깊이가 적용되는 구역을 구분해 메모한다."
       ],
       [
         "세제곱미터 부피 계산하기",
-        "센티미터 두께를 100으로 나누어 미터로 바꾼 후 길이와 너비와 곱한다. 구역별 부피를 더한다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다."
+        "센티미터 두께를 100으로 나누어 미터로 바꾼 후 길이와 너비와 곱한다. 구역별 부피를 더한다. 치수가 서로 다른 구역은 결과를 각각 계산하고 주문 검토에 사용할 총부피를 합산한다."
       ]
     ],
-    "alternative": "두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
-    "toolIntro": "콘크리트 타설 면적과 두께로 부피 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "부피 계산기는 구조 안전성이나 적절한 콘크리트 배합을 결정하지 않는다. 두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다.",
+    "alternative": "두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 4 / 3 / 12 값을 넣으면 1.44m³ 결과를 확인할 수 있다.",
+    "limits": "부피 계산기는 구조 안전성이나 적절한 콘크리트 배합을 결정하지 않는다.",
     "faq": [
       [
-        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "두께가 다른 부분은 별도 계산하며 실제 주문량과 구조 설계는 시공 담당자에게 확인한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
+        "원형 바닥이나 경사면에도 이 계산을 쓸 수 있나요?",
+        "직사각형과 일정한 두께에 맞춘 방법입니다. 그 밖의 모양은 별도 치수와 단면을 바탕으로 시공 담당자에게 확인하세요."
       ]
     ]
   },
   "en": {
     "title": "How to calculate concrete volume for a rectangular slab",
-    "description": "A slab's surface area alone does not establish the amount of concrete needed. Calculate thickened sections separately and confirm ordering and structural specifications with the contractor.",
-    "problem": "A slab's surface area alone does not establish the amount of concrete needed. Calculate thickened sections separately and confirm ordering and structural specifications with the contractor.",
+    "description": "A slab's surface area alone does not establish the amount of concrete needed.",
+    "problem": "A slab's surface area alone does not establish the amount of concrete needed.",
     "steps": [
       [
         "Measure the form interior",
@@ -51,13 +51,13 @@
         "Convert centimetres of thickness to metres, multiply all three dimensions and sum separately measured zones."
       ]
     ],
-    "alternative": "Calculate thickened sections separately and confirm ordering and structural specifications with the contractor. Compare your manual calculation with the browser result using consistent units.",
-    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate concrete volume for a rectangular slab.",
-    "limits": "A volume calculator cannot determine structural adequacy or concrete mix design. Calculate thickened sections separately and confirm ordering and structural specifications with the contractor.",
+    "alternative": "Calculate thickened sections separately and confirm ordering and structural specifications with the contractor.",
+    "toolIntro": "Enter 4 / 3 / 12 in the fields shown below, in order. The result expressed to two decimal places or fewer is 1.44 m³.",
+    "limits": "A volume calculator cannot determine structural adequacy or concrete mix design.",
     "faq": [
       [
-        "Why might the calculated result differ from the actual measurement?",
-        "Calculate thickened sections separately and confirm ordering and structural specifications with the contractor. Apply this check to the actual inputs before comparing the results."
+        "Does this calculation work for a sloping or circular slab?",
+        "Use the rectangular formula for uniform rectangular sections. Ask the project lead how to measure irregular areas or variable depth."
       ]
     ]
   }

@@ -2,7 +2,7 @@
   "slug": "wallpaper-roll-calculator",
   "project": "tb-wallpaper-roll-calculator",
   "title": "벽지 롤 수량 계산기",
-  "description": "벽 전체 너비(m),벽 높이(m),롤 너비(m),롤 길이(m)을 입력하여 롤 수량을 계산합니다.",
+  "description": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다.",
   "approved": true,
   "locales": [
     "ko",

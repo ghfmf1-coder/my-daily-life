@@ -7,36 +7,36 @@
   "category": "knowledge",
   "ko": {
     "title": "직사각형 화분 흙 용량 리터 계산법",
-    "description": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다.",
-    "problem": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다.",
+    "description": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다.",
+    "problem": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다. 흙 포대를 고르려면 화분 안쪽의 빈 공간 중 실제로 흙을 채울 부분만 재야 한다.",
     "steps": [
       [
         "화분 내부 크기 측정하기",
-        "내부 바닥의 길이와 너비를 센티미터 단위로 잰다. 장식용 외부 손잡이와 테두리는 제외한다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다."
+        "내부 바닥의 길이와 너비를 센티미터 단위로 잰다. 장식용 외부 손잡이와 테두리는 제외한다. 모서리에서 벽 두께가 다르면 화분 상단 외곽이 아니라 흙을 채울 구간의 내부 너비를 잰다."
       ],
       [
         "실제 흙 깊이 정하기",
-        "윗부분 물주기 여유 공간과 별도로 넣을 배수층을 제외한 흙의 깊이를 측정한다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다."
+        "윗부분 물주기 여유 공간과 별도로 넣을 배수층을 제외한 흙의 깊이를 측정한다. 물을 줄 때 흙이 넘치지 않도록 윗부분에 둘 공간과 바닥의 배수층을 깊이에서 제외한다."
       ],
       [
         "흙 용량 리터로 환산하기",
-        "세 변을 곱하여 세제곱센티미터를 얻고 1000으로 나눈다. 판매 포장에 표기된 리터와 비교한다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다."
+        "세 변을 곱하여 세제곱센티미터를 얻고 1000으로 나눈다. 판매 포장에 표기된 리터와 비교한다. 여러 화분에 채울 때는 화분별 결과를 합친 다음 포대에 표시된 실제 리터 수를 비교한다."
       ]
     ],
-    "alternative": "화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
-    "toolIntro": "직사각형 화분 흙 용량 리터 계산법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "아래로 좁아지는 화분에는 직육면체 공식이 정확하지 않다. 화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다.",
+    "alternative": "화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 60 / 25 / 20 값을 넣으면 30L 결과를 확인할 수 있다.",
+    "limits": "아래로 좁아지는 화분에는 직육면체 공식이 정확하지 않다.",
     "faq": [
       [
-        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "화분 내부 치수가 일정하지 않다면 여러 높이에서 폭을 재고 제조사가 안내한 실제 용량을 확인한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
+        "배수층 위에 흙을 넣는 화분은 어떻게 재나요?",
+        "배수층 위부터 흙을 채울 선까지가 흙 깊이입니다. 화분 전체 높이를 쓰면 배수층과 윗부분의 빈 공간까지 포함됩니다."
       ]
     ]
   },
   "en": {
     "title": "How to calculate potting soil for a rectangular planter",
-    "description": "Exterior planter dimensions include the walls and may overstate available soil volume. For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions.",
-    "problem": "Exterior planter dimensions include the walls and may overstate available soil volume. For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions.",
+    "description": "Exterior planter dimensions include the walls and may overstate available soil volume.",
+    "problem": "Exterior planter dimensions include the walls and may overstate available soil volume.",
     "steps": [
       [
         "Measure the interior base",
@@ -51,13 +51,13 @@
         "Multiply the three dimensions and divide by 1000 to obtain litres, then compare with the bag volume."
       ]
     ],
-    "alternative": "For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions. Compare your manual calculation with the browser result using consistent units.",
-    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate potting soil for a rectangular planter.",
-    "limits": "Tapered planters need a different geometric model. For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions.",
+    "alternative": "For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions.",
+    "toolIntro": "Enter 60 / 25 / 20 in the fields shown below, in order. The result expressed to two decimal places or fewer is 30 L.",
+    "limits": "Tapered planters need a different geometric model.",
     "faq": [
       [
-        "Why might the calculated result differ from the actual measurement?",
-        "For tapered containers, check the manufacturer’s internal capacity instead of using the widest external dimensions. Apply this check to the actual inputs before comparing the results."
+        "How do I allow for a drainage layer?",
+        "Measure soil depth from the top of the drainage layer to the planned fill line. Exclude the empty rim at the top."
       ]
     ]
   }

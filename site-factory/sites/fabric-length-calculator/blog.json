@@ -7,36 +7,36 @@
   "category": "knowledge",
   "ko": {
     "title": "원단 여러 장 재단할 때 필요한 길이 계산하기",
-    "description": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다.",
-    "problem": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다.",
+    "description": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다.",
+    "problem": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다. 장수가 많아질수록 시접이 빠지거나 원단 폭에 맞지 않는 배치에서 주문량 차이가 커진다.",
     "steps": [
       [
         "한 장 재단 길이 확인하기",
-        "완성 치수에 시접과 마감에 필요한 길이를 포함하여 실제 한 장을 재단할 길이를 정한다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다."
+        "완성 치수에 시접과 마감에 필요한 길이를 포함하여 실제 한 장을 재단할 길이를 정한다. 한 장의 길이를 적을 때 접는 부분과 마감 봉제에 필요한 길이를 모두 반영한다."
       ],
       [
         "원단 폭과 배치 확인하기",
-        "원단 폭에 재단 조각을 몇 장 나란히 넣을 수 있는지 확인한다. 무늬의 방향도 고려한다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다."
+        "원단 폭에 재단 조각을 몇 장 나란히 넣을 수 있는지 확인한다. 무늬의 방향도 고려한다. 원단의 사용 가능한 폭을 잴 때 양쪽 가장자리 중 재단에 쓰지 않는 부분은 뺀다."
       ],
       [
         "전체 필요 길이 계산하기",
-        "한 줄에 한 장만 배치한다면 재단 길이에 장수를 곱하고 끝부분 정리 여유를 더한다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다."
+        "한 줄에 한 장만 배치한다면 재단 길이에 장수를 곱하고 끝부분 정리 여유를 더한다. 한 줄에 두 장 이상 들어간다면 필요한 조각 수를 줄 수로 바꾸고 줄마다 가장 긴 조각을 기준으로 계산한다."
       ]
     ],
-    "alternative": "재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다. 직접 계산한 값과 웹앱 결과를 비교해 단위가 일치하는지 확인한다.",
-    "toolIntro": "원단 여러 장 재단할 때 필요한 길이 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
-    "limits": "여러 장을 한 줄에 배치하거나 무늬를 맞출 때에는 실제 재단 배치도를 먼저 작성해야 한다. 재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다.",
+    "alternative": "재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다.",
+    "toolIntro": "아래 계산기에 표시된 항목 순서대로 55 / 4 / 15 값을 넣으면 2.35m 결과를 확인할 수 있다.",
+    "limits": "여러 장을 한 줄에 배치하거나 무늬를 맞출 때에는 실제 재단 배치도를 먼저 작성해야 한다.",
     "faq": [
       [
-        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
-        "재단하기 전에 원단 폭과 무늬 방향을 종이에 표시하고 모든 조각이 들어가는지 확인한다. 이 기준을 실제 입력값에 적용한 다음 계산 결과와 비교한다."
+        "여유 길이는 한 장마다 더해야 하나요?",
+        "도구의 여유 길이는 전체에 한 번 더합니다. 조각마다 필요한 시접은 한 장 재단 길이에 먼저 포함하세요."
       ]
     ]
   },
   "en": {
     "title": "How to calculate fabric length for repeated cuts",
-    "description": "Ordering fabric by finished dimensions alone can omit seams and cutting allowances. Sketch the cutting layout with the fabric width and grain direction before placing the order.",
-    "problem": "Ordering fabric by finished dimensions alone can omit seams and cutting allowances. Sketch the cutting layout with the fabric width and grain direction before placing the order.",
+    "description": "Ordering fabric by finished dimensions alone can omit seams and cutting allowances.",
+    "problem": "Ordering fabric by finished dimensions alone can omit seams and cutting allowances.",
     "steps": [
       [
         "Determine the cut length",
@@ -51,13 +51,13 @@
         "For a single piece across the width, multiply cut length by quantity and add any end-trimming allowance."
       ]
     ],
-    "alternative": "Sketch the cutting layout with the fabric width and grain direction before placing the order. Compare your manual calculation with the browser result using consistent units.",
-    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate fabric length for repeated cuts.",
-    "limits": "Multiple pieces across the width and pattern matching require a cutting layout. Sketch the cutting layout with the fabric width and grain direction before placing the order.",
+    "alternative": "Sketch the cutting layout with the fabric width and grain direction before placing the order.",
+    "toolIntro": "Enter 55 / 4 / 15 in the fields shown below, in order. The result expressed to two decimal places or fewer is 2.35 m.",
+    "limits": "Multiple pieces across the width and pattern matching require a cutting layout.",
     "faq": [
       [
-        "Why might the calculated result differ from the actual measurement?",
-        "Sketch the cutting layout with the fabric width and grain direction before placing the order. Apply this check to the actual inputs before comparing the results."
+        "Is extra fabric added once or for every piece?",
+        "The extra-length field is added once. Include a recurring allowance, such as a seam allowance, in the length per piece."
       ]
     ]
   }
