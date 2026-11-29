@@ -4,7 +4,7 @@
 - 해당 도구 10개를 방문 수집 manifest와 기존 수집기 고정 허용 목록 및 Supabase 출처 원장에 추가했습니다. 운영 `toolbox-public-visit` v6 ACTIVE. 10개 모두 dry-run HTTP 202, `diagnostic:true`, `accepted:false`를 직접 확인했습니다. 기존 site ID 및 통계 이력은 보존했습니다.
 - Search Console 페이지별 기록을 바탕으로 기존 Gmail 대용량 첨부와 자막 싱크 글의 한영 제목·설명·첫 문단·오류 대처를 개선했습니다. 검색어별 GSC 조회는 현재 연결에서 확인 불가였습니다. 검색량 검증이 필요한 신규 제작과 Google Ads 설정은 보류합니다. [Cloudflare Pages 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46229879456) 성공. 한영 글 네 페이지의 운영 HTTP 200·canonical·hreflang·제목·설명·첫 문단을 대조했습니다. 운영 사이트맵 298개 고유 URL에 네 주소가 포함됩니다.
 
-- [추가 운영 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46229961535/job/141243333533)에서 90개 방문 수집 점검이 통과했습니다. 후속 성과 대조에서 Audio Quality와 Trip Supplies의 기존 Pages URL과 현재 허브 URL이 달라 집계 연결이 누락되는 것을 확인했습니다. 관제센터 성과 집계에서 이 두 공식 경로를 연결하고 기존 서비스 ID와 통계를 유지합니다. [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46230383015) 성공. 로그인된 관제센터 성과 기록에서 두 도구가 공식 허브 URL로 표시되고 30일 집계가 연결되는 것을 확인했습니다. 2026-11-29 실제 원천 행의 세션·페이지뷰 대조 및 회귀 검사 통과.
+- [추가 운영 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46229961535/job/141243333533)에서 90개 방문 수집 점검이 통과했습니다. 후속 성과 대조에서 Audio Quality와 Trip Supplies의 기존 Pages URL과 현재 허브 URL이 달라 집계 연결이 누락되는 것을 확인했습니다. 관제센터 성과 집계에서 이 두 공식 경로를 연결하고 기존 서비스 ID와 통계를 유지합니다. [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46230383015) 성공. 로그인된 관제센터 성과 기록에서 두 도구가 공식 허브 URL로 표시되고 30일 집계가 연결되는 것을 확인했습니다. 2026-11-29 실제 원천 행의 세션·페이지뷰 대조 및 회귀 검사 통과. [최종 운영 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46230401569/job/141244726442) 성공, 방문 수집 90개·원천 대조 통과·Google 검색 보고 정상.
 
 # 2026-11-29 Google Ads 키워드 플래너 연동
 
