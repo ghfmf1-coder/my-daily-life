@@ -1,8 +1,9 @@
 # 2026-11-29 Google Ads 키워드 플래너 연동
 
-- Supabase 기존 `toolbox-google-ads-oauth` v24 ACTIVE. 기존 v23은 작업 시작 시 GitHub main 소스와 일치했습니다. 기존 OAuth 암호화 저장값은 그대로 재사용합니다. API v26으로 한국·미국의 입력 키워드 과거 지표와 연관 키워드를 분리 조회합니다.
-- 운영 데이터 확인 기준은 [Google Ads 읽기 감사 실행](https://github.com/ghfmf1-coder/my-daily-life/actions/workflows/work-registry-readonly-audit.yml)의 키워드 단계와 [관제센터](https://adminivo.com/next/#keywords)의 로그인 후 실조회입니다. Google Cloud 콘솔 연결은 현재 세션에서 HTTP 403으로 막혔습니다. 프로젝트의 Google Ads API 활성화·Basic/Standard 승인 상태, 운영 수치, 관제센터 배포 및 Plus 직접 호출은 각각 실증 결과로 갱신합니다. 이전 기록의 Worker 전용 토큰 401은 별도 상태입니다.
-- [사용법과 접근 요건](CHATGPT-OPERATIONS.md#google-ads-키워드-시장조사)
+- Supabase 기존 `toolbox-google-ads-oauth` v25 ACTIVE. Google OAuth 갱신 및 Google Ads 계정 목록 조회가 실제로 응답했습니다. v25는 Google Ads v26으로 한국·미국의 입력 키워드 과거 지표와 연관 키워드를 분리 조회합니다.
+- [키워드 실호출 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582991/job/141236051147) 키워드 작업은 끝났으며 결과는 HTTP 409 `account_selection_required`입니다. 직접 연결에서 운영에 사용할 계정을 고유하게 결정할 수 없었습니다. 계정 선택 후 양국 실제 검색량, 월별 검색량, 연관어, 경쟁도, 입찰가를 검증해야 합니다. Google Cloud 콘솔은 작업 세션에서 HTTP 403이었으며 프로젝트의 Basic/Standard 및 키워드 연구 허용 상태는 별도 미확인입니다.
+- [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582915) 완료. 운영 `/next/` 및 API는 비로그인 요청에서 Cloudflare Access 302를 반환합니다. 로컬 인증·라우팅 검사를 통과했고, 운영 로그인 후 화면 및 키워드 결과 검증이 남았습니다.
+- 일반 Plus의 기존 GitHub 읽기 연결로는 임의 키워드에 대한 실시간 API 실행이 검증되지 않았습니다. [사용법과 접근 요건](CHATGPT-OPERATIONS.md#google-ads-키워드-시장조사)
 
 # 2026-11-28 소비자 웹앱·블로그 전체 발행 검증 완료
 
