@@ -1,3 +1,10 @@
+# 2026-11-29 한영 계산기와 가이드 운영 배포
+
+- 20:41 KST [PR 34](https://github.com/ghfmf1-coder/my-daily-life/pull/34)와 [PR 35](https://github.com/ghfmf1-coder/my-daily-life/pull/35) 병합 및 [최종 Pages 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46258243669) 확인. 배포 SHA `d9cc581cff132437ba0e336438d9e970e1f83876`. 기존 toolbox-hub와 toolbox-admin 사용. 역사적 기사 건수 검사의 날짜 범위를 11월 27~28일로 바로잡고 최근 기사까지의 사진 중복 및 언어 링크 검사는 유지했습니다.
+- Python 88개와 CSV·자막·GA4 동의 검사를 통과했습니다. Chromium에서 한영 계산기 40개 정상·경계·오류 입력, 초기화, 언어 전환과 화면 폭을 확인하고 타일·벽지의 소수 경계 수정을 다시 확인했습니다.
+- 운영 80개 페이지 HTTP 200, 각 canonical·상호 hreflang·앱과 가이드 링크, 한영 목록별 20개 및 사이트맵 378개 중 신규 80개 확인. 모든 신규 페이지의 GA4 태그와 앱 사이트 ID 20종의 Supabase dry-run 202를 확인했습니다. 실제 방문 데이터는 생성하지 않았습니다.
+- [Google 자동 점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46258332060)에서 대표 사이트맵 기존 제출·오류 0을 확인했습니다. [네이버 자동 점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46258186882)에서 IndexNow 378개 HTTP 200을 확인했습니다. 실제 색인은 미확인입니다.
+
 # 2026-11-29 콘텐츠 발행 경로 복구
 
 - 19:55 KST GitHub 확인. 기존 `main` 9b697c554451bde9d4fd652595361338d95b21cf와 [초안 커밋](https://github.com/ghfmf1-coder/my-daily-life/commit/f6d68e453ce1bc37a45ae28f6c525832a43d5f45)은 423c3a7ff7081d647b50f8c4f03f18b5b89cc3cf에서 분기했습니다. 강제 갱신을 사용하지 않으며 초안은 운영 배포 대상에서 제외합니다.
