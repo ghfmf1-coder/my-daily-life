@@ -4,7 +4,7 @@ vm.runInContext(stripTypeScriptTypes(fs.readFileSync(__dirname+'/'+file,'utf8'))
 async function call(ua,o=origin,id=siteId,pageLang='ko'){return handler(new Request('https://collector.test',{method:'POST',headers:{origin:o,'user-agent':ua,'sec-fetch-mode':'cors'},body:JSON.stringify({siteId:id,eventId:'00000000-0000-4000-8000-000000000001',isVisit:false,pageLang,dryRun:true})}))}
 assert.equal((await call('curl','https://evil.test')).status,403);assert.equal((await call('curl',origin,'not-an-approved-site')).status,400);
 for(const [ua,type]of[['Googlebot','bot'],['Playwright HeadlessChrome','automated'],['Mozilla/5.0 Chrome/100','unknown'],['missing','unknown']]){const r=await(await call(ua)).json();assert.equal(r.category,type);assert.equal(r.diagnostic,true);assert.equal(r.accepted,false)}assert.equal((await call('Mozilla/5.0',origin,siteId,'invalid')).status,400);assert.equal(writes,0);console.log('PASS:',file,'exact origins/site IDs, four categories and zero diagnostic writes')}
-(async()=>{await check('public-visit-edge/index.ts','tb-camera-lens-check','https://tb-camera-lens-check.pages.dev');await check('legacy-visit-edge/index.ts','catalog-toolbox-hub','https://abreda.com')})().catch(e=>{console.error(e);process.exitCode=1});
+(async()=>{await check('public-visit-edge/index.ts','tb-camera-lens-check','https://tb-camera-lens-check.pages.dev');await check('legacy-visit-edge/index.ts','catalog-toolbox-hub','https://abreda.com');await check('public-visit-edge/index.ts','tb-base64-text-codec','https://abreda.com')})().catch(e=>{console.error(e);process.exitCode=1});
 
 async function duplicateResponse(){
  let handler,inserted=true;
