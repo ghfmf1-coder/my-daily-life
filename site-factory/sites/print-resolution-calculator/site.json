@@ -1,0 +1,13 @@
+{
+  "slug": "print-resolution-calculator",
+  "project": "tb-print-resolution-calculator",
+  "title": "사진 인쇄 크기 계산기",
+  "description": "사진 가로 픽셀,인쇄 해상도(PPI)을 입력하여 인쇄 너비(cm)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Photo Print Size Calculator"
+}

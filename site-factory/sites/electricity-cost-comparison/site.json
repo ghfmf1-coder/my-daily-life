@@ -1,0 +1,13 @@
+{
+  "slug": "electricity-cost-comparison",
+  "project": "tb-electricity-cost-comparison",
+  "title": "가전제품 전기요금 차이 계산기",
+  "description": "기존 소비전력(W),새 소비전력(W),하루 사용시간,전력 단가(kWh당)을 입력하여 연간 요금 차이을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Appliance Energy Cost Comparison"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "concrete-volume-calculator",
+  "project": "tb-concrete-volume-calculator",
+  "title": "콘크리트 부피 계산기",
+  "description": "길이(m),너비(m),두께(cm)을 입력하여 부피(m³)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Concrete Volume Calculator"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "moving-truck-volume",
+  "project": "tb-moving-truck-volume",
+  "title": "이삿짐 박스 총 부피 계산기",
+  "description": "박스 길이(cm),너비(cm),높이(cm),동일 박스 수을 입력하여 총 부피(m³)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Moving Box Volume Calculator"
+}

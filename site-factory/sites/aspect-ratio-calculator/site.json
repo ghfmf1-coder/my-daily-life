@@ -1,0 +1,13 @@
+{
+  "slug": "aspect-ratio-calculator",
+  "project": "tb-aspect-ratio-calculator",
+  "title": "이미지 가로세로 비율 계산기",
+  "description": "원본 너비,원본 높이,새 너비을 입력하여 새 높이을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Aspect Ratio Calculator"
+}
