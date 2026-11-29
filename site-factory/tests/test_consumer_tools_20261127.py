@@ -49,7 +49,8 @@ class ConsumerTools(unittest.TestCase):
         from blog_articles import load
         from blog_magazine import head,photo_set
         posts=[p for p in load() if p['published']>='2026-11-27']
-        self.assertEqual(len(posts),14)
+        original=[p for p in posts if p['published']=='2026-11-27']
+        self.assertEqual(len(original),14)
         ids=[]
         for post in posts:
             for lang in ('ko','en'):
@@ -62,4 +63,4 @@ class ConsumerTools(unittest.TestCase):
                     self.assertIn('hreflang="ko"',markup)
                     self.assertIn('hreflang="en"',markup)
         self.assertEqual(len(ids),len(set(ids)))
-        self.assertEqual(len([p for p in posts if p.get('independent_locales')]),2)
+        self.assertEqual(len([p for p in original if p.get('independent_locales')]),2)
