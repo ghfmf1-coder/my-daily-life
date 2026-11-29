@@ -1,9 +1,9 @@
 # 2026-11-29 Google Ads 키워드 플래너 연동
 
-- Supabase 기존 `toolbox-google-ads-oauth` v25 ACTIVE. Google OAuth 갱신 및 Google Ads 계정 목록 조회가 실제로 응답했습니다. v25는 Google Ads v26으로 한국·미국의 입력 키워드 과거 지표와 연관 키워드를 분리 조회합니다.
-- [키워드 실호출 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582991/job/141236051147) 키워드 작업은 끝났으며 결과는 HTTP 409 `account_selection_required`입니다. 직접 연결에서 운영에 사용할 계정을 고유하게 결정할 수 없었습니다. 계정 선택 후 양국 실제 검색량, 월별 검색량, 연관어, 경쟁도, 입찰가를 검증해야 합니다. Google Cloud 콘솔은 작업 세션에서 HTTP 403이었으며 프로젝트의 Basic/Standard 및 키워드 연구 허용 상태는 별도 미확인입니다.
-- [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582915) 완료. 운영 `/next/` 및 API는 비로그인 요청에서 Cloudflare Access 302를 반환합니다. 로컬 인증·라우팅 검사를 통과했고, 운영 로그인 후 화면 및 키워드 결과 검증이 남았습니다.
-- 일반 Plus의 기존 GitHub 읽기 연결로는 임의 키워드에 대한 실시간 API 실행이 검증되지 않았습니다. [사용법과 접근 요건](CHATGPT-OPERATIONS.md#google-ads-키워드-시장조사)
+- Supabase `toolbox-google-ads-oauth` v25 ACTIVE. 기존 Google OAuth 갱신·계정 목록 조회 및 [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582915)를 확인했습니다. 운영 화면에 로그인하여 키워드 시장조사 메뉴와 연결된 Ads 계정 목록을 확인했습니다.
+- 사용자 선택 계정으로 운영 관제센터에서 실호출했습니다. 한국·한국어 `부가세 계산기`와 미국·영어 `unit price calculator`의 과거 지표 요청을 Google Ads가 모두 HTTP 403 `CUSTOMER_NOT_ENABLED`로 거절했습니다. 월평균·월별 검색량, 연관어, 경쟁도, 입찰가는 미확인입니다.
+- Google 공식 [오류 안내](https://developers.google.com/google-ads/api/docs/best-practices/common-errors)상 계정 등록 미완료 또는 비활성화 때 이 응답이 발생합니다. 선택 계정의 구체적 상태와 프로젝트의 Basic/Standard 키워드 연구 허용 여부는 아직 확인되지 않았습니다. [앞선 자동 점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582991/job/141236051147)의 HTTP 409는 계정 자동 선택 단계 결과입니다.
+- 일반 Plus의 기존 GitHub 읽기 연결을 통한 임의 키워드 직접 호출은 미확인입니다. [사용법과 접근 요건](CHATGPT-OPERATIONS.md#google-ads-키워드-시장조사)
 
 # 2026-11-28 소비자 웹앱·블로그 전체 발행 검증 완료
 
