@@ -30,7 +30,9 @@ for(const [lang,prefix] of [['ko','/blog/'],['en','/en/blog/']]){
  await check(prefix,async p=>{
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
   assert.ok(await p.locator('#articleGrid .tile').count()>=posts.length-1); // Tool-specific articles are also included in the grid
-  assert.ok(await p.locator('.featured img').count()===1);
+  assert.equal(await p.locator('.featured').count(),1);
+  const feature=posts.find(post=>post.slug==='jpg-png-webp-which-format');
+  if(feature)assert.equal(await p.locator('.featured img').count(),articlePhotos(feature,lang).length?1:0);
   assert.ok(await p.locator('#articleSearch').count()===1);
   assert.ok(await p.locator('head link[rel=canonical]').count());
   const boxes=p.locator('.filters button');

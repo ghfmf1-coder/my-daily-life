@@ -57,7 +57,7 @@ def build_packets():
                              for lang in langs} for channel in selected}
         packets.append({
            "slug":slug,"title":title,"description":description,"url":url,"guid_base":guid_base,
-           "title_en":title_en,
+           **({"title_en":title_en} if title_en else {}),
            "langs":langs,"status":"draft-ready" if verified_copy else "needs-editorial-review",
            "copy":{lang:copy[lang] for lang in langs} if verified_copy else {},
            "recommendedChannels":selected,"shareLinks":sharelinks

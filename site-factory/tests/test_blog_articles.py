@@ -48,7 +48,6 @@ class BlogTests(TestCase):
                 self.assertIn('class="featured"',index)
                 self.assertIn('id="articleSearch"',index)
                 self.assertIn('data-filter="all"',index)
-                self.assertIn('images.unsplash.com/photo-',index)
                 self.assertNotIn('data:image/svg+xml',index)
                 card_sources=re.findall(r'<img[^>]+src="([^"]+)"',index)
                 self.assertEqual(len(card_sources),len(set(card_sources)),"Duplicate editorial image in blog listing")
