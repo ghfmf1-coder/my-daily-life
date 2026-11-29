@@ -65,7 +65,7 @@ def check_language(lang,data):
     if lang=='en' and re.search('[가-힣]',data['title']):raise ValueError('English title not translated')
     if lang=='ko' and not re.search('[가-힣]',data['title']):raise ValueError('Korean title missing')
 def load():
-    """Return only source-reviewed bilingual articles with a licensed, relevant photo.
+    """Return source-reviewed bilingual articles and validate any supplied photos.
 
     Informational articles can stand on their own without any tool link.
     The normal new-tool publishing gate still requires reviewed bilingual copy.
@@ -73,7 +73,15 @@ def load():
     files=sorted(CONTENT.glob('*.json'))+sorted(SITES.glob('*/blog.json'))+sorted((ROOT.parent/'work-sites').glob('*/blog.json'))
     media_path=ROOT/'content'/'blog-media.json'
     media=json.loads(media_path.read_text(encoding='utf-8'))['entries']
-    posts=[];seen=set();tools=set();photo_ids=set()
+    posts=[];seen=set();tools=set();photo_ids=set();titles={'ko':set(),'en':set()}
+    from factory import read_site, site_list
+    from hub_domains import ROUTES
+    public_roots=[SITES/slug/'public' for slug in site_list() if read_site(slug)[0]['approved']]
+    public_roots.extend(ROOT.parent/'work-sites'/r['slug']/'public' for r in ROUTES if r['source']=='work')
+    for public in public_roots:
+        for file in public.rglob('*'):
+            if file.suffix in ('.html','.css','.js','.mjs','.svg','.json') and file.is_file():
+                photo_ids.update(re.findall(r'https://images[.]unsplash[.]com/photo-[\w-]+',file.read_text(encoding='utf-8',errors='ignore')))
     for file in files:
         p=json.loads(file.read_text(encoding='utf-8'))
         if p.get('status')!='reviewed':
@@ -112,36 +120,41 @@ def load():
         published_date=dt.date.fromisoformat(date)
         if p.get('updated') and dt.date.fromisoformat(p['updated']) < published_date:
             raise ValueError('Revision date precedes publication: '+slug)
-        check_language('ko',p.get('ko'));check_language('en',p.get('en'))
-        visual=media.get(slug) or p.get('media')
-        if not isinstance(visual,dict) or not isinstance(visual.get('image'),dict):
-            raise ValueError('Reviewed article requires curated image and usage rights: '+slug)
+        for lang in ('ko','en'):
+            check_language(lang,p.get(lang))
+            title=' '.join(p[lang]['title'].split()).casefold()
+            if title in titles[lang]:
+                raise ValueError('Duplicate blog title: '+slug+' '+lang)
+            titles[lang].add(title)
+        visual=media.get(slug, p.get('media', {'category': p.get('category', 'knowledge')}))
+        if not isinstance(visual,dict):
+            raise ValueError('Invalid editorial media: '+slug)
         if visual.get('category') not in ('photo','document','daily','money','privacy','knowledge'):
             raise ValueError('Invalid editorial category: '+slug)
+        cover=visual.get('image')
         localized=visual.get('photos')
-        # New articles must use independent, curated photo sets in each language.
-        # Legacy articles retain their existing published media.
-        if date >= '2026-11-27' and not localized:
-            raise ValueError('New articles require separate Korean and English photo sets: '+slug)
-        if localized:
-            if not isinstance(localized,dict) or set(localized)!= {'ko','en'}:
-                raise ValueError('Missing localized photos: '+slug)
-            for locale in ('ko','en'):
-                if not isinstance(localized[locale],list) or not 3<=len(localized[locale])<=6:
-                    raise ValueError('Three to six photos required per language: '+slug)
-            images=localized['ko']+localized['en']
-            if visual['image'] != localized['ko'][0]:
+        if 'photos' in visual:
+            if (not isinstance(localized,dict) or localized.keys()-{'ko','en'}
+                or any(not isinstance(photos,list) for photos in localized.values())):
+                raise ValueError('Invalid localized photo lists: '+slug)
+            if cover is not None and cover != next(iter(localized.get('ko',[])),None):
                 raise ValueError('Legacy image field must reference the Korean cover: '+slug)
+            images=localized.get('ko',[])+localized.get('en',[])
         else:
-            images=[visual['image']]
+            images=[cover] if 'image' in visual else []
         for img in images:
-            if not isinstance(img,dict) or not img.get('url','').startswith('https://images.unsplash.com/photo-'):
+            if not isinstance(img,dict) or not re.fullmatch(r'https://images[.]unsplash[.]com/photo-[\w-]+(?:\?[^<>\s]*)?', str(img.get('url',''))):
                 raise ValueError('Unknown or unapproved image source: '+slug)
-            if not img.get('source','').startswith('https://unsplash.com/photos/'):
+            if not re.fullmatch(r'https://unsplash[.]com/photos/[\w-]+/?', str(img.get('source',''))):
                 raise ValueError('Image license attribution source missing: '+slug)
             for locale in ('ko','en'):
-                if len(str(img.get('alt',{}).get(locale,'')))<15:
+                if not isinstance(img.get('alt'),dict) or len(str(img['alt'].get(locale,'')).strip())<15:
                     raise ValueError('Descriptive '+locale+' alt text required: '+slug)
+            if not isinstance(img.get('caption'),dict) or any(
+                not isinstance(img['caption'].get(lang),str) or not img['caption'][lang].strip()
+                for lang in ('ko','en')
+            ):
+                raise ValueError('Localized photo caption required: '+slug)
             photo_id=img['url'].split('?')[0]
             if photo_id in photo_ids:
                 raise ValueError('Duplicate published photo: '+photo_id+' in '+slug)

@@ -35,7 +35,6 @@ class ConsumerTools(unittest.TestCase):
             for post in selected:
                 for lang,prefix in [('ko',''),('en','en/')]:
                     photos=photo_set(post,lang)
-                    self.assertEqual(len(photos),3)
                     ids.extend(q['url'].split('?')[0] for q in photos)
                     page=out/prefix/'blog'/post['slug']/'index.html'
                     html=page.read_text()
@@ -55,7 +54,6 @@ class ConsumerTools(unittest.TestCase):
         for post in posts:
             for lang in ('ko','en'):
                 photos=photo_set(post,lang)
-                self.assertEqual(len(photos),3)
                 ids.extend(q['url'].split('?')[0] for q in photos)
                 markup=head(lang,post)
                 if post.get('independent_locales'):

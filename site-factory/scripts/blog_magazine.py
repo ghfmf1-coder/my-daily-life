@@ -62,11 +62,15 @@ def sized_url(original,width):
     return original.split('?')[0]+'?auto=format&fit=crop&w='+str(width)+'&q=76'
 def photo_set(post,lang):
     media=post['media']
-    return media.get('photos',{}).get(lang,[media['image']])
+    if 'photos' in media:
+        return media['photos'].get(lang,[])
+    return [media['image']] if 'image' in media else []
 
 def image_tag(post,lang,cls='',is_hero=False,photo=None):
     """Actual licensed photo selected and credited for this exact article."""
-    photo=photo or photo_set(post,lang)[0]
+    photos=photo_set(post,lang)
+    if not photos:return ''
+    photo=photo or photos[0]
     src=sized_url(photo['url'],1200 if is_hero else 720)
     widths=(480,720,960,1200) if is_hero else (320,480,720)
     srcset=', '.join(sized_url(photo['url'],w)+' '+str(w)+'w' for w in widths)
@@ -91,18 +95,23 @@ def head(lang,post=None):
         meta+='<link rel="alternate" hreflang="en" href="'+E(en)+'"><link rel="alternate" hreflang="x-default" href="'+E(ko)+'">'
     meta+='<meta property="og:site_name" content="ABREDA"><meta property="og:type" content="'+('website' if info else 'article')+'">'
     meta+='<meta property="og:title" content="'+E(title)+'"><meta property="og:description" content="'+E(desc)+'">'
-    meta+='<meta property="og:url" content="'+E(url)+'"><meta name="twitter:card" content="summary_large_image">'
+    photos=photo_set(post,lang) if post else []
+    card_type='summary_large_image' if photos else 'summary'
+    meta+='<meta property="og:url" content="'+E(url)+'"><meta name="twitter:card" content="'+card_type+'">'
     if post:
         meta+='<meta property="article:published_time" content="'+E(post['published'])+'">'
         if post.get('updated'):
             meta+='<meta property="article:modified_time" content="'+E(post['updated'])+'">'
         meta+='<meta property="article:section" content="'+E(cat_name(post,lang))+'">'
-        meta+='<meta property="og:image" content="'+E(sized_url(photo_set(post,lang)[0]['url'],1200))+'">'
+        if photos:
+            meta+='<meta property="og:image" content="'+E(sized_url(photos[0]['url'],1200))+'">'
 
         org={'@type':'Organization','name':'ABREDA','url':'https://abreda.com/'}
         schema={'@context':'https://schema.org','@type':'BlogPosting','headline':title,'description':desc,'inLanguage':lang,
                 'url':url,'mainEntityOfPage':{'@type':'WebPage','@id':url},'datePublished':post['published'],
-                'author':org,'publisher':org,'image':[sized_url(photo_set(post,lang)[0]['url'],1200)]}
+                'author':org,'publisher':org}
+        if photos:
+            schema['image']=[sized_url(photos[0]['url'],1200)]
         if post.get('updated'):
             schema['dateModified']=post['updated']
         breadcrumb={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
@@ -110,7 +119,7 @@ def head(lang,post=None):
             {'@type':'ListItem','position':2,'name':title,'item':url}]}
         for obj in [schema,breadcrumb]:
             meta+='<script type="application/ld+json">'+json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>'
-    return meta+'<style>'+CSS+'</style></head>'
+    return meta+'<style>'+CSS+'.featured.text-only{grid-template-columns:minmax(0,1fr)}</style></head>'
 def mast(lang):
     ko=lang=='ko'
     return '<header class="mast"><div class="wrap mast-in"><a class="brand" href="'+('/' if ko else '/en/')+'">'+label(lang,'아브레다','ABREDA')+'<small>THE PRACTICAL WEB</small></a><nav class="nav" aria-label="'+label(lang,'사이트 메뉴','Site menu')+'"><a href="'+href(lang)+'" aria-current="page">'+label(lang,'매거진','Magazine')+'</a><a href="'+('/' if ko else '/en/')+'">'+label(lang,'무료 도구','Free tools')+'</a><a class="switch" href="'+href('en' if ko else 'ko')+'" hreflang="'+('en' if ko else 'ko')+'">'+label(lang,'English','한국어')+'</a></nav></div></header>'
@@ -119,8 +128,10 @@ def foot(lang):
     return '<footer class="wrap footer">© ABREDA · <a href="'+root+'privacy">'+label(lang,'개인정보처리방침','Privacy policy')+'</a> · <a href="'+root+'contact/">'+label(lang,'문의','Contact')+'</a> · <a href="'+href(lang)+'">'+label(lang,'전체 글','All articles')+'</a></footer>'
 def tile(p,lang):
     d=p[lang];link=href(lang,p['slug'])
+    image=image_tag(p,lang)
+    thumbnail=('<a class="tile-image" href="'+E(link)+'" aria-label="'+E(d['title'])+'">'+image+'</a>') if image else ''
     return ('<article class="tile" data-category="'+E(p['media']['category'])+'" data-search="'+E(d['title']+' '+d['description'])+'">'
-            '<a class="tile-image" href="'+E(link)+'" aria-label="'+E(d['title'])+'">'+image_tag(p,lang)+'</a>'
+            +thumbnail+
             '<div class="tile-body"><span class="cat">'+E(cat_name(p,lang))+'</span>'
             '<span class="date"><time datetime="'+E(p['published'])+'">'+E(p['published'])+'</time> · '
             +label(lang,'아브레다 편집','ABREDA Editorial')+'</span>'
@@ -133,7 +144,10 @@ def listing(posts,lang):
     h=head(lang)+'<body>'+mast(lang)+'<main class="wrap">'
     h+='<section class="intro"><span class="kicker">ABREDA EDITORIAL</span><h1>'+label(lang,'알아두면 쓸모 있는<br>디지털 생활 가이드','Practical answers for<br>your digital life')+'</h1>'
     h+='<p>'+label(lang,'사진, 문서, 업무, 개인정보까지. 가짜 수치 없이 해결 방법을 먼저 설명하고, 필요한 도구만 소개합니다.','Clear solutions for photos, documents, everyday tasks and privacy—with real steps before any product links.')+'</p></section>'
-    h+='<section class="featured" aria-label="'+label(lang,'추천 글','Featured article')+'"><a class="featured-photo" href="'+E(href(lang,main['slug']))+'">'+image_tag(main,lang,is_hero=True)+'</a>'
+    featured_image=image_tag(main,lang,is_hero=True)
+    h+='<section class="featured'+('' if featured_image else ' text-only')+'" aria-label="'+label(lang,'추천 글','Featured article')+'">'
+    if featured_image:
+        h+='<a class="featured-photo" href="'+E(href(lang,main['slug']))+'">'+featured_image+'</a>'
     h+='<div class="featured-body"><span class="cat">'+E(cat_name(main,lang))+'</span><h2><a href="'+E(href(lang,main['slug']))+'">'+E(main[lang]['title'])+'</a></h2>'
     h+='<p>'+E(main[lang]['description'])+'</p><a class="action" href="'+E(href(lang,main['slug']))+'">'+label(lang,'이 글 읽기 →','Read this feature →')+'</a></div></section>'
     h+='<section aria-label="'+label(lang,'모든 글','Article archive')+'"><div class="filter-panel"><h2 class="section-title">'+label(lang,'최신 글과 실용 정보','Browse practical articles')+'</h2>'
@@ -169,9 +183,11 @@ def article(post,lang,posts):
     if post.get('updated'):
         h+='<p class="date">'+label(lang,'최종 수정: ','Updated: ')+'<time datetime="'+E(post['updated'])+'">'+E(post['updated'])+'</time></p>'
     h+='<h1>'+E(d['title'])+'</h1><p class="lead">'+E(d['description'])+'</p></header>'
-    image=photo_set(post,lang)[0]
-    h+='<figure class="hero">'+image_tag(post,lang,is_hero=True)+'<figcaption>'+E(image['caption'][lang])+' · '
-    h+='<a href="'+E(image['source'])+'" rel="noopener noreferrer" target="_blank">'+label(lang,'사진 출처: Unsplash 원본','Photo source: Unsplash original')+'</a></figcaption></figure>'
+    photos=photo_set(post,lang)
+    if photos:
+        image=photos[0]
+        h+='<figure class="hero">'+image_tag(post,lang,is_hero=True)+'<figcaption>'+E(image['caption'][lang])+' · '
+        h+='<a href="'+E(image['source'])+'" rel="noopener noreferrer" target="_blank">'+label(lang,'사진 출처: Unsplash 원본','Photo source: Unsplash original')+'</a></figcaption></figure>'
     toc=[('problem',label(lang,'무엇이 문제인가요?','What is the problem?')),('steps',label(lang,'순서대로 해결하기','Step-by-step solution')),('alternative',label(lang,'다른 해결 방법','Alternative method')),('limits',label(lang,'해결되지 않는 경우','Known limitations')),('faq',label(lang,'자주 묻는 질문','Frequently asked questions'))]
     if sources:toc.append(('sources',label(lang,'공식 참고자료','Primary sources')))
     h+='<nav class="toc" aria-label="'+label(lang,'목차','Table of contents')+'"><strong>'+label(lang,'이 글의 내용','On this page')+'</strong><ul>'
@@ -179,7 +195,7 @@ def article(post,lang,posts):
     h+='</ul></nav>'
     h+='<section aria-labelledby="problem"><h2 id="problem">'+E(toc[0][1])+'</h2><p>'+E(d['problem'])+'</p></section>'
     h+='<section aria-labelledby="steps"><h2 id="steps">'+E(toc[1][1])+'</h2><ol class="steps">'
-    extra=photo_set(post,lang)[1:]
+    extra=photos[1:]
     for i,(heading,body) in enumerate(d['steps']):
         h+='<li><h3>'+E(heading)+'</h3><p>'+E(body)+'</p>'
         if i<len(extra):

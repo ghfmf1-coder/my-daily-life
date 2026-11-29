@@ -17,6 +17,11 @@ async function check(path,fn){
 const contentDir='site-factory/content/blog';
 const jsonFiles=(await readdir(contentDir)).filter(name=>name.endsWith('.json'));
 const posts=(await Promise.all(jsonFiles.map(async name=>JSON.parse(await readFile(contentDir+'/'+name,'utf8'))))).filter(post=>post.status==='reviewed');
+const mediaRegistry=JSON.parse(await readFile('site-factory/content/blog-media.json','utf8')).entries;
+function articlePhotos(post,lang){
+ const media=mediaRegistry[post.slug] ?? post.media ?? {};
+ return media.photos ? media.photos[lang] ?? [] : media.image ? [media.image] : [];
+}
 const infoSet=new Set(posts.filter(post=>post.type==='information').map(post=>post.slug));
 const independentSet=new Set(posts.filter(post=>post.independent_locales).map(post=>post.slug));
 const hrefs=posts.map(post=>post.slug);
@@ -42,12 +47,16 @@ for(const [lang,prefix] of [['ko','/blog/'],['en','/en/blog/']]){
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
   assert.ok(await p.locator('article ol.steps li').count()>=3);
   assert.equal(await p.locator('.cta a').count(),infoSet.has(slug)?0:1);
-  assert.equal(await p.locator('article figure.hero img').count(),1);
-  const img=p.locator('article figure.hero img');
-  assert.ok((await img.getAttribute('alt')).trim().length>=18,'Descriptive localized image alt text required');
-  assert.match(await img.getAttribute('src'),/^https:\/\/images\.unsplash\.com\/photo-/);
-  assert.match(await p.locator('article figure.hero figcaption').innerText(),/사진 출처|Photo source/i);
-  assert.ok(await p.locator('head meta[property="og:image"]').count());
+  const photos=articlePhotos(posts.find(post=>post.slug===slug),lang);
+  const images=p.locator('article figure.hero img, article figure.article-photo img');
+  assert.equal(await images.count(),photos.length);
+  for(const [index,photo] of photos.entries()){
+   const img=images.nth(index);
+   assert.ok((await img.getAttribute('alt')).trim().length>=15);
+   assert.equal((await img.getAttribute('src')).split('?')[0],photo.url.split('?')[0]);
+  }
+  if(photos.length)assert.match(await p.locator('article figure.hero figcaption').innerText(),/사진 출처|Photo source/i);
+  assert.equal(await p.locator('head meta[property="og:image"]').count(),photos.length?1:0);
   if(independentSet.has(slug)){
    assert.equal(await p.locator('head link[hreflang]').count(),0);
    assert.equal(await p.locator('.article-bottom a[hreflang]').count(),0);
@@ -126,7 +135,7 @@ for(const [lang,prefix] of [['ko','/'],['en','/en/']]){
  });
  for(const post of allNew)await check(prefix+'blog/'+post.slug+'/',async p=>{
    const photos=p.locator('article figure.hero img, article figure.article-photo img');
-   assert.equal(await photos.count(),3);
+   assert.equal(await photos.count(),articlePhotos(post,lang).length);
    for(const img of await photos.all()){
     const src=(await img.getAttribute('src')).split('?')[0];
     assert.match(src,/^https:\/\/images\.unsplash\.com\/photo-/);
