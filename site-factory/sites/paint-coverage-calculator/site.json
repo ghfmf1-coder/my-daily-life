@@ -1,0 +1,12 @@
+{
+  "slug": "paint-coverage-calculator",
+  "project": "tb-paint-coverage-calculator",
+  "title": "페인트 필요량 계산기",
+  "description": "칠할 면적(m²),1L당 도포면적(m²),칠하는 횟수을 입력하여 필요량(L)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only"
+}

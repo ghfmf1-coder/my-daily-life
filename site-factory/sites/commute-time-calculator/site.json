@@ -1,0 +1,12 @@
+{
+  "slug": "commute-time-calculator",
+  "project": "tb-commute-time-calculator",
+  "title": "월간 출퇴근 시간 계산기",
+  "description": "편도 출퇴근 시간(분),월 출근일을 입력하여 월 출퇴근 시간(시간)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only"
+}

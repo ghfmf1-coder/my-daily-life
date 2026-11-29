@@ -1,0 +1,12 @@
+{
+  "slug": "tile-quantity-calculator",
+  "project": "tb-tile-quantity-calculator",
+  "title": "바닥 타일 필요 수량 계산기",
+  "description": "바닥 면적(m²),타일 너비(cm),타일 길이(cm),여유율(%)을 입력하여 타일 개수을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only"
+}

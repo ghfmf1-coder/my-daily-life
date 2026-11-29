@@ -1,0 +1,12 @@
+{
+  "slug": "gravel-volume-calculator",
+  "project": "tb-gravel-volume-calculator",
+  "title": "자갈 필요 부피 계산기",
+  "description": "시공 면적(m²),자갈 깊이(cm)을 입력하여 부피(m³)을 계산합니다.",
+  "approved": false,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only"
+}
