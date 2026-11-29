@@ -62,10 +62,11 @@ def sized_url(original,width):
     return original.split('?')[0]+'?auto=format&fit=crop&w='+str(width)+'&q=76'
 def photo_set(post,lang):
     media=post['media']
-    return media.get('photos',{}).get(lang,[media['image']])
+    return media.get('photos',{}).get(lang,[media['image']] if media.get('image') else [])
 
 def image_tag(post,lang,cls='',is_hero=False,photo=None):
     """Actual licensed photo selected and credited for this exact article."""
+    if not photo_set(post,lang) and photo is None:return ''
     photo=photo or photo_set(post,lang)[0]
     src=sized_url(photo['url'],1200 if is_hero else 720)
     widths=(480,720,960,1200) if is_hero else (320,480,720)
@@ -97,12 +98,13 @@ def head(lang,post=None):
         if post.get('updated'):
             meta+='<meta property="article:modified_time" content="'+E(post['updated'])+'">'
         meta+='<meta property="article:section" content="'+E(cat_name(post,lang))+'">'
-        meta+='<meta property="og:image" content="'+E(sized_url(photo_set(post,lang)[0]['url'],1200))+'">'
+        if photo_set(post,lang):meta+='<meta property="og:image" content="'+E(sized_url(photo_set(post,lang)[0]['url'],1200))+'">'
 
         org={'@type':'Organization','name':'ABREDA','url':'https://abreda.com/'}
         schema={'@context':'https://schema.org','@type':'BlogPosting','headline':title,'description':desc,'inLanguage':lang,
                 'url':url,'mainEntityOfPage':{'@type':'WebPage','@id':url},'datePublished':post['published'],
-                'author':org,'publisher':org,'image':[sized_url(photo_set(post,lang)[0]['url'],1200)]}
+                'author':org,'publisher':org}
+        if photo_set(post,lang):schema['image']=[sized_url(photo_set(post,lang)[0]['url'],1200)]
         if post.get('updated'):
             schema['dateModified']=post['updated']
         breadcrumb={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
@@ -120,7 +122,7 @@ def foot(lang):
 def tile(p,lang):
     d=p[lang];link=href(lang,p['slug'])
     return ('<article class="tile" data-category="'+E(p['media']['category'])+'" data-search="'+E(d['title']+' '+d['description'])+'">'
-            '<a class="tile-image" href="'+E(link)+'" aria-label="'+E(d['title'])+'">'+image_tag(p,lang)+'</a>'
+             + ('<a class="tile-image" href="'+E(link)+'" aria-label="'+E(d['title'])+'">'+image_tag(p,lang)+'</a>' if photo_set(p,lang) else '') +
             '<div class="tile-body"><span class="cat">'+E(cat_name(p,lang))+'</span>'
             '<span class="date"><time datetime="'+E(p['published'])+'">'+E(p['published'])+'</time> · '
             +label(lang,'아브레다 편집','ABREDA Editorial')+'</span>'
@@ -169,9 +171,10 @@ def article(post,lang,posts):
     if post.get('updated'):
         h+='<p class="date">'+label(lang,'최종 수정: ','Updated: ')+'<time datetime="'+E(post['updated'])+'">'+E(post['updated'])+'</time></p>'
     h+='<h1>'+E(d['title'])+'</h1><p class="lead">'+E(d['description'])+'</p></header>'
-    image=photo_set(post,lang)[0]
-    h+='<figure class="hero">'+image_tag(post,lang,is_hero=True)+'<figcaption>'+E(image['caption'][lang])+' · '
-    h+='<a href="'+E(image['source'])+'" rel="noopener noreferrer" target="_blank">'+label(lang,'사진 출처: Unsplash 원본','Photo source: Unsplash original')+'</a></figcaption></figure>'
+    if photo_set(post,lang):
+        image=photo_set(post,lang)[0]
+        h+='<figure class="hero">'+image_tag(post,lang,is_hero=True)+'<figcaption>'+E(image['caption'][lang])+' · '
+        h+='<a href="'+E(image['source'])+'" rel="noopener noreferrer" target="_blank">'+label(lang,'사진 출처: Unsplash 원본','Photo source: Unsplash original')+'</a></figcaption></figure>'
     toc=[('problem',label(lang,'무엇이 문제인가요?','What is the problem?')),('steps',label(lang,'순서대로 해결하기','Step-by-step solution')),('alternative',label(lang,'다른 해결 방법','Alternative method')),('limits',label(lang,'해결되지 않는 경우','Known limitations')),('faq',label(lang,'자주 묻는 질문','Frequently asked questions'))]
     if sources:toc.append(('sources',label(lang,'공식 참고자료','Primary sources')))
     h+='<nav class="toc" aria-label="'+label(lang,'목차','Table of contents')+'"><strong>'+label(lang,'이 글의 내용','On this page')+'</strong><ul>'

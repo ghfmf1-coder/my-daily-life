@@ -46,3 +46,7 @@
 - AI 작성 초안은 사실관계, 링크 유효성, 제품 기능, 지역별 설명을 검수한 뒤 공개한다. 인위적인 분량·발행량 목표 때문에 품질 검수를 생략하지 않는다.
 - 기존에 공개된 2026-11-11 기사 20편(한국어/영어 각 20편)은 독립적인 언어별 편집 심사를 아직 통과한 것으로 간주하지 않는다. 단순 번역·반복 문단·주제 부적합 이미지가 발견되면 수정 또는 색인 보류를 우선한다.
 - 참고: Google Search Central, Spam policies https://developers.google.com/search/docs/essentials/spam-policies ; Managing multi-regional and multilingual sites https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+
+## 2026-11-29 editorial update
+- No mandatory photo count. Use real licensed photos or actual screenshots only where they aid understanding; text-only articles are allowed. Existing media and two-column layout remain. Never reuse photos across articles.
+- Use selected Korean and English guides as tool-linked articles rather than generating additional redundant guides. Actual demand evidence is preferred; external market indicators may be used as candidate evidence when official volume is unavailable, clearly labeled. Never invent search volumes.
