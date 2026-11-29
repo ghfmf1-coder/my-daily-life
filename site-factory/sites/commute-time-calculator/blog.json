@@ -1,0 +1,64 @@
+{
+  "slug": "commute-time-calculator-guide",
+  "type": "tool",
+  "tool": "commute-time-calculator",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "한 달 출퇴근에 쓰는 시간 계산하기",
+    "description": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다.",
+    "problem": "출퇴근 시간은 매일 반복되지만 월 단위 누적량을 확인하지 않으면 비교하기 어렵다.",
+    "steps": [
+      [
+        "문에서 직장까지 기록하기",
+        "출발부터 직장 도착까지 걸리는 시간을 기록한다. 대중교통 환승과 도보도 포함할지 결정한다."
+      ],
+      [
+        "실제 출근일 확인하기",
+        "달력에서 현장에 출근하는 날을 센다. 휴가와 재택근무일은 출근 횟수에서 제외한다."
+      ],
+      [
+        "왕복 시간을 월간 합산하기",
+        "편도 소요 시간이 같다면 편도 분에 2와 출근일을 곱한 뒤 60으로 나누어 시간을 구한다."
+      ]
+    ],
+    "alternative": "편도 소요 시간이 같다면 편도 분에 2와 출근일을 곱한 뒤 60으로 나누어 시간을 구한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "한 달 출퇴근에 쓰는 시간 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "왕복 시간과 근무일별 이동 시간이 다르면 각 경로를 따로 합산해야 한다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "왕복 시간과 근무일별 이동 시간이 다르면 각 경로를 따로 합산해야 한다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How many hours do you commute each month?",
+    "description": "A daily commute is easier to evaluate when its cumulative monthly duration is visible.",
+    "problem": "A daily commute is easier to evaluate when its cumulative monthly duration is visible.",
+    "steps": [
+      [
+        "Record door-to-door time",
+        "Include walking and transfers if they belong to your definition of the commute, rather than measuring vehicle time alone."
+      ],
+      [
+        "Count on-site workdays",
+        "Use the actual monthly calendar and exclude vacation or remote-working days from the commute count."
+      ],
+      [
+        "Add the return journeys",
+        "For equal outbound and return durations, double the one-way minutes, multiply by workdays and divide by 60."
+      ]
+    ],
+    "alternative": "For equal outbound and return durations, double the one-way minutes, multiply by workdays and divide by 60. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how many hours do you commute each month?.",
+    "limits": "Different return routes or shift schedules require separate daily totals.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Different return routes or shift schedules require separate daily totals."
+      ]
+    ]
+  }
+}

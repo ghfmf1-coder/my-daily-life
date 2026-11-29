@@ -1,0 +1,64 @@
+{
+  "slug": "moving-truck-volume-guide",
+  "type": "tool",
+  "tool": "moving-truck-volume",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "이삿짐 박스 크기와 개수로 총 부피 계산하기",
+    "description": "박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다.",
+    "problem": "박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다.",
+    "steps": [
+      [
+        "포장된 박스 외부 치수 재기",
+        "실제로 포장한 박스의 가로와 세로와 높이를 센티미터로 측정한다. 부풀어 오른 부분도 포함한다."
+      ],
+      [
+        "동일 규격별로 개수 묶기",
+        "크기가 같은 박스를 한 그룹으로 나눈다. 서로 다른 박스는 각각의 외부 치수와 수량을 기록한다."
+      ],
+      [
+        "박스 전체 부피 합산하기",
+        "세 변과 개수를 곱한 뒤 100만으로 나누어 세제곱미터를 얻는다. 모든 규격의 결과를 더한다."
+      ]
+    ],
+    "alternative": "세 변과 개수를 곱한 뒤 100만으로 나누어 세제곱미터를 얻는다. 모든 규격의 결과를 더한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "이삿짐 박스 크기와 개수로 총 부피 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "박스 사이 빈 공간과 가구 및 차량 적재중량 제한은 이 계산에 포함되지 않는다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "박스 사이 빈 공간과 가구 및 차량 적재중량 제한은 이 계산에 포함되지 않는다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate cubic metres of moving boxes",
+    "description": "Box count alone cannot establish how much cargo space a move will require.",
+    "problem": "Box count alone cannot establish how much cargo space a move will require.",
+    "steps": [
+      [
+        "Measure packed outer dimensions",
+        "Measure the outside length, width and height of each box in centimetres, including any bulging sides."
+      ],
+      [
+        "Group identical box sizes",
+        "Record separate counts for each size rather than using one average box dimension for the whole shipment."
+      ],
+      [
+        "Sum cubic metres",
+        "Multiply the three dimensions by quantity, divide by one million and add the results for all box groups."
+      ]
+    ],
+    "alternative": "Multiply the three dimensions by quantity, divide by one million and add the results for all box groups. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate cubic metres of moving boxes.",
+    "limits": "Gaps between boxes, furniture shapes and vehicle payload limits require separate consideration.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Gaps between boxes, furniture shapes and vehicle payload limits require separate consideration."
+      ]
+    ]
+  }
+}

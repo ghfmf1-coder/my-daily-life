@@ -1,0 +1,64 @@
+{
+  "slug": "concrete-volume-calculator-guide",
+  "type": "tool",
+  "tool": "concrete-volume-calculator",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "콘크리트 타설 면적과 두께로 부피 계산하기",
+    "description": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다.",
+    "problem": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다.",
+    "steps": [
+      [
+        "거푸집 내부 길이 측정하기",
+        "타설할 구역의 내부 길이와 너비를 미터 단위로 확인한다. 서로 다른 구역은 구분한다."
+      ],
+      [
+        "실제 타설 두께 확인하기",
+        "설계상 콘크리트 두께를 확인한다. 굴착 깊이 전체를 콘크리트 두께로 사용하지 않는다."
+      ],
+      [
+        "세제곱미터 부피 계산하기",
+        "센티미터 두께를 100으로 나누어 미터로 바꾼 후 길이와 너비와 곱한다. 구역별 부피를 더한다."
+      ]
+    ],
+    "alternative": "센티미터 두께를 100으로 나누어 미터로 바꾼 후 길이와 너비와 곱한다. 구역별 부피를 더한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "콘크리트 타설 면적과 두께로 부피 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "부피 계산기는 구조 안전성이나 적절한 콘크리트 배합을 결정하지 않는다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "부피 계산기는 구조 안전성이나 적절한 콘크리트 배합을 결정하지 않는다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate concrete volume for a rectangular slab",
+    "description": "A slab's surface area alone does not establish the amount of concrete needed.",
+    "problem": "A slab's surface area alone does not establish the amount of concrete needed.",
+    "steps": [
+      [
+        "Measure the form interior",
+        "Record length and width inside the formwork in metres and split areas with different dimensions."
+      ],
+      [
+        "Confirm the specified thickness",
+        "Use the planned concrete thickness, not the full excavation depth that may include a subbase."
+      ],
+      [
+        "Calculate cubic metres",
+        "Convert centimetres of thickness to metres, multiply all three dimensions and sum separately measured zones."
+      ]
+    ],
+    "alternative": "Convert centimetres of thickness to metres, multiply all three dimensions and sum separately measured zones. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate concrete volume for a rectangular slab.",
+    "limits": "A volume calculator cannot determine structural adequacy or concrete mix design.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "A volume calculator cannot determine structural adequacy or concrete mix design."
+      ]
+    ]
+  }
+}

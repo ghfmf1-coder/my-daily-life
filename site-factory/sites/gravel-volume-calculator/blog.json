@@ -1,0 +1,64 @@
+{
+  "slug": "gravel-volume-calculator-guide",
+  "type": "tool",
+  "tool": "gravel-volume-calculator",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "마당 자갈 시공 면적과 두께로 필요 부피 계산하기",
+    "description": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다.",
+    "problem": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다.",
+    "steps": [
+      [
+        "자갈 시공 면적 측정하기",
+        "산책로와 마당의 자갈을 깔 영역을 측정한다. 불규칙한 공간은 사각형으로 나누어 더한다."
+      ],
+      [
+        "완성 층 두께 정하기",
+        "필요한 자갈층의 완성 후 두께를 확인하고 센티미터 단위를 미터로 환산한다."
+      ],
+      [
+        "필요 부피와 주문 단위 확인하기",
+        "면적과 깊이를 곱하여 세제곱미터를 구한다. 무게로 주문할 경우 판매처가 제시한 밀도를 확인한다."
+      ]
+    ],
+    "alternative": "면적과 깊이를 곱하여 세제곱미터를 구한다. 무게로 주문할 경우 판매처가 제시한 밀도를 확인한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "마당 자갈 시공 면적과 두께로 필요 부피 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "다짐 전후 부피, 함수율 및 자갈의 공극은 재료별로 다르다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "다짐 전후 부피, 함수율 및 자갈의 공극은 재료별로 다르다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate gravel volume for a garden path",
+    "description": "Gravel may be sold by volume or weight, so the order unit matters before calculating quantities.",
+    "problem": "Gravel may be sold by volume or weight, so the order unit matters before calculating quantities.",
+    "steps": [
+      [
+        "Measure the covered area",
+        "Split irregular paths and garden sections into measurable shapes and add the non-overlapping areas."
+      ],
+      [
+        "Set the finished depth",
+        "Determine the desired installed gravel depth and convert centimetres to metres before multiplying."
+      ],
+      [
+        "Calculate volume and order units",
+        "Multiply area by depth for cubic metres and obtain the supplier's bulk density for any weight conversion."
+      ]
+    ],
+    "alternative": "Multiply area by depth for cubic metres and obtain the supplier's bulk density for any weight conversion. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate gravel volume for a garden path.",
+    "limits": "Compaction, moisture and voids vary by material and installation method.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Compaction, moisture and voids vary by material and installation method."
+      ]
+    ]
+  }
+}

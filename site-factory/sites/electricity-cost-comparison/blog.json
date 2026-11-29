@@ -1,0 +1,64 @@
+{
+  "slug": "electricity-cost-comparison-guide",
+  "type": "tool",
+  "tool": "electricity-cost-comparison",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "가전제품 교체 전후 전기요금 차이 계산법",
+    "description": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다.",
+    "problem": "소비전력이 낮아도 사용 시간과 적용 전력 단가를 모르면 연간 비용 차이를 계산할 수 없다.",
+    "steps": [
+      [
+        "제품별 소비전력 비교하기",
+        "기존 제품과 새 제품의 동일 사용 조건에서 소비전력을 확인한다. 최대 정격과 평균 소비전력은 구분한다."
+      ],
+      [
+        "사용 시간과 단가 확인하기",
+        "하루 실제 사용 시간과 적용할 전력량 단가를 확인한다. 계절별 패턴이나 누진 구간은 별도 기록한다."
+      ],
+      [
+        "전력량과 비용 차이 계산하기",
+        "전력 차이에 사용 시간과 일수를 곱한 뒤 1000으로 나누어 kWh를 구하고 적용 단가를 곱한다."
+      ]
+    ],
+    "alternative": "전력 차이에 사용 시간과 일수를 곱한 뒤 1000으로 나누어 kWh를 구하고 적용 단가를 곱한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "가전제품 교체 전후 전기요금 차이 계산법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "누진요금과 기본요금이 있는 실제 청구액은 고정 단가 계산 결과와 다를 수 있다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "누진요금과 기본요금이 있는 실제 청구액은 고정 단가 계산 결과와 다를 수 있다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to compare appliance electricity operating costs",
+    "description": "Lower wattage alone does not establish annual savings without operating hours and energy prices.",
+    "problem": "Lower wattage alone does not establish annual savings without operating hours and energy prices.",
+    "steps": [
+      [
+        "Compare equivalent operating loads",
+        "Use operating wattage for both appliances under comparable conditions, rather than mixing maximum ratings with average power."
+      ],
+      [
+        "Record usage and energy prices",
+        "Identify daily operating hours and the applicable price per kWh; record seasonal changes or tiered prices separately."
+      ],
+      [
+        "Calculate energy cost difference",
+        "Multiply the wattage difference by hours and days, divide by 1000 for kWh and multiply by the energy price."
+      ]
+    ],
+    "alternative": "Multiply the wattage difference by hours and days, divide by 1000 for kWh and multiply by the energy price. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to compare appliance electricity operating costs.",
+    "limits": "Tiered rates and fixed charges cannot be captured by a simple flat-rate calculation.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Tiered rates and fixed charges cannot be captured by a simple flat-rate calculation."
+      ]
+    ]
+  }
+}

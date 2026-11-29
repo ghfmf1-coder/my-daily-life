@@ -1,0 +1,64 @@
+{
+  "slug": "pace-speed-converter-guide",
+  "type": "tool",
+  "tool": "pace-speed-converter",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "달리기 거리와 기록으로 평균 페이스 계산하기",
+    "description": "평균 페이스는 속도와 표현 방식이 다르며 이동 시간과 경과 시간 선택에도 영향을 받는다.",
+    "problem": "평균 페이스는 속도와 표현 방식이 다르며 이동 시간과 경과 시간 선택에도 영향을 받는다.",
+    "steps": [
+      [
+        "실제 달린 거리 확인하기",
+        "코스 표기나 기록 앱에서 달린 거리의 단위를 확인한다. 킬로미터와 마일을 혼용하지 않는다."
+      ],
+      [
+        "소요 시간을 분으로 바꾸기",
+        "시간과 분과 초로 된 기록을 분 단위로 변환한다. 정지 시간을 포함할지 기준을 먼저 정한다."
+      ],
+      [
+        "거리당 소요 시간 계산하기",
+        "전체 분을 거리로 나누면 단위 거리당 페이스가 된다. 소수점 아래 분에 60을 곱해 초로 읽는다."
+      ]
+    ],
+    "alternative": "전체 분을 거리로 나누면 단위 거리당 페이스가 된다. 소수점 아래 분에 60을 곱해 초로 읽는다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "달리기 거리와 기록으로 평균 페이스 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "GPS 측정 오차나 자동 일시정지 설정은 기록 앱과 계산 결과에 차이를 만들 수 있다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "GPS 측정 오차나 자동 일시정지 설정은 기록 앱과 계산 결과에 차이를 만들 수 있다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate running pace from distance and time",
+    "description": "Average pace is expressed as time per distance, unlike speed, and depends on how stops are counted.",
+    "problem": "Average pace is expressed as time per distance, unlike speed, and depends on how stops are counted.",
+    "steps": [
+      [
+        "Confirm the recorded distance",
+        "Use the race course distance or your tracked distance and keep kilometres and miles separate."
+      ],
+      [
+        "Convert elapsed time",
+        "Express hours, minutes and seconds as decimal minutes and decide whether stationary time is included."
+      ],
+      [
+        "Calculate time per distance",
+        "Divide elapsed minutes by distance; multiply the fractional part of the pace by 60 to express it in seconds."
+      ]
+    ],
+    "alternative": "Divide elapsed minutes by distance; multiply the fractional part of the pace by 60 to express it in seconds. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate running pace from distance and time.",
+    "limits": "GPS errors and auto-pause settings can produce differences from a tracking app.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "GPS errors and auto-pause settings can produce differences from a tracking app."
+      ]
+    ]
+  }
+}

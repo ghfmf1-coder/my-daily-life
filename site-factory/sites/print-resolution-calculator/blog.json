@@ -1,0 +1,64 @@
+{
+  "slug": "print-resolution-calculator-guide",
+  "type": "tool",
+  "tool": "print-resolution-calculator",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "사진 픽셀과 PPI로 인쇄 크기 계산하기",
+    "description": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다.",
+    "problem": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다.",
+    "steps": [
+      [
+        "원본 픽셀 수 확인하기",
+        "이미지 속성에서 가로와 세로 픽셀 수를 각각 확인한다. 파일의 MB 용량은 이 계산에 쓰지 않는다."
+      ],
+      [
+        "인쇄 목표 PPI 확인하기",
+        "인쇄 업체에서 요구하는 이미지 픽셀 밀도를 확인한다. 프린터 잉크 점의 DPI와 구분한다."
+      ],
+      [
+        "인치와 센티미터 계산하기",
+        "픽셀 수를 목표 PPI로 나누면 인치가 된다. 여기에 2.54를 곱하면 센티미터로 변환된다."
+      ]
+    ],
+    "alternative": "픽셀 수를 목표 PPI로 나누면 인치가 된다. 여기에 2.54를 곱하면 센티미터로 변환된다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "사진 픽셀과 PPI로 인쇄 크기 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "흐릿한 이미지나 과도하게 보간한 이미지는 픽셀 수만으로 인쇄 품질을 판단할 수 없다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "흐릿한 이미지나 과도하게 보간한 이미지는 픽셀 수만으로 인쇄 품질을 판단할 수 없다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate photo print dimensions from pixels",
+    "description": "The pixel dimensions of a photo do not directly specify its physical print size.",
+    "problem": "The pixel dimensions of a photo do not directly specify its physical print size.",
+    "steps": [
+      [
+        "Find the original pixels",
+        "Read the horizontal and vertical pixel counts in image properties, rather than using the compressed file size in megabytes."
+      ],
+      [
+        "Select the target PPI",
+        "Ask the print provider for its required image pixels per inch and distinguish this from the printer's ink-dot DPI."
+      ],
+      [
+        "Convert to physical dimensions",
+        "Divide pixels by target PPI to obtain inches for each axis; multiply by 2.54 to convert to centimetres."
+      ]
+    ],
+    "alternative": "Divide pixels by target PPI to obtain inches for each axis; multiply by 2.54 to convert to centimetres. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate photo print dimensions from pixels.",
+    "limits": "Blurred or heavily interpolated images may not print sharply despite sufficient pixel counts.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Blurred or heavily interpolated images may not print sharply despite sufficient pixel counts."
+      ]
+    ]
+  }
+}

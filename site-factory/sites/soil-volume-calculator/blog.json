@@ -1,0 +1,64 @@
+{
+  "slug": "soil-volume-calculator-guide",
+  "type": "tool",
+  "tool": "soil-volume-calculator",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "직사각형 화분 흙 용량 리터 계산법",
+    "description": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다.",
+    "problem": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다.",
+    "steps": [
+      [
+        "화분 내부 크기 측정하기",
+        "내부 바닥의 길이와 너비를 센티미터 단위로 잰다. 장식용 외부 손잡이와 테두리는 제외한다."
+      ],
+      [
+        "실제 흙 깊이 정하기",
+        "윗부분 물주기 여유 공간과 별도로 넣을 배수층을 제외한 흙의 깊이를 측정한다."
+      ],
+      [
+        "흙 용량 리터로 환산하기",
+        "세 변을 곱하여 세제곱센티미터를 얻고 1000으로 나눈다. 판매 포장에 표기된 리터와 비교한다."
+      ]
+    ],
+    "alternative": "세 변을 곱하여 세제곱센티미터를 얻고 1000으로 나눈다. 판매 포장에 표기된 리터와 비교한다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "직사각형 화분 흙 용량 리터 계산법에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "아래로 좁아지는 화분에는 직육면체 공식이 정확하지 않다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "아래로 좁아지는 화분에는 직육면체 공식이 정확하지 않다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate potting soil for a rectangular planter",
+    "description": "Exterior planter dimensions include the walls and may overstate available soil volume.",
+    "problem": "Exterior planter dimensions include the walls and may overstate available soil volume.",
+    "steps": [
+      [
+        "Measure the interior base",
+        "Measure the inside length and width in centimetres, excluding decorative edges and handles."
+      ],
+      [
+        "Select the soil depth",
+        "Leave watering space at the top and exclude any separate drainage layer from the soil depth."
+      ],
+      [
+        "Convert cubic centimetres",
+        "Multiply the three dimensions and divide by 1000 to obtain litres, then compare with the bag volume."
+      ]
+    ],
+    "alternative": "Multiply the three dimensions and divide by 1000 to obtain litres, then compare with the bag volume. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate potting soil for a rectangular planter.",
+    "limits": "Tapered planters need a different geometric model.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Tapered planters need a different geometric model."
+      ]
+    ]
+  }
+}

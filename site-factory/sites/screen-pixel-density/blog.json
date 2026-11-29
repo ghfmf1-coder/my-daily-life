@@ -1,0 +1,64 @@
+{
+  "slug": "screen-pixel-density-guide",
+  "type": "tool",
+  "tool": "screen-pixel-density",
+  "status": "draft",
+  "published": "2026-11-29",
+  "category": "knowledge",
+  "ko": {
+    "title": "모니터 인치와 해상도로 픽셀 밀도 계산하기",
+    "description": "같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다.",
+    "problem": "같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다.",
+    "steps": [
+      [
+        "기본 해상도 확인하기",
+        "디스플레이 사양에서 기본 가로와 세로 픽셀 수를 확인한다. 운영체제의 논리 해상도와 구분한다."
+      ],
+      [
+        "화면 대각선 길이 확인하기",
+        "베젤을 제외한 화면 표시 영역의 대각선 길이를 인치로 확인한다. 제품 전체 외형은 사용하지 않는다."
+      ],
+      [
+        "대각선 픽셀 밀도 계산하기",
+        "가로와 세로 픽셀의 제곱을 합한 뒤 제곱근을 구하고 화면 대각선 인치로 나눈다."
+      ]
+    ],
+    "alternative": "가로와 세로 픽셀의 제곱을 합한 뒤 제곱근을 구하고 화면 대각선 인치로 나눈다. 계산식을 메모하거나 스프레드시트에서 직접 검산할 수 있다.",
+    "toolIntro": "모니터 인치와 해상도로 픽셀 밀도 계산하기에 필요한 수치를 관련 계산 도구에 입력하면 동일한 공식을 반복 적용할 수 있다.",
+    "limits": "운영체제 배율을 변경해도 물리적 픽셀 밀도는 달라지지 않는다.",
+    "faq": [
+      [
+        "계산 결과와 실제 결과가 다른 이유는 무엇인가요?",
+        "운영체제 배율을 변경해도 물리적 픽셀 밀도는 달라지지 않는다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to calculate monitor PPI from screen size",
+    "description": "Two monitors with the same resolution can have different physical pixel densities.",
+    "problem": "Two monitors with the same resolution can have different physical pixel densities.",
+    "steps": [
+      [
+        "Read the native resolution",
+        "Find the physical horizontal and vertical pixel counts, not the operating system's scaled logical resolution."
+      ],
+      [
+        "Check the active diagonal",
+        "Use the diagonal screen size in inches, excluding the surrounding bezel or the full case."
+      ],
+      [
+        "Compute the diagonal density",
+        "Take the square root of the sum of squared pixel counts, then divide by the screen diagonal in inches."
+      ]
+    ],
+    "alternative": "Take the square root of the sum of squared pixel counts, then divide by the screen diagonal in inches. A spreadsheet can also preserve the inputs for an independent calculation.",
+    "toolIntro": "For repeated calculations, the related browser tool applies the arithmetic described in this guide: how to calculate monitor ppi from screen size.",
+    "limits": "Display scaling changes the interface size, not the physical pixel density.",
+    "faq": [
+      [
+        "Why might the calculated result differ from the actual measurement?",
+        "Display scaling changes the interface size, not the physical pixel density."
+      ]
+    ]
+  }
+}
