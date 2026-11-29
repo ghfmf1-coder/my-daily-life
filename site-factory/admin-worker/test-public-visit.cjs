@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),{stripTypeScriptTypes}=require('node:module');
-async function check(file,siteId,origin){let handler,writes=0;const ctx=vm.createContext({Response,Request,URL,AbortSignal,Date,Map,Set,JSON,console,Deno:{serve:f=>handler=f,env:{get:k=>k==='SUPABASE_URL'?'https://storage.test':'fixture-private'}},fetch:async(url)=>{if(url.includes('raw.githubusercontent.com'))return Response.json({sites:[]});writes++;return Response.json(true)}});
+async function check(file,siteId,origin,manifest={sites:[]}){let handler,writes=0;const ctx=vm.createContext({Response,Request,URL,AbortSignal,Date,Map,Set,JSON,console,Deno:{serve:f=>handler=f,env:{get:k=>k==='SUPABASE_URL'?'https://storage.test':'fixture-private'}},fetch:async(url)=>{if(url.includes('raw.githubusercontent.com'))return Response.json(manifest);writes++;return Response.json(true)}});
 vm.runInContext(stripTypeScriptTypes(fs.readFileSync(__dirname+'/'+file,'utf8')),ctx);
 async function call(ua,o=origin,id=siteId,pageLang='ko'){return handler(new Request('https://collector.test',{method:'POST',headers:{origin:o,'user-agent':ua,'sec-fetch-mode':'cors'},body:JSON.stringify({siteId:id,eventId:'00000000-0000-4000-8000-000000000001',isVisit:false,pageLang,dryRun:true})}))}
 assert.equal((await call('curl','https://evil.test')).status,403);assert.equal((await call('curl',origin,'not-an-approved-site')).status,400);
@@ -23,6 +23,6 @@ duplicateResponse().catch(e=>{console.error(e);process.exitCode=1});
 
 (async()=>{
  const manifest=JSON.parse(fs.readFileSync(__dirname+'/../ops/visit-sites.json','utf8'));
- for(const row of manifest.sites)await check('public-visit-edge/index.ts',row.siteId,new URL(row.url).origin);
- console.log('PASS: every registered primary origin works without remote manifest entries');
+ for(const row of manifest.sites)await check('public-visit-edge/index.ts',row.siteId,new URL(row.url).origin,manifest);
+ console.log('PASS: every registered primary origin works with the current repository manifest');
 })().catch(e=>{console.error(e);process.exitCode=1});
