@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T07:39:49+00:00",
+  "checkedAt": "2026-11-29T10:43:31+00:00",
   "status": "fail",
   "summary": {
     "sites": 63,
     "sitePassed": 62,
     "siteWarnings": 0,
     "siteFailed": 1,
-    "browserPassed": 9,
+    "browserPassed": 10,
     "browserFailed": 0,
-    "sourceTestsPassed": false,
-    "issues": 2
+    "sourceTestsPassed": true,
+    "issues": 1
   },
   "sites": [
     {
@@ -23,12 +23,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 301ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "가전제품 전력사용량 계산기 | ABREDA"
+          "detail": "가전제품 전기 사용량 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -63,12 +63,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 445ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Appliance Energy Calculator | ABREDA"
+          "detail": "Appliance Electricity Usage Calculator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -174,7 +174,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -214,7 +214,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -305,12 +305,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "Base64 텍스트 변환기 | ABREDA"
+          "detail": "Base64 인코딩·디코딩 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -345,12 +345,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Base64 Text Encoder & Decoder | ABREDA"
+          "detail": "Base64 Encoder and Decoder | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -456,12 +456,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "파일명 일괄 정리왕 | 아브레다"
+          "detail": "파일명 일괄 변경기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -496,7 +496,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -622,7 +622,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -662,7 +662,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -773,7 +773,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -813,7 +813,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -904,7 +904,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 159ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -944,7 +944,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 116ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1035,12 +1035,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "색상 대비 검수관 | 아브레다"
+          "detail": "텍스트·배경 색상 대비 검사 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -1080,7 +1080,7 @@
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Text Color Contrast Checker | ABREDA"
+          "detail": "Text and Background Contrast Checker | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -1191,7 +1191,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 97ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1231,7 +1231,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1322,7 +1322,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 192ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1362,7 +1362,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1453,7 +1453,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 549ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1493,7 +1493,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1584,7 +1584,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 131ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1624,7 +1624,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1745,12 +1745,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "자재 재단 설계실 | 아브레다"
+          "detail": "자재 재단 배치 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -1785,12 +1785,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Board Cutting Layout | ABREDA"
+          "detail": "Sheet Material Cutting Layout Calculator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -1901,7 +1901,7 @@
         {
           "check": "page_internal",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 226ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1972,7 +1972,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2012,7 +2012,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2123,12 +2123,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "할인쿠폰 실결제 비교기 | ABREDA"
+          "detail": "할인율·쿠폰 가격 비교 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -2163,12 +2163,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Discount and Coupon Calculator | ABREDA"
+          "detail": "Discount and Coupon Price Calculator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -2274,12 +2274,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 130ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "문서 스캔 보정소 | 아브레다"
+          "detail": "문서 사진 원근 보정기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -2314,12 +2314,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Document Perspective Corrector | ABREDA"
+          "detail": "Document Photo Perspective Corrector | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -2430,7 +2430,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2470,7 +2470,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2581,12 +2581,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "자동차 주유비·연비 계산기 | ABREDA"
+          "detail": "자동차 주유비 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -2621,7 +2621,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2732,7 +2732,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 136ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2772,7 +2772,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2863,12 +2863,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "단체주문 정리왕 | 아브레다"
+          "detail": "단체 주문 취합·금액 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -2903,7 +2903,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3019,12 +3019,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "구성품 확인증 제작소 | 아브레다"
+          "detail": "중고 거래 인수인계 체크리스트 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -3059,12 +3059,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 104ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Item Handover Checklist | ABREDA"
+          "detail": "Secondhand Handover Checklist | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -3175,12 +3175,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "사진 용량 다이어트 | 아브레다"
+          "detail": "사진 용량 줄이기·크기 조절·형식 변환 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -3215,12 +3215,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Batch Image Compressor | ABREDA"
+          "detail": "Image Compressor, Resizer and Converter | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -3341,12 +3341,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "JSON 정리·검증기 | ABREDA"
+          "detail": "JSON 포맷 정리·오류 검사 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -3381,12 +3381,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "JSON Formatter & Validator | ABREDA"
+          "detail": "JSON Formatter and Validator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -3492,7 +3492,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 207ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3532,7 +3532,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3623,7 +3623,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3663,7 +3663,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3754,12 +3754,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "실측 라벨 제작소 | 아브레다"
+          "detail": "A4 라벨 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -3794,12 +3794,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 104ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "A4 Label Sheet Maker | ABREDA"
+          "detail": "Printable A4 Label Maker | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -3910,12 +3910,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "줄 정렬·중복 제거기 | ABREDA"
+          "detail": "텍스트 줄 정렬·중복 제거 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -3950,12 +3950,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 94ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Line Sort & Deduplicator | ABREDA"
+          "detail": "Text Line Sort and Deduplicate | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -4061,7 +4061,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4101,7 +4101,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4212,7 +4212,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4252,12 +4252,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 94ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Markdown Preview Lite | ABREDA"
+          "detail": "Markdown Preview | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -4363,12 +4363,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "동시요리 타임라인 | 아브레다"
+          "detail": "요리 시간표 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -4403,12 +4403,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Meal Preparation Timeline | ABREDA"
+          "detail": "Cooking Timeline Planner | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -4519,7 +4519,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 133ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4559,7 +4559,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4670,7 +4670,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4821,12 +4821,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "PDF 페이지 수리점 | 아브레다"
+          "detail": "PDF 병합·페이지 삭제·회전 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -4861,12 +4861,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "PDF Page Organizer | ABREDA"
+          "detail": "PDF Merge, Delete and Rotate Pages | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -4977,12 +4977,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "개인정보 지우개 | 아브레다"
+          "detail": "사진 개인정보 가리기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5017,12 +5017,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 122ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Privacy Redaction Tool | ABREDA"
+          "detail": "Image Privacy Redaction Tool | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -5133,12 +5133,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "무료 견적서 제작소 | 아브레다"
+          "detail": "견적서 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5173,12 +5173,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Quotation Document Maker | ABREDA"
+          "detail": "Quotation Maker | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -5289,12 +5289,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "요리 레시피 인분 변환기 | ABREDA"
+          "detail": "레시피 인분 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5329,7 +5329,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5442,12 +5442,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "숨은 정기결제 탐지기 | 아브레다"
+          "detail": "정기결제 내역 찾기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5482,12 +5482,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Recurring Charge Finder | ABREDA"
+          "detail": "Recurring Payment Finder | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -5598,12 +5598,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "우리집 가구 배치 연구소 | 아브레다"
+          "detail": "방 평면도·가구 배치 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5638,12 +5638,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Room and Furniture Planner | ABREDA"
+          "detail": "Room Layout and Furniture Planner | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -5754,12 +5754,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "안전한 비밀번호 생성기 | ABREDA"
+          "detail": "비밀번호 생성기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5794,12 +5794,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Secure Password Generator | ABREDA"
+          "detail": "Password Generator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -5905,12 +5905,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "온라인 판매 순이익 분석기 | 아브레다"
+          "detail": "판매 수수료·순이익 계산기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -5945,12 +5945,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Online Seller Profit Calculator | ABREDA"
+          "detail": "Seller Fee and Profit Calculator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -6061,12 +6061,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "QR 공유카드 제작소 | 아브레다"
+          "detail": "URL·와이파이 QR코드 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -6101,12 +6101,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "QR Sharing Card Creator | ABREDA"
+          "detail": "URL and Wi-Fi QR Code Generator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -6217,12 +6217,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "교대근무 달력 제작소 | 아브레다"
+          "detail": "교대근무 달력 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -6257,12 +6257,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 115ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Rotating Shift Calendar | ABREDA"
+          "detail": "Shift Work Calendar Generator | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -6373,7 +6373,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 101ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 116ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6413,7 +6413,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6504,7 +6504,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 192ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6544,7 +6544,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6635,7 +6635,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6675,7 +6675,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6766,12 +6766,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "제출파일 검수관 | 아브레다"
+          "detail": "제출 파일 누락·용량 검사 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -6806,7 +6806,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 38ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6922,7 +6922,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6962,7 +6962,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7073,12 +7073,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "대소문자 변환기 | ABREDA"
+          "detail": "영문 대소문자 변환기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -7113,7 +7113,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7224,12 +7224,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "텍스트 차이 비교기 | ABREDA"
+          "detail": "텍스트 비교·차이 찾기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -7264,7 +7264,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 38ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7375,12 +7375,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "엑셀 텍스트 열 분리 도구 | ABREDA"
+          "detail": "텍스트 열 분리기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -7415,7 +7415,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7542,7 +7542,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7582,7 +7582,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7682,7 +7682,7 @@
         {
           "check": "text_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 24613 bytes"
+          "detail": "HTTP 200, 24497 bytes"
         },
         {
           "check": "rss_feed.xml",
@@ -7692,7 +7692,7 @@
         {
           "check": "text_en_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 23827 bytes"
+          "detail": "HTTP 200, 23430 bytes"
         },
         {
           "check": "rss_en_feed.xml",
@@ -7713,7 +7713,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7753,7 +7753,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7864,12 +7864,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "유닉스 시간 변환기 | ABREDA"
+          "detail": "유닉스 타임스탬프 변환기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -7904,7 +7904,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8015,7 +8015,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8055,12 +8055,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "URL Encoder & Decoder | ABREDA"
+          "detail": "URL Encoder and Decoder | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -8166,7 +8166,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 104ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8206,7 +8206,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8297,7 +8297,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8337,7 +8337,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8428,7 +8428,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 251ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8468,7 +8468,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8559,12 +8559,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 107ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "보증기간·반품기한 관리소 | 아브레다"
+          "detail": "반품·보증기간 관리 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -8599,12 +8599,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Warranty and Returns Tracker | ABREDA"
+          "detail": "Return and Warranty Deadline Tracker | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -8715,7 +8715,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 121ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8755,7 +8755,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8846,12 +8846,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "글자·단어 수 계산기 | ABREDA"
+          "detail": "글자수·단어수 세기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -8886,12 +8886,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Word & Character Counter | ABREDA"
+          "detail": "Word and Character Counter | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -8997,12 +8997,12 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "작업시간 분석실 | 아브레다"
+          "detail": "작업 단계별 시간 측정기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
@@ -9037,12 +9037,12 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Task Time Recorder | ABREDA"
+          "detail": "Task Time Tracker | ABREDA"
         },
         {
           "check": "meta_description_en",
@@ -9151,7 +9151,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Local chapter and plot thread functions",
-      "elapsedMs": 316
+      "elapsedMs": 264
     },
     {
       "name": "English plot planner",
@@ -9167,7 +9167,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Korean word repetition detection",
-      "elapsedMs": 181
+      "elapsedMs": 196
     },
     {
       "name": "English manuscript",
@@ -9175,7 +9175,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English phrase search and repetition detection",
-      "elapsedMs": 230
+      "elapsedMs": 212
     },
     {
       "name": "Korean CSV merger",
@@ -9183,7 +9183,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "CSV header mapping and deduplication",
-      "elapsedMs": 235
+      "elapsedMs": 301
     },
     {
       "name": "English CSV merger",
@@ -9191,7 +9191,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English CSV header mapping and deduplication",
-      "elapsedMs": 245
+      "elapsedMs": 229
     },
     {
       "name": "Admin authentication gate",
@@ -9199,7 +9199,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Cloudflare Access authentication gate visible",
-      "elapsedMs": 182
+      "elapsedMs": 226
     },
     {
       "name": "Toolbox hub search",
@@ -9207,7 +9207,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Curated live site directory with working search",
-      "elapsedMs": 177
+      "elapsedMs": 164
     },
     {
       "name": "Technical deployment smoke",
@@ -9215,17 +9215,21 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Deployment-check JavaScript functional",
-      "elapsedMs": 165
+      "elapsedMs": 200
+    },
+    {
+      "name": "GA4 sanitized query and successful tool completion",
+      "url": "https://abreda.com/tools/jsonl-validator/?tb_debug=1&utm_source=qa&token=QA_PRIVATE&q=QA_SEARCH#qa-anchor",
+      "device": "desktop",
+      "status": "pass",
+      "detail": "page_view and tool_complete accepted; debug only; query/hash absent; one pageview",
+      "elapsedMs": 5720
     }
   ],
   "issues": [
     {
       "scope": "recipe-serving-calculator",
       "details": "meta_description_ko: 원래 인분과 원하는 인분을 입력하고 여러 재료의 수량을 같은 비율로 변환합니다."
-    },
-    {
-      "scope": "source",
-      "details": "Repository unit/regression checks failed."
     }
   ],
   "scope": "Factory registry + Haruhankan; private manual-only records excluded",
