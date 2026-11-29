@@ -20,14 +20,12 @@ permissions:
   contents: read
   id-token: write
 jobs:
-  check:
-    if: ${{ !contains(github.event.head_commit.message, '[adsense-readiness]') }}
+  keyword_planner:
+    if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
       - name: Check Google Ads Keyword Planner for Korea and the United States
-        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
         shell: bash
         run: |
           python3 - <<'PY'
@@ -59,6 +57,12 @@ jobs:
                   key: result[key] for key in ('error', 'httpStatus', 'googleCode', 'requestId') if key in result
               }))
           PY
+  check:
+    if: ${{ !contains(github.event.head_commit.message, '[adsense-readiness]') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
       - name: Read Cloudflare D1 service inventory without updating records
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
