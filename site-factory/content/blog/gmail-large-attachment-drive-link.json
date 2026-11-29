@@ -7,12 +7,16 @@
     {
       "name": "Google Gmail Help — Send attachments with your Gmail message",
       "url": "https://support.google.com/mail/answer/6584?hl=en"
+    },
+    {
+      "name": "Google Gmail Help — Send Google Drive attachments in Gmail",
+      "url": "https://support.google.com/mail/answer/2487407"
     }
   ],
   "ko": {
-    "title": "지메일 대용량 첨부파일 보내는 법: ZIP 파일·구글 드라이브 링크",
-    "description": "Gmail에서 용량이 큰 파일이나 ZIP을 보낼 때 첨부 제한, 드라이브 링크 공유와 수신자의 접근 권한을 확인하는 방법입니다.",
-    "problem": "파일이 크다고 해서 이메일 첨부 자체를 무한정 늘릴 수 있는 것은 아닙니다. Google 공식 안내에 따르면 개인 Gmail의 일반 첨부 용량 제한이 있으므로 큰 파일은 Google Drive 링크로 대체해야 할 수 있습니다.",
+    "title": "지메일 25MB 초과 파일 보내기: 구글 드라이브 링크와 공유 권한",
+    "description": "개인 Gmail의 첨부파일 합계가 25MB를 넘을 때 드라이브 링크로 보내고, 수신자의 열람 권한을 확인하는 방법입니다.",
+    "problem": "개인 Gmail에서 첨부파일 합계가 25MB를 넘으면 Gmail이 첨부파일 대신 Google Drive 링크를 넣습니다. 이미 Drive에 올린 파일이라면 메일 작성창 하단의 드라이브 아이콘으로 바로 삽입할 수 있습니다. 보내기 전에 받는 사람에게 열람 권한을 부여하세요.",
     "steps": [
       [
         "첨부할 파일 크기와 종류를 먼저 확인하세요",
@@ -23,8 +27,8 @@
         "Gmail은 첨부 크기가 제한을 넘으면 Google Drive 링크를 메시지에 넣을 수 있습니다. 파일이 업로드되었는지, 실제로 올바른 파일을 연결했는지 전송 전 확인하세요."
       ],
       [
-        "받는 사람의 접근 권한을 검증하세요",
-        "파일이 드라이브에 올라가도 상대방이 자동으로 열 수 있는 것은 아닙니다. 수신자가 열람할 수 있는지 공유 범위를 확인하고, 민감한 파일이라면 '링크가 있는 모든 사용자'로 공개하지 마세요."
+        "받는 사람에게 뷰어 권한을 주세요",
+        "받는 사람이 접근을 요청하면 Google Drive에서 파일의 공유 메뉴를 엽니다. 받는 사람의 이메일을 추가하고 뷰어 권한을 부여하세요. 조직의 외부 공유 정책이 제한돼 있으면 관리자에게 확인합니다."
       ],
       [
         "ZIP 파일 전송 시 첨부 차단과 공유 권한 구분하기",
@@ -42,9 +46,9 @@
     ]
   },
   "en": {
-    "title": "Send Large Files in Gmail Using Drive Links and Correct Permissions",
-    "description": "Check Gmail attachment limits, verify uploaded files and confirm that recipients can access shared Drive links.",
-    "problem": "Email attachments are not unlimited. Google's Gmail Help documents a personal account attachment limit, so larger files may be delivered as Google Drive links instead of conventional attachments.",
+    "title": "How to Send Files Over 25 MB in Gmail With a Google Drive Link",
+    "description": "Send a file over Gmail’s 25 MB personal attachment limit and give the recipient permission to open the Google Drive link.",
+    "problem": "For personal Gmail, the 25 MB limit applies to the combined size of the attachments in one message. When the total exceeds that limit, Gmail inserts a Google Drive link. If the file is already in Drive, use the Drive icon in the compose window to insert it directly.",
     "steps": [
       [
         "Check the total file size and supported type",
@@ -55,8 +59,8 @@
         "Gmail may substitute a Google Drive link when the size limit is exceeded. Verify that the upload finished and that the attached link points to the intended file before sending."
       ],
       [
-        "Test the recipient's access level",
-        "A file existing in Drive does not guarantee the recipient has permission. Check the access settings and avoid broadly public links when the file contains confidential material."
+        "Fix a recipient’s access request",
+        "Open the file’s sharing settings in Drive, add the recipient’s email address and select Viewer if they only need to read or download the file. Work and school accounts can restrict sharing outside the organization."
       ],
       [
         "Distinguish attachment restrictions from Drive access",
@@ -89,5 +93,5 @@
     },
     "category": "knowledge"
   },
-  "updated": "2026-11-25"
+  "updated": "2026-11-29"
 }

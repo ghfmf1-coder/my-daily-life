@@ -22,6 +22,10 @@
       ]
     },
     {
+      "siteId": "tb-base64-text-codec",
+      "url": "https://abreda.com/tools/base64-text-codec/"
+    },
+    {
       "siteId": "tb-bulk-file-renamer",
       "url": "https://abreda.com/tools/bulk-file-renamer/",
       "origins": [
@@ -211,6 +215,10 @@
       ]
     },
     {
+      "siteId": "tb-json-pretty-validator",
+      "url": "https://abreda.com/tools/json-pretty-validator/"
+    },
+    {
       "siteId": "tb-jsonl-validator",
       "url": "https://abreda.com/tools/jsonl-validator/",
       "origins": [
@@ -237,6 +245,14 @@
       "origins": [
         "https://tb-lease-registry-diff.pages.dev"
       ]
+    },
+    {
+      "siteId": "tb-line-sort-deduplicate",
+      "url": "https://abreda.com/tools/line-sort-deduplicate/"
+    },
+    {
+      "siteId": "tb-markdown-preview-lite",
+      "url": "https://abreda.com/tools/markdown-preview-lite/"
     },
     {
       "siteId": "tb-meal-timeline",
@@ -351,6 +367,10 @@
       ]
     },
     {
+      "siteId": "tb-secure-password-maker",
+      "url": "https://abreda.com/tools/secure-password-maker/"
+    },
+    {
       "siteId": "tb-seller-profit-math",
       "url": "https://abreda.com/tools/seller-profit-math/",
       "origins": [
@@ -456,6 +476,14 @@
       ]
     },
     {
+      "siteId": "tb-text-case-converter",
+      "url": "https://abreda.com/tools/text-case-converter/"
+    },
+    {
+      "siteId": "tb-text-diff-checker",
+      "url": "https://abreda.com/tools/text-diff-checker/"
+    },
+    {
       "siteId": "tb-text-to-columns-converter",
       "url": "https://abreda.com/tools/text-to-columns-converter/",
       "origins": [
@@ -482,6 +510,14 @@
       "origins": [
         "https://abreda.com"
       ]
+    },
+    {
+      "siteId": "tb-unix-time-converter",
+      "url": "https://abreda.com/tools/unix-time-converter/"
+    },
+    {
+      "siteId": "tb-url-component-codec",
+      "url": "https://abreda.com/tools/url-component-codec/"
     },
     {
       "siteId": "tb-used-car-inspection",
@@ -531,6 +567,10 @@
       "origins": [
         "https://tb-webtoon-preflight.pages.dev"
       ]
+    },
+    {
+      "siteId": "tb-word-character-counter",
+      "url": "https://abreda.com/tools/word-character-counter/"
     },
     {
       "siteId": "tb-worktime-analyzer",

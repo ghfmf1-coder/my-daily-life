@@ -1,3 +1,9 @@
+# 2026-11-29 기존 콘텐츠 및 방문 수집 개선
+
+- [수정 전 운영 감사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582991/job/141236051489)에서 CATALOG·GSC 동기화 정상, 공개 원장 누락 없음, 방문 진단에서 기존 도구 10개 HTTP 400을 확인했습니다. 운영 수집기의 `invalid_event` 응답을 직접 재현했습니다. 공개 HTML의 site ID가 방문 수집 manifest와 Supabase 출처 원장에 없어 해당 도구의 정상 이벤트가 거절되는 것이 원인이었습니다.
+- 공개 운영 URL을 검증한 도구만 방문 수집 manifest에 등록했습니다. site ID나 방문 통계 이력을 바꾸지 않았습니다. 운영에서 dry-run 무기록 진단과 원장 등록을 확인해야 합니다.
+- Search Console 페이지별 기록을 바탕으로 기존 Gmail 대용량 첨부와 자막 싱크 글의 한영 제목·설명·첫 문단·오류 대처를 개선했습니다. 검색어별 GSC 조회는 현재 연결에서 확인 불가였습니다. 검색량 검증이 필요한 신규 제작과 Google Ads 설정은 보류합니다.
+
 # 2026-11-29 Google Ads 키워드 플래너 연동
 
 - Supabase `toolbox-google-ads-oauth` v25 ACTIVE. 기존 Google OAuth 갱신·계정 목록 조회 및 [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46227582915)를 확인했습니다. 운영 화면에 로그인하여 키워드 시장조사 메뉴와 연결된 Ads 계정 목록을 확인했습니다.
