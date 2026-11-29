@@ -26,6 +26,39 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Check Google Ads Keyword Planner for Korea and the United States
+        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.parse, urllib.request
+
+          def request(req):
+              try:
+                  with urllib.request.urlopen(req, timeout=145) as response:
+                      return response.status, json.load(response)
+              except urllib.error.HTTPError as error:
+                  return error.code, json.load(error)
+
+          audience = urllib.parse.quote('small-toolbox-google-readonly', safe='')
+          endpoint = os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=' + audience
+          status, identity = request(urllib.request.Request(endpoint, headers={
+              'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN'],
+          }))
+          if status != 200 or not identity.get('value'):
+              print('KEYWORD_PLANNER_IDENTITY_UNAVAILABLE', status)
+              raise SystemExit(0)
+          url = 'https://ytifxhpizractdeytrok.supabase.co/functions/v1/toolbox-google-ads-oauth/keywords-github-smoke'
+          status, result = request(urllib.request.Request(url, data=b'', method='POST', headers={
+              'Authorization': 'Bearer ' + identity['value'],
+          }))
+          if status == 200:
+              print('KEYWORD_PLANNER_EVIDENCE:', json.dumps(result, ensure_ascii=True))
+          else:
+              print('KEYWORD_PLANNER_BLOCKED:', status, json.dumps({
+                  key: result[key] for key in ('error', 'httpStatus', 'googleCode', 'requestId') if key in result
+              }))
+          PY
       - name: Read Cloudflare D1 service inventory without updating records
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

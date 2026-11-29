@@ -1,3 +1,9 @@
+# 2026-11-29 Google Ads 키워드 플래너 연동
+
+- Supabase 기존 `toolbox-google-ads-oauth` v24 ACTIVE. 기존 v23은 작업 시작 시 GitHub main 소스와 일치했습니다. 기존 OAuth 암호화 저장값은 그대로 재사용합니다. API v26으로 한국·미국의 입력 키워드 과거 지표와 연관 키워드를 분리 조회합니다.
+- 운영 데이터 확인 기준은 [Google Ads 읽기 감사 실행](https://github.com/ghfmf1-coder/my-daily-life/actions/workflows/work-registry-readonly-audit.yml)의 키워드 단계와 [관제센터](https://adminivo.com/next/#keywords)의 로그인 후 실조회입니다. Google Cloud 콘솔 연결은 현재 세션에서 HTTP 403으로 막혔습니다. 프로젝트의 Google Ads API 활성화·Basic/Standard 승인 상태, 운영 수치, 관제센터 배포 및 Plus 직접 호출은 각각 실증 결과로 갱신합니다. 이전 기록의 Worker 전용 토큰 401은 별도 상태입니다.
+- [사용법과 접근 요건](CHATGPT-OPERATIONS.md#google-ads-키워드-시장조사)
+
 # 2026-11-28 소비자 웹앱·블로그 전체 발행 검증 완료
 
 - PR 29 squash merge e2eb313115a22805cd0d656cfd3aa0cc1dae887d. 1차 2개에 이어 잔여 8개 앱을 공개, 총 10개 한영 앱(20개 URL). 선정 기사 한영 각 10개(정보성 7, 화제성 3) 모두 공개. 기존 앱별 reviewed blog gate 준수를 위해 별도 연계 가이드 한영 각 4개도 발행하여 이번 묶음 전체 28개 기사(1차 4개 포함).

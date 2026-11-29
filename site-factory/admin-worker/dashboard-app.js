@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const seed=(window.TOOLBOX_SNAPSHOT||[]).map((x,i)=>({serviceId:x.url,url:x.url,title:x.title,kind:new URL(x.url).hostname==='abreda.com'&&new URL(x.url).pathname.startsWith('/tools/')?'tool_page':'independent_site',origin:'first_party_directory',status:'catalog_snapshot',lastSeenAt:'2026-10-21',cfProject:null,cfDeploymentId:null}));
 let services=seed,report=null,source='snapshot',statusRows=[],sources={},view='overview',registryRevision=null,statusFailed=false,reportFailed=false;
-const pageTitles={overview:['운영 현황','배포, 방문, 검색 성과를 한곳에서 확인하세요.'],services:['서비스 관리','공식 목록과 성공한 배포가 자동으로 반영되는 원장'],performance:['성과 기록','확인된 원천 데이터와 집계 지연을 구분해 표시'],sources:['데이터 연결 상태','각 데이터 출처와 마지막 갱신 상태']};
+const pageTitles={keywords:['키워드 시장조사','국가별 Google Ads 검색량과 광고 지표를 조회합니다.'],overview:['운영 현황','배포, 방문, 검색 성과를 한곳에서 확인하세요.'],services:['서비스 관리','공식 목록과 성공한 배포가 자동으로 반영되는 원장'],performance:['성과 기록','확인된 원천 데이터와 집계 지연을 구분해 표시'],sources:['데이터 연결 상태','각 데이터 출처와 마지막 갱신 상태']};
 const defined=(v)=>v!==null&&v!==undefined&&v!==''&&Number.isFinite(Number(v));
 const number=v=>defined(v)?Number(v).toLocaleString('ko-KR'):'—';
 const won=v=>defined(v)?'₩'+Number(v).toLocaleString('ko-KR'):'—';
@@ -45,6 +45,45 @@ async function checkRevision(){
 }
 async function fullRefresh(){ $('refresh').disabled=true;try{await Promise.all([loadServices(),loadStatus()]);await loadReport()}finally{$('refresh').disabled=false}}
 async function syncNow(){const b=$('sync');b.disabled=true;try{const r=await api('/api/v2/sync',{method:'POST',headers:{'content-type':'application/json'},body:'{}'});showMessage(`등록 원장 동기화가 완료됐습니다: ${r.updated}개.`, 'ok');await fullRefresh()}catch(e){showMessage('서버 동기화를 실행하지 못했어요: '+e.message,'error')}finally{b.disabled=false}}
+function renderKeywords(data){
+ const bid=value=>defined(value)?(data.currencyCode ? number(Number(value)/1000000)+' '+data.currencyCode : number(value)+' micros (계정 통화 미확인)'):'—';
+ $('keyword-status').textContent=(data.target==='KR'?'한국 · 한국어':'미국 · 영어')+' · Google Ads 키워드 플래너 · '+new Date(data.fetchedAt).toLocaleString('ko-KR');
+ $('keyword-results').innerHTML=data.results.length?'<div class="table-scroller"><table><thead><tr><th>키워드</th><th>월평균</th><th>광고 경쟁도</th><th>페이지 상단 입찰가 (하단~상단)</th><th>월별 검색량</th></tr></thead><tbody>'+
+  data.results.map(({keyword,closeVariants,metrics})=>{
+   const months=metrics?.monthlySearchVolumes||[];
+   const labels={JANUARY:'01',FEBRUARY:'02',MARCH:'03',APRIL:'04',MAY:'05',JUNE:'06',JULY:'07',AUGUST:'08',SEPTEMBER:'09',OCTOBER:'10',NOVEMBER:'11',DECEMBER:'12'};
+   return '<tr><td>'+esc(keyword)+(closeVariants.length?'<br><small>유사어: '+esc(closeVariants.join(', '))+'</small>':'')+'</td><td>'+number(metrics?.avgMonthlySearches)+'</td><td>'+esc(metrics?.competition??'—')+(defined(metrics?.competitionIndex)?' ('+number(metrics.competitionIndex)+')':'')+'</td><td>'+esc(bid(metrics?.lowTopOfPageBidMicros))+' ~ '+esc(bid(metrics?.highTopOfPageBidMicros))+'</td><td>'+(months.length?'<details><summary>월별 보기</summary>'+months.map(m=>esc(m.year+'-'+(labels[m.month]??m.month))+': '+number(m.monthlySearches)).join('<br>')+'</details>':'—')+'</td></tr>';
+  }).join('')+'</tbody></table></div>':'<p>Google에서 반환한 키워드가 없습니다.</p>';
+}
+$('keyword-accounts').onclick=async()=>{
+ const button=$('keyword-accounts');
+ button.disabled=true;
+ try{
+  const {accounts}=await api('/api/v2/google/keywords');
+  $('keyword-account-list').replaceChildren(...accounts.map(id=>Object.assign(document.createElement('option'),{value:id})));
+  if(accounts.length===1)$('keyword-account').value=accounts[0];
+  $('keyword-status').textContent=accounts.length?'계정 입력란에서 Google Ads 계정을 선택하세요.':'직접 접근 가능한 Google Ads 계정이 없습니다.';
+ }catch(e){$('keyword-status').textContent='Google Ads 계정 조회 실패 · '+e.message;}
+ finally{button.disabled=false;}
+};
+$('keyword-form').onsubmit=async event=>{
+ event.preventDefault();
+ $('keyword-submit').disabled=true;
+ $('keyword-status').textContent='Google Ads에 조회 중…';
+ $('keyword-results').replaceChildren();
+ try{
+  const result=await fetch('/api/v2/google/keywords',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({
+    customerId:$('keyword-account').value,loginCustomerId:$('keyword-manager').value,
+    target:$('keyword-target').value,mode:$('keyword-mode').value,
+    keywords:$('keyword-seeds').value.split('\n').map(word=>word.trim()).filter(Boolean),
+  })});
+  const data=await result.json();
+  if(!result.ok)throw Error([data.googleCode||data.error,data.httpStatus,data.requestId].filter(Boolean).join(' · '));
+  renderKeywords(data);
+ }catch(e){$('keyword-status').textContent='키워드 조회 실패 · '+e.message;}
+ finally{$('keyword-submit').disabled=false;}
+};
+
 for(const el of document.querySelectorAll('[data-page]'))el.addEventListener('click',e=>{e.preventDefault();navigate(el.dataset.page)});
 $('google-sync').onclick=async()=>{const b=$('google-sync');b.disabled=true;try{const r=await api('/api/v2/google/sync',{method:'POST',headers:{'content-type':'application/json'},body:'{}'});showMessage('Google 자료 수집: 검색 '+r.gsc.status+' · 광고 '+r.adsense.status);await fullRefresh()}catch(e){showMessage('Google 자료 수집 실패: '+e.message,'error')}finally{b.disabled=false}};
 $('mobile-menu').onclick=()=>$('sidebar').classList.toggle('open');$('refresh').onclick=fullRefresh;$('sync').onclick=syncNow;$('load-performance').onclick=loadReport;$('sources-refresh').onclick=loadStatus;$('filter-input').oninput=rowServices;$('filter-kind').onchange=rowServices;

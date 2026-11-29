@@ -1,3 +1,4 @@
+import {adsRequest, customerIds, keywordInput, lookupKeywords} from "./keyword-planner.mjs";
 import {readAdSenseSites} from "./adsense-sites.mjs";
 import {githubAuthenticated} from "./github-oidc.mjs";
 import {authenticated} from "./access-auth.mjs";
@@ -270,8 +271,64 @@ async function githubSetup(req:Request){
  return reply({action,generatedAt:new Date().toISOString(),rows});
 }
 
+async function readKeywordInput(req:Request){
+  return keywordInput(await req.json().catch(()=>null));
+}
+function logKeywordFailure(result:{status:number,data:any}){
+  if(result.status!==200)console.warn("Google Ads keywords error:",result.data.httpStatus,result.data.googleCode,result.data.requestId);
+}
+async function adminKeywords(req:Request){
+  if(!await authenticated(req.headers.get("cf-access-jwt-assertion")))return reply({error:"not_authenticated"},401);
+  if(req.method==="GET")return reply({accounts:await listCustomers(REPORTING_OWNER)});
+  if(req.method!=="POST")return reply({error:"method_not_allowed"},405);
+  const input=await readKeywordInput(req);
+  if("error" in input)return reply(input,400);
+  const result=await lookupKeywords(await reportingAccess(),input);
+  logKeywordFailure(result);
+  return reply(result.data,result.status);
+}
+
+async function keywordSmoke(req:Request){
+  if(req.method!=="POST")return reply({error:"POST_only"},405);
+  if(!await githubAuthenticated(req.headers.get("Authorization")))return reply({error:"github_identity_rejected"},401);
+  const token=await reportingAccess();
+  const accessible=await adsRequest(token,"customers:listAccessibleCustomers");
+  if(accessible.status!==200)return reply(accessible.data,accessible.status);
+  const accounts=customerIds(accessible.data);
+  if(accounts.length!==1)return reply({error:accounts.length?"account_selection_required":"no_accessible_account"},409);
+  const customerId=accounts[0];
+  const output=[];
+  for(const [target,keyword] of [["KR","부가세 계산기"],["US","unit price calculator"]]){
+    const modes=[];
+    for(const mode of ["historical","ideas"]){
+      const result=await lookupKeywords(token,keywordInput({target,keywords:[keyword],mode,customerId}));
+      if(result.status!==200){
+        logKeywordFailure(result);
+        modes.push({mode,status:result.status,httpStatus:result.data.httpStatus,googleCode:result.data.googleCode,requestId:result.data.requestId});
+        break;
+      }
+      const rows=result.data.results||[];
+      const complete=rows.some(row=>row.metrics?.avgMonthlySearches!=null&&row.metrics?.competition!=null&&
+        row.metrics?.lowTopOfPageBidMicros!=null&&row.metrics?.highTopOfPageBidMicros!=null&&
+        row.metrics?.monthlySearchVolumes?.length===12&&row.metrics.monthlySearchVolumes.every((month:any)=>month.monthlySearches!=null));
+      modes.push({mode,status:200,complete,hasResults:rows.length>0,related:mode==="ideas"&&rows.some(row=>row.keyword!==keyword)});
+    }
+    output.push({target,modes});
+  }
+  return reply({source:"Google Ads Keyword Planner",checkedAt:new Date().toISOString(),markets:output});
+}
+async function keywordRoute(req:Request,handler:(request:Request)=>Promise<Response>){
+  try{return await handler(req);}catch(e){
+    const code=String((e as Error).message);
+    const known=/^(google_not_connected|google_refresh_failed|google_ads_accounts_\d{3})$/.test(code);
+    return reply({error:known?code:"keyword_planner_unavailable"},503);
+  }
+}
+
 Deno.serve(async(req:Request)=>{
   const u=new URL(req.url),route=u.pathname.split("/").pop();
+  if(route==="keywords-admin")return keywordRoute(req,adminKeywords);
+  if(route==="keywords-github-smoke")return keywordRoute(req,keywordSmoke);
   if(route==="reporting-github-setup"){try{return await githubSetup(req)}catch{return reply({error:"github_setup_failed"},503)}}
   if(route==="reporting-github-data"){try{return await githubReporting(req)}catch{return reply({error:"github_reporting_failed"},503)}}
   if(route?.startsWith("reporting-")){try{return await reportingRoute(req,u,route);}catch{return reply({error:"reporting_unavailable"},503);}}
@@ -318,31 +375,11 @@ Deno.serve(async(req:Request)=>{
       return reply({accounts:await listCustomers(ownerId)},200,cors);
     }
     if(route==="keywords"&&req.method==="POST"){
-      const reqBody=await req.json();
-      const customerId=String(reqBody?.customerId||"").replace(/-/g,"");
-      const keywords=reqBody?.keywords;
-      if(!/^\d{10}$/.test(customerId)||!Array.isArray(keywords)||keywords.length<1||keywords.length>20||keywords.some((x:unknown)=>typeof x!=="string"||x.trim().length<2||x.length>100))return reply({error:"invalid_keywords_or_account"},400,cors);
-      const target=String(reqBody?.target||"KR");
-      if(!["KR","US"].includes(target))return reply({error:"invalid_target"},400,cors);
-      const tok=await access(ownerId);
-      const payload={keywordSeed:{keywords:keywords.map((x:string)=>x.trim())},language:target==="KR"?"languageConstants/1012":"languageConstants/1000",geoTargetConstants:[target==="KR"?"geoTargetConstants/2410":"geoTargetConstants/2840"],keywordPlanNetwork:"GOOGLE_SEARCH",pageSize:50,includeAdultKeywords:false};
-      const resp=await fetch("https://googleads.googleapis.com/v26/customers/"+customerId+":generateKeywordIdeas",{method:"POST",headers:{"Authorization":"Bearer "+tok,"Content-Type":"application/json"},body:JSON.stringify(payload)});
-      if(!resp.ok){
-        // Expose only a bounded, sanitized Google Ads error to the authenticated owner.
-        // Never return raw response headers, tokens, account credentials or input payload.
-        const data=await resp.json().catch(()=>({}));
-        const error=data && typeof data==="object" && data.error && typeof data.error==="object"?data.error:{};
-        const detail=Array.isArray(error.details)?error.details:[];
-        const googleAdsFailure=detail.flatMap((d:Record<string,unknown>)=>Array.isArray(d.errors)?d.errors:[])[0]||{};
-        const errorCodes=googleAdsFailure.errorCode && typeof googleAdsFailure.errorCode==="object"?Object.values(googleAdsFailure.errorCode):[];
-        const code=String(errorCodes[0]||error.status||"UNKNOWN").replace(/[^A-Z0-9_]/gi,"").slice(0,85);
-        const message=String(googleAdsFailure.message||error.message||"Google did not provide a diagnostic message").replace(/[\r\n\t<>]/g," ").slice(0,420);
-        const requestId=String(resp.headers.get("request-id")||"").replace(/[^a-zA-Z0-9_-]/g,"").slice(0,80);
-        console.warn("Google Ads keywords error:",resp.status,code,requestId);
-        return reply({error:"google_ads_keyword_request_failed",httpStatus:resp.status,googleStatus:String(error.status||"").slice(0,45),googleCode:code,googleMessage:message,requestId},502,cors);
-      }
-      const result=await resp.json();
-      return reply({results:(result.results||[]).slice(0,50).map((x:Record<string,unknown>)=>({keyword:x.text,metrics:x.keywordIdeaMetrics||null})),nextPageToken:result.nextPageToken||null},200,cors);
+      const input=await readKeywordInput(req);
+      if("error" in input)return reply(input,400,cors);
+      const result=await lookupKeywords(await access(ownerId),input);
+      logKeywordFailure(result);
+      return reply(result.data,result.status,cors);
     }
     return reply({error:"not_found"},404,cors);
   }catch(e){
