@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { adsRequest, customerIds, keywordInput, lookupKeywords } from "./keyword-planner.mjs";
+import { adsRequest, customerIds, findProductionAccount, keywordInput, lookupKeywords } from "./keyword-planner.mjs";
 
 assert.deepEqual(customerIds({resourceNames:["customers/1234567890","customers/invalid"]}),["1234567890"]);
 assert.equal(keywordInput(null).error,"invalid_keywords_or_account");
@@ -26,6 +26,14 @@ for(const [target,mode,geo,language] of [["KR","ideas","2410","1012"],["US","his
   assert.equal(actual.data.currencyCode,"USD");
   assert.deepEqual(actual.data.results,[{keyword:"test",closeVariants:["tests"],metrics}]);
 }
+const listed=async (url,options)=>{
+  if(url.endsWith("listAccessibleCustomers"))return Response.json({resourceNames:["customers/1234567890","customers/0987654321"]});
+  assert.match(JSON.parse(options.body).query,/customer.test_account/);
+  const manager=url.includes("0987654321");
+  return Response.json({results:[{customer:{manager,status:"ENABLED",testAccount:false}}]});
+};
+const production=await findProductionAccount("test-token",listed);
+assert.deepEqual(production,{status:200,data:{customerId:"1234567890"}});
 const rejected=await adsRequest("test-token","customers:listAccessibleCustomers",undefined,undefined,
  async()=>Response.json({error:{status:"PERMISSION_DENIED",message:"not returned",details:[{reason:"SERVICE_DISABLED",metadata:{test:"not returned"}}]}},{status:403,headers:{"request-id":"request_123"}}));
 assert.deepEqual(rejected,{status:502,data:{error:"google_ads_keyword_request_failed",httpStatus:403,googleStatus:"PERMISSION_DENIED",googleCode:"SERVICE_DISABLED",requestId:"request_123"}});

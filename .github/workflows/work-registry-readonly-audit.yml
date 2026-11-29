@@ -7,6 +7,7 @@ on:
       - 'site-factory/ops/visit_coverage_audit.py'
       - 'site-factory/ops/blog_index_audit.py'
       - 'site-factory/admin-worker/verify-source-snapshot.mjs'
+      - 'site-factory/admin-worker/google-oauth-edge/keyword-planner.mjs'
   workflow_dispatch:
   schedule:
     - cron: '37 */6 * * *'

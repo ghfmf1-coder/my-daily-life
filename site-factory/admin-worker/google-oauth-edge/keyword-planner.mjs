@@ -24,7 +24,7 @@ export function keywordInput(body) {
       keywords.some(value => typeof value !== "string" || value.trim().length < 2 || value.length > 100)) {
     return { error: "invalid_keywords_or_account" };
   }
-  if (!Object.hasOwn(markets, target)) return { error: "invalid_target" };
+  if (typeof target !== "string" || !Object.hasOwn(markets, target)) return { error: "invalid_target" };
   if (mode !== "ideas" && mode !== "historical") return { error: "invalid_mode" };
   return { customerId, loginCustomerId, mode, target, keywords: [...new Set(keywords.map(value => value.trim()))] };
 }
@@ -51,6 +51,35 @@ export async function adsRequest(token, path, body, loginCustomerId, fetcher = f
     status: response.status === 429 ? 429 : 502,
     data: { error: "google_ads_keyword_request_failed", httpStatus: response.status, googleStatus: safeCode(error.status), googleCode: code, requestId },
   };
+}
+
+export async function findProductionAccount(token, fetcher = fetch) {
+  const accessible = await adsRequest(token, "customers:listAccessibleCustomers", undefined, undefined, fetcher);
+  if (accessible.status !== 200) return accessible;
+  const accounts = customerIds(accessible.data);
+  if (!accounts.length || accounts.length > 10) {
+    return { status: 409, data: { error: accounts.length ? "account_selection_required" : "no_accessible_account" } };
+  }
+  const results = await Promise.all(accounts.map(async customerId => {
+    const result = await adsRequest(token, "customers/" + customerId + "/googleAds:search", {
+      query: "SELECT customer.descriptive_name, customer.manager, customer.test_account, customer.status FROM customer LIMIT 1",
+    }, undefined, fetcher);
+    return { customerId, result };
+  }));
+  const failed = results.find(({result}) => result.status !== 200 && result.data.googleCode !== "CUSTOMER_NOT_ENABLED");
+  if (failed) return failed.result;
+  const namedAccounts = new Set(["abreda", "abredacom", "아브레다", "작은도구함", "smalltoolbox", "toolbox"]);
+  const candidates = results.flatMap(({customerId,result}) => {
+    const customer = result.data?.results?.[0]?.customer;
+    if (!customer || customer.manager || customer.testAccount || customer.status !== "ENABLED") return [];
+    const label = String(customer.descriptiveName ?? "").toLowerCase().replace(/[\s.-]/g, "");
+    return [{customerId, named: namedAccounts.has(label)}];
+  });
+  const matched = candidates.filter(account => account.named);
+  const chosen = matched.length === 1 ? matched[0] : candidates.length === 1 ? candidates[0] : null;
+  return chosen
+    ? { status: 200, data: { customerId: chosen.customerId } }
+    : { status: 409, data: { error: "account_selection_required" } };
 }
 
 export async function lookupKeywords(token, input, fetcher = fetch) {

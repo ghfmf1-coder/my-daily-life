@@ -1,4 +1,4 @@
-import {adsRequest, customerIds, keywordInput, lookupKeywords} from "./keyword-planner.mjs";
+import {findProductionAccount, keywordInput, lookupKeywords} from "./keyword-planner.mjs";
 import {readAdSenseSites} from "./adsense-sites.mjs";
 import {githubAuthenticated} from "./github-oidc.mjs";
 import {authenticated} from "./access-auth.mjs";
@@ -292,11 +292,9 @@ async function keywordSmoke(req:Request){
   if(req.method!=="POST")return reply({error:"POST_only"},405);
   if(!await githubAuthenticated(req.headers.get("Authorization")))return reply({error:"github_identity_rejected"},401);
   const token=await reportingAccess();
-  const accessible=await adsRequest(token,"customers:listAccessibleCustomers");
-  if(accessible.status!==200)return reply(accessible.data,accessible.status);
-  const accounts=customerIds(accessible.data);
-  if(accounts.length!==1)return reply({error:accounts.length?"account_selection_required":"no_accessible_account"},409);
-  const customerId=accounts[0];
+  const account=await findProductionAccount(token);
+  if(account.status!==200)return reply(account.data,account.status);
+  const customerId=account.data.customerId;
   const output=[];
   for(const [target,keyword] of [["KR","부가세 계산기"],["US","unit price calculator"]]){
     const modes=[];
