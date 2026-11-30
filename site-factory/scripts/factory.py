@@ -737,9 +737,18 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
             markup, count = re.subn(r'</head\s*>', lambda m: adsense_tag + '\n' + m.group(0), markup, count=1, flags=re.I)
             if count:
                 page.write_text(markup, encoding='utf-8')
+        from canonical_redirects import native_aliases, write_hub_alias
+        from hub_domains import legacy_routes
+        write_hub_alias(out, [*legacy_routes(), *native_aliases()])
     elif slug in BY_SLUG or slug == 'toolbox-admin':
         from hub_domains import rewrite_links
         for file in out.rglob('*'):
             if file.is_file() and file.suffix in ('.xml','.json'):
                 file.write_text(rewrite_links(file.read_text()))
+    if slug != 'toolbox-hub':
+        from canonical_redirects import native_aliases, write_alias
+        from hub_domains import legacy_routes
+        row=next((r for r in (*legacy_routes(), *native_aliases(slug)) if r['source']=='factory' and r['slug']==slug),None)
+        if row:
+            write_alias(out,row)
     return data, canonical

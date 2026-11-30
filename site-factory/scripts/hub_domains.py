@@ -1,7 +1,7 @@
 """Mount reviewed, stateless existing tools in the existing Abreda hub.
 
 The route manifest is explicit. No project or DNS creation, no user data migration.
-Old projects retain their application and use canonical links to the same content.
+Only documented legacy Pages hosts redirect to the corresponding hub tool.
 """
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -31,7 +31,10 @@ def manual_hub_routes(sites_root):
                      'en_url':'https://abreda.com/en/tools/'+slug+'/'})
     return rows
 
-ROUTES=json.loads((ROOT/'site-factory/ops/domain-routes.json').read_text())['routes']
+def legacy_routes():
+    return json.loads((ROOT/'site-factory/ops/domain-routes.json').read_text())['routes']
+
+ROUTES=legacy_routes()
 _existing={row['slug'] for row in ROUTES}
 ROUTES += [row for row in manual_hub_routes(ROOT/'site-factory/sites') if row['slug'] not in _existing]
 BY_SLUG={r['slug']:r for r in ROUTES}
@@ -42,7 +45,8 @@ def canonical_pair(slug):
 
 def rewrite_links(text):
     # Longest first: English documents are not children of the Korean tool URL.
-    for r in ROUTES:
+    from canonical_redirects import native_aliases
+    for r in (*ROUTES, *native_aliases()):
         text=text.replace(r['old_url']+'en/',r['en_url']).replace(r['old_url'],r['ko_url'])
     return text
 
@@ -93,7 +97,7 @@ def integrate(out,config):
             ko=out/'tools'/slug;en=out/'en/tools'/slug
             if ko.exists() or en.exists():raise ValueError('Route conflict: '+slug)
             # Preserve the complete source asset tree; no flattened filenames.
-            shutil.copytree(source,ko,ignore=shutil.ignore_patterns("*.html", "robots.txt", "sitemap.xml"));en.mkdir(parents=True)
+            shutil.copytree(source,ko,ignore=shutil.ignore_patterns("*.html", "robots.txt", "sitemap.xml", "_worker.js", "_routes.json"));en.mkdir(parents=True)
             for language,target in [('ko',ko),('en',en)]:
                 original=source/('index.html' if language=='ko' else 'en/index.html')
                 text=mount_html(original.read_text(),row,language,config)
@@ -118,4 +122,3 @@ def integrate(out,config):
     urls=[row[lang+'_url'] for row in ROUTES for lang in ('ko','en')]
     additions=''.join('<url><loc>'+u+'</loc></url>\n' for u in urls if '<loc>'+u+'</loc>' not in xml)
     sitemap.write_text(xml.replace('</urlset>',additions+'</urlset>'))
-    # Existing Pages project aliases remain accessible. Canonical, not an untested redirect.
