@@ -2,7 +2,5 @@
   "operation": "reconcile_google_ownership_and_sitemaps",
   "requestId": "abreda-canonical-repair-20261130",
   "paused": false,
-  "resubmitSitemaps": [
-    "https://abreda.com/"
-  ]
+  "resubmitSitemaps": []
 }
