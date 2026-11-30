@@ -1,7 +1,8 @@
 # 2026-11-30 아브레다 대표 URL 복구
 
 - 11:28 KST [Google URL Inspection](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46341080797/job/141592653189)에서 Google은 자막 싱크 도구의 이전 Pages URL을 선택했습니다. 페이지에서 지정한 대표 URL은 아브레다 주소였지만 이전 주소도 HTTP 200으로 응답했습니다. 아브레다 자막 싱크와 단체 주문 합계 URL은 발견 후 미색인 상태이며 검사 응답에는 크롤링 시각 및 선택 대표 URL이 없습니다.
-- 이전 운영 주소에 호스트별 영구 리디렉션을 적용하고 대표 주소를 사이트맵, 내부 링크 및 검색엔진 제출 대상으로 사용합니다. 한영 경로, 쿼리, 기존 서비스 ID와 통계 기록을 보존합니다. 배포 및 Google 재크롤링 이후 상태는 각각 확인합니다.
+- 이전 운영 주소에 호스트별 영구 리디렉션을 적용하고 대표 주소를 사이트맵, 내부 링크 및 검색엔진 제출 대상으로 사용합니다. 한영 경로, 쿼리, 기존 서비스 ID와 통계 기록을 보존합니다.
+- 11:55 KST [Pages 배포 및 운영 브라우저 검사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46342676587), [이전 도구 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46342676614), [관제센터 Worker 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46343951028) 성공. 운영 이전 주소 113개에서 쿼리를 보존하는 HTTP 301을 확인했고, 한영 목적지 108개에서 HTTP 200·canonical·hreflang·noindex 부재를 검증했습니다. 사이트맵은 대표 도메인의 고유 URL 378개입니다. 관제센터 목록은 매칭된 프로젝트를 대표 주소로 표시하며 이전 서비스 ID와 원천 통계 기록을 보존합니다. Google 재크롤링과 실제 색인은 미확인입니다.
 
 # 2026-11-29 한영 계산기와 가이드 운영 배포
 
@@ -301,7 +302,7 @@ Google 재동의와 기존 프로젝트 Site Verification API 활성화는 완�
 - 기존 승인 사이트 재검사·개별 Pages 배포 **completed/success**: https://github.com/ghfmf1-coder/my-daily-life/actions/runs/39897545260 . 작업 24개(검사 1·배포 23)는 모두 성공. 내부 관리용 프로젝트도 행렬에 포함됨. 21개 사용자 공개 가이드와 23개 배포 작업 수를 동일 개념으로 오인하지 않음.
 - 신규 문서 규범: docs/SEO-PUBLISHING-PRINCIPLES.md, 기록 커밋 1ecc7506fbc0769e43f20000765db243f058b28b.
 - 최종 Google 색인·상단 노출은 별도 검증 대상. 마지막 확인된 URL 검사 PASS 36·NEUTRAL 15 및 47개 속성/사이트맵 상태는 기존 감사 지표로 보존; 콘텐츠 변경과 배포 자체로 PASS 증가나 트래픽 증가를 주장하지 않음. 당일의 독립 Search Console GSC Wizard 앱은 구독 만료로 사용 불가이지만 기존 GitHub/Google 공식 읽기 감사 자동화는 별도로 운영 중.
-- 새 유료 서비스 사용 없음. D1 원장·OAuth·관제센터 URL·기존 통계 데이터는 변경하지 않음. 
+- 새 유료 서비스 사용 없음. D1 원장·OAuth·관제센터 URL·기존 통계 데이터는 변경하지 않음.
 
 ## 통계 복구 배포 진행 — 2026-10-23
 

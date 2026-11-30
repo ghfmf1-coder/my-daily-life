@@ -1,6 +1,8 @@
 {
   "operation": "reconcile_google_ownership_and_sitemaps",
-  "requestId": "abreda-recovery-20261126",
+  "requestId": "abreda-canonical-repair-20261130",
   "paused": false,
-  "resubmitSitemaps": []
+  "resubmitSitemaps": [
+    "https://abreda.com/"
+  ]
 }
