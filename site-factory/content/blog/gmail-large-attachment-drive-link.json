@@ -11,11 +11,19 @@
     {
       "name": "Google Gmail Help — Send Google Drive attachments in Gmail",
       "url": "https://support.google.com/mail/answer/2487407"
+    },
+    {
+      "name": "Google Drive Help — Share and manage access to files and folders",
+      "url": "https://support.google.com/drive/answer/2494822?hl=en"
+    },
+    {
+      "name": "Google Gmail Help — File types blocked in Gmail",
+      "url": "https://support.google.com/mail/answer/6590?hl=en"
     }
   ],
   "ko": {
-    "title": "지메일 25MB 초과 파일 보내기: 구글 드라이브 링크와 공유 권한",
-    "description": "개인 Gmail의 첨부파일 합계가 25MB를 넘을 때 드라이브 링크로 보내고, 수신자의 열람 권한을 확인하는 방법입니다.",
+    "title": "지메일 대용량 첨부파일 보내는 법 (25MB 초과·구글 드라이브 권한)",
+    "description": "지메일에서 25MB 넘는 동영상·ZIP 파일을 보내는 순서와 구글 드라이브 액세스 요청 오류를 해결하는 방법을 안내합니다.",
     "problem": "개인 Gmail에서 첨부파일 합계가 25MB를 넘으면 Gmail이 첨부파일 대신 Google Drive 링크를 넣습니다. 이미 Drive에 올린 파일이라면 메일 작성창 하단의 드라이브 아이콘으로 바로 삽입할 수 있습니다. 보내기 전에 받는 사람에게 열람 권한을 부여하세요.",
     "steps": [
       [
@@ -23,16 +31,20 @@
         "개인 Gmail은 공식 고객센터에서 총 첨부 제한을 25MB로 안내합니다. 여러 파일을 같이 붙일 때는 합산 크기를 확인하고 실행 파일 등 보안상 차단되는 형식은 별도로 점검하세요."
       ],
       [
-        "용량 초과 시 생성된 드라이브 링크를 확인하세요",
-        "Gmail은 첨부 크기가 제한을 넘으면 Google Drive 링크를 메시지에 넣을 수 있습니다. 파일이 업로드되었는지, 실제로 올바른 파일을 연결했는지 전송 전 확인하세요."
+        "컴퓨터에서 대용량 파일을 보내는 순서",
+        "Gmail에서 편지쓰기 → 첨부 아이콘 → 파일 선택 순으로 진행합니다. 개인 계정의 합산 제한을 넘으면 Drive 링크로 전환됩니다. 이미 Drive에 올린 파일은 편지쓰기 하단 Drive 아이콘을 누르고 파일을 선택한 뒤 드라이브 링크 → 삽입을 선택하세요. 업로드 완료 후 전송합니다."
       ],
       [
-        "받는 사람에게 뷰어 권한을 주세요",
-        "받는 사람이 접근을 요청하면 Google Drive에서 파일의 공유 메뉴를 엽니다. 받는 사람의 이메일을 추가하고 뷰어 권한을 부여하세요. 조직의 외부 공유 정책이 제한돼 있으면 관리자에게 확인합니다."
+        "구글 드라이브 액세스 요청 오류 해결",
+        "Drive에서 해당 파일을 선택하고 공유 메뉴를 엽니다. 수신자가 실제로 사용하는 Google 계정의 이메일 주소를 입력하고 뷰어로 설정한 뒤 저장하거나 전송합니다. 민감한 파일은 일반 액세스를 제한됨으로 유지하세요. 수신자가 다른 계정으로 로그인했다면 공유받은 계정으로 다시 열어야 합니다."
       ],
       [
         "ZIP 파일 전송 시 첨부 차단과 공유 권한 구분하기",
         "ZIP 파일을 보낼 때는 용량 제한 외에도 Gmail이 차단하는 파일 형식이 포함됐는지 확인하세요. 보안 차단을 우회하지 말고 허용된 파일이라면 드라이브에 올린 후 받는 사람에게 필요한 권한만 부여합니다."
+      ],
+      [
+        "구글 계정이 없는 수신자에게 보내는 경우",
+        "민감하지 않은 자료에 한해 파일 공유의 일반 액세스를 링크가 있는 모든 사용자, 역할을 뷰어로 설정할 수 있습니다. 링크가 전달되면 제삼자도 접근할 수 있으므로 개인정보가 있는 파일에는 사용하지 마세요. 조직 계정은 관리자의 외부 공유 제한을 따릅니다."
       ]
     ],
     "alternative": "파일의 일부만 필요하다면 압축보다 필요한 페이지만 추려 별도 파일로 보내는 방법도 있습니다. 단 원본의 중요한 정보가 빠지지 않았는지 확인하세요.",
@@ -42,12 +54,20 @@
       [
         "25MB를 넘는 파일을 첨부하면 무조건 실패하나요?",
         "Google 공식 안내는 한도 초과 첨부를 드라이브 링크로 전환하는 동작을 설명합니다. 다만 업로드·공유 권한에 오류가 있으면 전달할 수 없습니다."
+      ],
+      [
+        "메일을 받았는데 액세스 요청 화면만 나오는 이유는?",
+        "파일 공유 대상과 현재 로그인 계정이 일치하는지 확인하세요. 발신자가 파일 소유자에게 공유 권한 변경을 요청해야 할 수도 있습니다."
+      ],
+      [
+        "ZIP 파일이 25MB 미만인데도 전송되지 않나요?",
+        "압축 파일 안에 Gmail이 차단하는 확장자 또는 보안상 제한되는 콘텐츠가 있는지 확인하세요. 용량 문제와 보안 차단은 서로 다릅니다."
       ]
     ]
   },
   "en": {
-    "title": "How to Send Files Over 25 MB in Gmail With a Google Drive Link",
-    "description": "Send a file over Gmail’s 25 MB personal attachment limit and give the recipient permission to open the Google Drive link.",
+    "title": "How to Send Large Files in Gmail (Over 25 MB) and Fix Drive Access",
+    "description": "Send oversized attachments using Google Drive and troubleshoot recipient access requests, restricted sharing and blocked ZIP files.",
     "problem": "For personal Gmail, the 25 MB limit applies to the combined size of the attachments in one message. When the total exceeds that limit, Gmail inserts a Google Drive link. If the file is already in Drive, use the Drive icon in the compose window to insert it directly.",
     "steps": [
       [
@@ -55,16 +75,20 @@
         "Google documents a 25 MB total attachment limit for personal Gmail. Consider the sum of several files and remember that some file types, including certain executable formats, are blocked for security."
       ],
       [
-        "Confirm the Drive link created for an oversized attachment",
-        "Gmail may substitute a Google Drive link when the size limit is exceeded. Verify that the upload finished and that the attached link points to the intended file before sending."
+        "Send a large attachment or insert an existing Drive file",
+        "On desktop, open Compose, choose the attachment icon and select your files. Gmail replaces attachments above its personal-account limit with a Drive link. For a file already in Drive, use the Drive icon, select the file, choose Drive link, and insert it. Wait for the upload to finish before sending."
       ],
       [
-        "Fix a recipient’s access request",
-        "Open the file’s sharing settings in Drive, add the recipient’s email address and select Viewer if they only need to read or download the file. Work and school accounts can restrict sharing outside the organization."
+        "Fix a Google Drive access request",
+        "In Drive, select the file and open Share. Add the recipient's Google account email, select Viewer and save the change or send the invitation. Keep General access restricted for confidential files. Ask recipients to open the link using the account to which access was granted."
       ],
       [
         "Distinguish attachment restrictions from Drive access",
         "A ZIP can encounter file-type restrictions as well as size limits. Do not bypass Gmail's security blocks; for permitted files, upload to Drive and grant only the access the recipient needs."
+      ],
+      [
+        "Share with a recipient without a Google account",
+        "For non-sensitive files only, General access can be set to Anyone with the link, with Viewer permissions. A forwarded link can grant access to others; do not use this option for confidential records. Organization administrators may restrict external sharing."
       ]
     ],
     "alternative": "If only part of a document is required, exporting the necessary pages to a smaller file can be more appropriate than uploading the full original, provided no essential context is lost.",
@@ -74,6 +98,14 @@
       [
         "Will an attachment larger than 25 MB necessarily make the email fail?",
         "Google describes replacing oversized Gmail attachments with Drive links. However, upload or sharing errors can still prevent a recipient from accessing the file."
+      ],
+      [
+        "Why does the recipient see Request access?",
+        "Verify that the Google account used to open the link matches the address granted permission. If you do not control sharing, ask the owner to change access."
+      ],
+      [
+        "Why is a ZIP smaller than 25 MB blocked?",
+        "Check whether the archive contains file types or content prohibited by Gmail security rules. A security block is different from a size-limit error."
       ]
     ]
   },
@@ -93,5 +125,5 @@
     },
     "category": "knowledge"
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
