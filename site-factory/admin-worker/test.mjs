@@ -30,4 +30,21 @@ assert.equal(await authenticated(await token({...claims,email:'other@example.com
 assert.equal(await authenticated(await token({...claims,exp:1}),certs),false);passed++;
 assert.equal(await authenticated(await token({...claims,aud:['wrong']}),certs),false);passed++;
 assert.equal(await authenticated((await token(claims)).slice(0,-8)+'invalid',certs),false);passed++;
+const abreda='https://abreda.com/tools/subtitle-sync-studio/';
+const oldUrl='https://tb-subtitle-sync-studio.pages.dev/';
+const independent='https://tb-independent.pages.dev/';
+const entries=[
+  {url:oldUrl,serviceId:'old',cfProject:'tb-subtitle-sync-studio',status:'deployed_success'},
+  {url:abreda,serviceId:'current',cfProject:'tb-subtitle-sync-studio',status:'listed'},
+  {url:independent,serviceId:'outside',cfProject:'tb-independent',status:'deployed_success'},
+  {url:'https://abreda.com/tools/independent/',serviceId:'unmatched',cfProject:'tb-other',status:'listed'},
+];
+const db={prepare(sql){assert.match(sql,/^SELECT /);return {all:async()=>({results:entries})};}};
+const projected=await ctx.readRepresentativeRegistry({REPORT_DB:db});
+assert.equal(projected.entries.length,3);
+assert.equal(projected.entries.find(e=>e.url===abreda).serviceId,'current');
+assert.deepEqual([...projected.entries.find(e=>e.url===abreda).legacyServiceIds],['old']);
+assert.equal(projected.entries.find(e=>e.url===independent).serviceId,'outside');
+assert.equal((await ctx.readRegistry({REPORT_DB:db})).entries.length,4);
+passed++;
 console.log(`${passed} integration and authentication checks passed; Worker and embedded JS parse successfully`);

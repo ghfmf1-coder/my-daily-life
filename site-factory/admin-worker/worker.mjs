@@ -273,6 +273,30 @@ async function readRegistry(env) {
   return { entries: r.results ?? [], source: "Small Toolbox first-party public directory + authorized Cloudflare Pages API", note: "Registered services differ from distinct hostnames; missing analytics must not be represented as zero" };
 }
 __name(readRegistry, "readRegistry");
+async function readRepresentativeRegistry(env) {
+  const registry = await readRegistry(env);
+  const current = new Map(registry.entries.map(entry => [entry.url, entry]));
+  const reportingAliases = new Map();
+  for (const entry of registry.entries) {
+    const source = new URL(entry.url);
+    const project = entry.cfProject;
+    if (!project?.startsWith("tb-") || source.hostname !== project + ".pages.dev" || source.pathname !== "/") continue;
+    const slug = project.replace(/^tb-pages-/, "").replace(/^tb-/, "");
+    const expected = slug === "toolbox-hub" ? "https://abreda.com/" : `https://abreda.com/tools/${slug}/`;
+    const target = current.get(expected);
+    if (!target || target.status !== "listed" || target.cfProject !== project) continue;
+    const aliases = reportingAliases.get(expected) || [];
+    aliases.push(entry.serviceId);
+    reportingAliases.set(expected, aliases);
+    current.delete(entry.url);
+  }
+  return {
+    ...registry,
+    entries: [...current.values()].map(entry => reportingAliases.has(entry.url)
+      ? { ...entry, legacyServiceIds: reportingAliases.get(entry.url) }
+      : entry)
+  };
+}
 async function readPerformance(env,date,request){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date)throw Error('Invalid report date');
  const [services,gsc,ads,state,legacy]=await Promise.all([readRegistry(env),env.REPORT_DB.prepare("SELECT page_url AS url,clicks,impressions,received_at AS fetchedAt FROM gsc_metrics WHERE date=? AND page_url!=?").bind(date,'__PROPERTY__').all(),env.REPORT_DB.prepare("SELECT page_url AS url,earnings_krw AS earnings,received_at AS fetched_at FROM adsense_metrics WHERE date=?").bind(date).all(),env.REPORT_DB.prepare('SELECT * FROM report_sync ORDER BY source').all(),readLegacy(request,fetch,date,30)]);
@@ -476,7 +500,7 @@ var reporting_worker_default = {
       const data=await readLegacy(request);
       return json(data,data.available?200:503);
     }
-    if (url.pathname === "/api/reporting/services") return json(await readRegistry(env));
+    if (url.pathname === "/api/reporting/services") return json(await readRepresentativeRegistry(env));
     if (url.pathname === "/api/reporting/performance") {
       const date = url.searchParams.get("date");
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "")) return json({ error: "date must be YYYY-MM-DD" }, 400);
