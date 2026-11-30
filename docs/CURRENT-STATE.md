@@ -1,3 +1,8 @@
+# 2026-11-30 아브레다 대표 URL 복구
+
+- 11:28 KST [Google URL Inspection](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46341080797/job/141592653189)에서 Google은 자막 싱크 도구의 이전 Pages URL을 선택했습니다. 페이지에서 지정한 대표 URL은 아브레다 주소였지만 이전 주소도 HTTP 200으로 응답했습니다. 아브레다 자막 싱크와 단체 주문 합계 URL은 발견 후 미색인 상태이며 검사 응답에는 크롤링 시각 및 선택 대표 URL이 없습니다.
+- 이전 운영 주소에 호스트별 영구 리디렉션을 적용하고 대표 주소를 사이트맵, 내부 링크 및 검색엔진 제출 대상으로 사용합니다. 한영 경로, 쿼리, 기존 서비스 ID와 통계 기록을 보존합니다. 배포 및 Google 재크롤링 이후 상태는 각각 확인합니다.
+
 # 2026-11-29 한영 계산기와 가이드 운영 배포
 
 - 20:41 KST [PR 34](https://github.com/ghfmf1-coder/my-daily-life/pull/34)와 [PR 35](https://github.com/ghfmf1-coder/my-daily-life/pull/35) 병합 및 [최종 Pages 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46258243669) 확인. 배포 SHA `d9cc581cff132437ba0e336438d9e970e1f83876`. 기존 toolbox-hub와 toolbox-admin 사용. 역사적 기사 건수 검사의 날짜 범위를 11월 27~28일로 바로잡고 최근 기사까지의 사진 중복 및 언어 링크 검사는 유지했습니다.

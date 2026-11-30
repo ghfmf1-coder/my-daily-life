@@ -7,6 +7,8 @@ import xml.etree.ElementTree as ET
 ROOT=Path.cwd()
 sys.path.insert(0,str(ROOT/'site-factory/scripts'))
 from factory import prepare
+from canonical_redirects import HUB_ALIAS, native_aliases
+from hub_domains import legacy_routes
 BRIDGE='https://ytifxhpizractdeytrok.supabase.co/functions/v1/toolbox-google-ads-oauth/reporting-github-setup'
 def http(url,token,body=None,timeout=30):
     req=urllib.request.Request(url,data=None if body is None else json.dumps(body).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','User-Agent':'Toolbox-Google-Setup'},method='GET' if body is None else 'POST')
@@ -49,6 +51,13 @@ def ledger():
         if not (host=='abreda.com' or host.endswith('.abreda.com') or re.fullmatch(r'(tb-[a-z0-9-]+|my-daily-life)\.pages\.dev',host)):continue
         root=urllib.parse.urlunsplit(('https',u.netloc,'/','',''))
         entries.setdefault(root,row.get('cf_project'))
+    migrated_hosts={urllib.parse.urlsplit(row['old_url']).hostname for row in (*legacy_routes(), *native_aliases())}
+    for url in list(entries):
+        if urllib.parse.urlsplit(url).hostname in migrated_hosts | {HUB_ALIAS}:
+            emit('EXCLUDED',{'url':url,'status':'canonical_alias'})
+            del entries[url]
+    if 'https://abreda.com/' in entries:
+        entries['https://abreda.com/']='tb-toolbox-hub'
     return entries
 def source(project):
     if project=='my-daily-life':return ROOT

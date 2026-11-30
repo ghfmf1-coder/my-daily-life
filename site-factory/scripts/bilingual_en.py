@@ -678,6 +678,11 @@ def generate_work(slug,write=True,public_root=None):
                 sitemap.write_text(text,encoding='utf-8')
             from hub_domains import rewrite_links
             sitemap.write_text(rewrite_links(sitemap.read_text()),encoding='utf-8')
+        from hub_domains import legacy_routes
+        from canonical_redirects import write_alias
+        legacy=next((row for row in legacy_routes() if row['source']=='work' and row['slug']==slug),None)
+        if legacy:
+            write_alias(root,legacy)
     return result
 # Translation runs only on known UI strings; no rewriting of user-supplied files.
 RUNTIME=r"""(()=>{'use strict';if(document.documentElement.lang!=='en')return;

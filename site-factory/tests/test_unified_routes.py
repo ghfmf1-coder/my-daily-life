@@ -47,3 +47,34 @@ class UnifiedRoutesTests(unittest.TestCase):
                 urls=[x.text for x in ET.parse(out/'sitemap.xml').findall('.//{*}loc')]
                 self.assertEqual(len(urls),len(set(urls)))
                 self.assertIn('Sitemap: https://abreda.com/sitemap.xml',(out/'robots.txt').read_text())
+
+    def test_redirects_match_only_legacy_html_and_preserve_locale_and_query(self):
+        import json
+        import subprocess
+        from canonical_redirects import native_aliases
+        with tempfile.TemporaryDirectory() as tmp:
+            dir=Path(tmp)
+            for row in native_aliases():
+                out=dir/row['slug']
+                factory.prepare(row['slug'],out)
+                routes=json.loads((out/'_routes.json').read_text())
+                self.assertNotIn('/*',routes['include'])
+                code="""
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const [path, origin, ko, en]=process.argv.slice(1);
+const source=fs.readFileSync(path,'utf8');
+const {default:worker}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const assets={ASSETS:{fetch:()=>new Response('asset')}};
+for(const [suffix,want] of [['',ko],['en/index.html',en],['ko/',ko]]) {
+ const r=await worker.fetch(new Request(origin+suffix+'?a=1&b=%2B',{method:'HEAD'}),assets);
+ assert.equal(r.status,301);assert.equal(r.headers.get('location'),want+'?a=1&b=%2B');
+}
+for(const [url,method] of [[ko,'GET'],[origin+'app.js','GET'],[origin,'POST'],[origin+'unknown','GET']]){
+ assert.equal(await (await worker.fetch(new Request(url,{method}),assets)).text(),'asset');
+}
+"""
+                subprocess.run(['node','--input-type=module','-e',code,str(out/'_worker.js'),row['old_url'],row['ko_url'],row['en_url']],check=True)
+            independent=dir/'unmoved'
+            factory.prepare('card-grading-lab',independent)
+            self.assertNotIn('const {host,paths}=',(independent/'_worker.js').read_text())

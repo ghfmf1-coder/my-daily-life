@@ -3,6 +3,7 @@
 import argparse
 import json
 import subprocess
+from pathlib import Path
 from factory import site_list, read_site, SiteError
 
 p = argparse.ArgumentParser()
@@ -73,6 +74,13 @@ if 'toolbox-hub' in all_sites and any(s not in {'toolbox-hub','toolbox-admin','d
 # auto-deploy toolbox-admin catalog after any public site source change
 if 'toolbox-admin' in all_sites and selected and 'toolbox-admin' not in selected and not (locals().get('blog_release',False) or (locals().get('new_blog',False) and selected==['toolbox-hub'])):
     selected=sorted(set(selected+['toolbox-admin']))
+# The existing domain-integration release deploys the hub, admin, and its explicit
+# route manifest. This workflow handles only the older factory-native aliases.
+if not a.site and 'site-factory/ops/domain-integration-request.json' in changed:
+    control=json.loads(Path('site-factory/ops/domain-integration-request.json').read_text())
+    if control.get('purpose')=='permanent-canonical-aliases':
+        from canonical_redirects import native_aliases
+        selected=[r['slug'] for r in native_aliases()]
 approved=[]
 for slug in selected:
     try:
