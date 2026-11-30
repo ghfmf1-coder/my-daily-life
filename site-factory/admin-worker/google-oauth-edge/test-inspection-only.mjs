@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import {stripTypeScriptTypes} from 'node:module';
 const source=fs.readFileSync(new URL('./index.ts',import.meta.url),'utf8');
-const fn=source.slice(source.indexOf('async function githubReporting('),source.indexOf('async function githubSetup('));
+const normalize=source.slice(source.indexOf('function inspectionCanonical('),source.indexOf('async function reportingJob('));
+const fn=normalize+source.slice(source.indexOf('async function githubReporting('),source.indexOf('async function githubSetup('));
 let authorized=true,failInspection=false,reportCalls=0,readinessCalls=0,googleCalls=0;
 const context=vm.createContext({Request,Response,URL,Date,fetch,
  githubAuthenticated:async()=>authorized,
@@ -20,13 +21,15 @@ const context=vm.createContext({Request,Response,URL,Date,fetch,
   assert.ok(url.endsWith('/urlInspection/index:inspect'));
   assert.equal(body.inspectionUrl,'https://abreda.com/blog/example/');
   if(failInspection)throw Error('fixture upstream error');
-  return {inspectionResult:{indexStatusResult:{verdict:'NEUTRAL',coverageState:'fixture-not-indexed'}}};
+  return {inspectionResult:{indexStatusResult:{verdict:'NEUTRAL',coverageState:'fixture-not-indexed',userCanonical:'https://abreda.com/blog/example/',googleCanonical:'https://abreda.com/blog/other/?test=not-logged'}}};
  }
 });
 vm.runInContext(stripTypeScriptTypes(fn),context);
 const request=(extra={})=>new Request('https://example.invalid/reporting-github-data',{method:'POST',body:JSON.stringify({urls:['https://abreda.com/blog/example/'],...extra})});
 let result=await (await context.githubReporting(request({inspectionOnly:true}))).json();
-assert.equal(result.sites[0].index.verdict,'NEUTRAL');assert.equal(reportCalls,0);assert.equal(readinessCalls,0);
+assert.equal(result.sites[0].index.verdict,'NEUTRAL');
+assert.equal(result.sites[0].index.userCanonical,'https://abreda.com/blog/example/');
+assert.equal(result.sites[0].index.googleCanonical,'https://abreda.com/blog/other/');assert.equal(reportCalls,0);assert.equal(readinessCalls,0);
 failInspection=true;result=await (await context.githubReporting(request({inspectionOnly:true}))).json();
 assert.equal(result.sites[0].index.status,'query_failed');assert.equal(reportCalls,0);
 failInspection=false;await context.githubReporting(request());assert.equal(reportCalls,1);assert.equal(readinessCalls,1);

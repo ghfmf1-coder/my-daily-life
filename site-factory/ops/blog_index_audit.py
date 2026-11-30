@@ -19,6 +19,24 @@ def inspect(urls):
     req=urllib.request.Request(BRIDGE,data=json.dumps({'urls':urls,'inspectionOnly':True}).encode(),headers={'Authorization':'Bearer '+identity(),'Content-Type':'application/json'},method='POST')
     return json.loads(read(req,140))
 def main():
+    event_path=os.getenv('GITHUB_EVENT_PATH')
+    event=json.loads(Path(event_path).read_text()) if event_path else {}
+    message=(event.get('head_commit') or {}).get('message','')
+    if '[canonical-sample]' in message:
+        urls=[
+            'https://tb-subtitle-sync-studio.pages.dev/',
+            'https://abreda.com/tools/subtitle-sync-studio/',
+            'https://abreda.com/tools/group-order-summary/',
+            'https://tb-toolbox-hub.pages.dev/',
+            'https://abreda.com/',
+        ]
+        report=inspect(urls)
+        OUT.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+        for site in report.get('sites',[]):
+            print('CANONICAL_INSPECTION:',json.dumps({'url':site.get('url'),'index':site.get('index')},ensure_ascii=False))
+        if report.get('status')!='ok' or len(report.get('sites',[]))!=len(urls):
+            raise RuntimeError('Representative inspection incomplete')
+        return
     xml=read(urllib.request.Request(SITEMAP,headers={'User-Agent':'ABREDA-IndexAudit/1.0'}))
     urls=sorted(set(n.text for n in ET.fromstring(xml).findall('.//{*}loc') if n.text and re.fullmatch(r'https://abreda[.]com/(?:en/)?blog/[a-z0-9-]+/',n.text)))
     if not urls:raise RuntimeError('No live sitemap article URLs')

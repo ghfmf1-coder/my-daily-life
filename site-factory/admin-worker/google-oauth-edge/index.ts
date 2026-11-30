@@ -83,6 +83,11 @@ const REPORTING_OWNER='8b060501-8453-4ecb-bbe1-38f33dd05e9f';
 const REPORTING_SCOPES=['https://www.googleapis.com/auth/adwords','https://www.googleapis.com/auth/webmasters.readonly','https://www.googleapis.com/auth/adsense.readonly'];
 const REPORTING_ADSENSE='accounts/pub-1802341703309961';
 const relevantPage=(raw:string)=>{try{const u=new URL(raw);return u.protocol==='https:'&&!u.username&&!u.password&&(u.hostname==='abreda.com'||u.hostname.endsWith('.abreda.com')||/^(tb-[a-z0-9-]+|my-daily-life)\.pages\.dev$/.test(u.hostname));}catch{return false}};
+// Only public project URLs may be emitted in the operator's inspection report.
+function inspectionCanonical(value:unknown){
+ if(typeof value!=='string'||value.length>1000||!relevantPage(value))return null;
+ const u=new URL(value);return u.origin+u.pathname;
+}
 async function reportingJob(req:Request){
  const key=req.headers.get('x-toolbox-reporting-key')||'';if(key.length<40||key.length>150)return false;
  const hash=await sha(key);
@@ -192,7 +197,7 @@ async function githubReporting(req:Request){
    try{
     const data=await googleRead(token,'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect',{inspectionUrl:url,siteUrl:site.siteUrl,languageCode:'ko-KR'});
     const row=data.inspectionResult?.indexStatusResult;
-    inspection=row?{status:'ok',verdict:row.verdict??null,coverageState:row.coverageState??null,robotsTxtState:row.robotsTxtState??null,indexingState:row.indexingState??null,pageFetchState:row.pageFetchState??null,lastCrawlTime:row.lastCrawlTime??null}:{status:'no_result'};
+    inspection=row?{status:'ok',verdict:row.verdict??null,coverageState:row.coverageState??null,robotsTxtState:row.robotsTxtState??null,indexingState:row.indexingState??null,pageFetchState:row.pageFetchState??null,lastCrawlTime:row.lastCrawlTime??null,userCanonical:inspectionCanonical(row.userCanonical),googleCanonical:inspectionCanonical(row.googleCanonical)}:{status:'no_result'};
    }catch{inspection={status:'query_failed'}}
    const ownMaps=maps.entries.filter((s:any)=>new URL(s.path).hostname===new URL(url).hostname);
    output[i]={url,ownership:'accessible',property:site.siteUrl,permission:site.permissionLevel,sitemaps:{status:maps.status,entries:ownMaps},index:inspection};
