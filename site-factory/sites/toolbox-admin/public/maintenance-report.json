@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T04:10:13+00:00",
+  "checkedAt": "2026-12-01T04:13:55+00:00",
   "status": "fail",
   "summary": {
     "sites": 95,
-    "sitePassed": 69,
+    "sitePassed": 81,
     "siteWarnings": 0,
-    "siteFailed": 26,
+    "siteFailed": 14,
     "browserPassed": 10,
     "browserFailed": 0,
-    "sourceTestsPassed": false,
-    "issues": 135
+    "sourceTestsPassed": true,
+    "issues": 14
   },
   "sites": [
     {
@@ -23,7 +23,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 182ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -63,7 +63,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -123,12 +123,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -174,7 +174,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 193ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 170ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -214,7 +214,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 130ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -305,7 +305,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -345,7 +345,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -405,12 +405,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -448,7 +448,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -488,7 +488,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -548,12 +548,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -599,7 +599,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 127ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -639,7 +639,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -699,12 +699,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -740,7 +740,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -780,7 +780,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 106ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -840,12 +840,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -881,7 +881,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -921,7 +921,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -981,12 +981,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1047,7 +1047,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 106ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1087,7 +1087,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1147,12 +1147,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1198,7 +1198,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 169ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1238,7 +1238,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 202ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 133ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1329,7 +1329,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 110ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1369,7 +1369,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 127ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1460,7 +1460,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1500,7 +1500,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1560,12 +1560,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1616,7 +1616,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 117ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 133ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1656,7 +1656,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 110ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 216ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1747,7 +1747,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1787,7 +1787,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1847,12 +1847,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1888,7 +1888,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1928,7 +1928,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1988,12 +1988,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2026,22 +2026,22 @@
       "name": "십자말풀이 만들기",
       "url": "https://abreda.com/tools/crossword-puzzle-maker/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 222ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "십자말풀이 만들기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "정답과 힌트를 입력하면 교차하는 퍼즐을 생성하고 문제지 또는 정답지를 인쇄합니다."
         },
         {
           "check": "html_lang_ko",
@@ -2051,62 +2051,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/crossword-puzzle-maker/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/crossword-puzzle-maker/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/crossword-puzzle-maker/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 223ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Crossword Puzzle Maker – Create Printable Puzzles | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Enter words and clues, generate an interlocking crossword grid, review unplaced words, and print a puzzle or a"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/crossword-puzzle-maker/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/crossword-puzzle-maker/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/crossword-puzzle-maker/"
         },
         {
           "check": "icon_favicon.ico",
@@ -2131,12 +2131,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2144,14 +2144,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_crossword-puzzle-maker_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2159,29 +2154,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_crossword-puzzle-maker_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_crossword-puzzle-maker_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_crossword-puzzle-maker_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "csv-column-extractor",
@@ -2193,7 +2172,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 149ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 343ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2233,7 +2212,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2324,7 +2303,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 264ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 158ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2364,7 +2343,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 153ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2455,7 +2434,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 128ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2495,7 +2474,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2616,7 +2595,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2656,7 +2635,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 193ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2716,12 +2695,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2772,7 +2751,7 @@
         {
           "check": "page_internal",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2843,7 +2822,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2883,7 +2862,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2943,12 +2922,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2994,7 +2973,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3034,7 +3013,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3094,12 +3073,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3145,7 +3124,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3185,7 +3164,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3245,12 +3224,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3301,7 +3280,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3341,7 +3320,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3401,12 +3380,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3444,7 +3423,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 420ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3484,7 +3463,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 149ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3544,12 +3523,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3585,7 +3564,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3625,7 +3604,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3685,12 +3664,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3728,7 +3707,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3768,7 +3747,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3828,12 +3807,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3879,7 +3858,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3919,7 +3898,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3979,12 +3958,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4030,7 +4009,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 151ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4070,7 +4049,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4156,22 +4135,22 @@
       "name": "온라인 함수 그래프 그리기",
       "url": "https://abreda.com/tools/graphing-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 184ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "온라인 함수 그래프 그리기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "두 함수의 그래프를 동시에 그려 교점을 찾고 좌표 범위를 조절하거나 PNG로 저장합니다."
         },
         {
           "check": "html_lang_ko",
@@ -4181,62 +4160,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/graphing-calculator/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/graphing-calculator/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/graphing-calculator/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 194ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Graphing Calculator – Plot Functions Online | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Plot two functions, inspect numerical intersections, change the coordinate range and export the graph as a PNG"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/graphing-calculator/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/graphing-calculator/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/graphing-calculator/"
         },
         {
           "check": "icon_favicon.ico",
@@ -4261,12 +4240,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4274,14 +4253,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_graphing-calculator_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4289,29 +4263,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_graphing-calculator_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_graphing-calculator_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_graphing-calculator_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "gravel-volume-calculator",
@@ -4323,7 +4281,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4363,7 +4321,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4423,12 +4381,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4466,7 +4424,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4506,7 +4464,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4566,12 +4524,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4617,22 +4575,22 @@
       "name": "온라인 기타 튜너",
       "url": "https://abreda.com/tools/guitar-tuner/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 173ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "온라인 기타 튜너 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "마이크로 기타 현의 음높이를 측정하고 표준, 드롭 D, 반음 내림 튜닝의 목표 음과 비교합니다."
         },
         {
           "check": "html_lang_ko",
@@ -4642,62 +4600,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/guitar-tuner/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/guitar-tuner/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/guitar-tuner/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 369ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Online Guitar Tuner – Microphone Tuning | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Tune guitar strings using microphone pitch detection, a cents indicator, standard tuning, drop D or half-step-"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/guitar-tuner/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/guitar-tuner/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/guitar-tuner/"
         },
         {
           "check": "icon_favicon.ico",
@@ -4722,12 +4680,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4735,14 +4693,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_guitar-tuner_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4750,29 +4703,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_guitar-tuner_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_guitar-tuner_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_guitar-tuner_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "handover-checklist",
@@ -4784,7 +4721,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4824,7 +4761,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 116ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4884,12 +4821,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4940,7 +4877,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4980,7 +4917,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 122ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5040,12 +4977,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5101,22 +5038,22 @@
       "name": "인터랙티브 원소주기율표",
       "url": "https://abreda.com/tools/interactive-periodic-table/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 197ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "인터랙티브 원소주기율표 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "118개 원소의 기호와 원자번호를 검색하고 주기율표에서 위치를 확인하며 원소 퀴즈로 복습합니다."
         },
         {
           "check": "html_lang_ko",
@@ -5126,62 +5063,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/interactive-periodic-table/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/interactive-periodic-table/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/interactive-periodic-table/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 209ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Interactive Periodic Table of Elements | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Explore all 118 elements by symbol, atomic number and English name, compare their positions, and practice with"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/interactive-periodic-table/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/interactive-periodic-table/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/interactive-periodic-table/"
         },
         {
           "check": "icon_favicon.ico",
@@ -5206,12 +5143,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5219,14 +5156,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_interactive-periodic-table_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5234,29 +5166,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_interactive-periodic-table_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_interactive-periodic-table_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_interactive-periodic-table_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "json-pretty-validator",
@@ -5268,7 +5184,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5308,7 +5224,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5368,12 +5284,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5419,7 +5335,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 209ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5459,7 +5375,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 388ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 125ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5550,7 +5466,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 151ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5590,7 +5506,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 199ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5681,7 +5597,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5721,7 +5637,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5781,12 +5697,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5837,7 +5753,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5877,7 +5793,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5937,12 +5853,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5988,7 +5904,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 94ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6028,7 +5944,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6139,7 +6055,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6179,7 +6095,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6239,12 +6155,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6290,7 +6206,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6330,7 +6246,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6390,12 +6306,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6446,7 +6362,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6486,7 +6402,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6546,12 +6462,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6584,22 +6500,22 @@
       "name": "마인크래프트 3D 스킨 제작기",
       "url": "https://abreda.com/tools/minecraft-skin-editor/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 176ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "마인크래프트 3D 스킨 제작기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "64×64 PNG 스킨을 불러와 픽셀 단위로 색칠하고 클래식 캐릭터의 3D 미리보기를 확인하며 파일을 저장합니다."
         },
         {
           "check": "html_lang_ko",
@@ -6609,62 +6525,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/minecraft-skin-editor/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/minecraft-skin-editor/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/minecraft-skin-editor/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Minecraft 3D Skin Editor – Create and Export PNG | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Paint, import and export 64×64 PNG skins with a rotatable three-dimensional classic character preview and an o"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/minecraft-skin-editor/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/minecraft-skin-editor/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/minecraft-skin-editor/"
         },
         {
           "check": "icon_favicon.ico",
@@ -6689,12 +6605,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6702,14 +6618,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_minecraft-skin-editor_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6717,29 +6628,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_minecraft-skin-editor_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_minecraft-skin-editor_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_minecraft-skin-editor_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "moving-truck-volume",
@@ -6751,7 +6646,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6791,7 +6686,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6851,12 +6746,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6894,7 +6789,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6934,7 +6829,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 131ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7045,7 +6940,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7085,7 +6980,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7145,12 +7040,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7186,7 +7081,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7226,7 +7121,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7286,12 +7181,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7329,7 +7224,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7429,12 +7324,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7480,7 +7375,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7580,12 +7475,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7636,7 +7531,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7676,7 +7571,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7736,12 +7631,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7779,7 +7674,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 107ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7819,7 +7714,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7879,12 +7774,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7935,7 +7830,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7975,7 +7870,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8035,12 +7930,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8086,22 +7981,22 @@
       "name": "랜덤 룰렛 돌리기",
       "url": "https://abreda.com/tools/random-wheel-spinner/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 184ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "랜덤 룰렛 돌리기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "이름과 가중치를 입력하고 무작위로 당첨자를 뽑는 온라인 룰렛입니다. 당첨자 제외와 추첨 기록을 지원합니다."
         },
         {
           "check": "html_lang_ko",
@@ -8111,62 +8006,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/random-wheel-spinner/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/random-wheel-spinner/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/random-wheel-spinner/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Spin the Wheel – Random Name Picker | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Spin a weighted random wheel for names, classroom choices or giveaways, remove winners and keep a local draw h"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/random-wheel-spinner/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/random-wheel-spinner/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/random-wheel-spinner/"
         },
         {
           "check": "icon_favicon.ico",
@@ -8191,12 +8086,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8204,14 +8099,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_random-wheel-spinner_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8219,51 +8109,35 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_random-wheel-spinner_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_random-wheel-spinner_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_random-wheel-spinner_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "reaction-time-test",
       "name": "반응속도 테스트",
       "url": "https://abreda.com/tools/reaction-time-test/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 104ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "반응속도 테스트 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "화면이 바뀌는 순간 누르는 방식으로 반응시간을 반복 측정하고 중앙값과 기록을 비교합니다."
         },
         {
           "check": "html_lang_ko",
@@ -8273,62 +8147,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/reaction-time-test/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/reaction-time-test/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/reaction-time-test/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 392ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Reaction Time Test | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Measure visual reaction time with randomized signals, track early clicks and compare repeated trials using the"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/reaction-time-test/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/reaction-time-test/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/reaction-time-test/"
         },
         {
           "check": "icon_favicon.ico",
@@ -8353,12 +8227,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8366,14 +8240,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_reaction-time-test_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8381,29 +8250,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_reaction-time-test_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_reaction-time-test_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_reaction-time-test_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "reading-time-calculator",
@@ -8415,7 +8268,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8455,7 +8308,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8515,12 +8368,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8556,7 +8409,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8596,7 +8449,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8656,12 +8509,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8709,7 +8562,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8749,7 +8602,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8809,12 +8662,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8860,22 +8713,22 @@
       "name": "정규표현식 테스트",
       "url": "https://abreda.com/tools/regex-tester/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 135ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "정규표현식 테스트 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "JavaScript 정규표현식의 매칭 위치, 캡처 그룹, 치환 결과를 실제 문자열에서 확인합니다."
         },
         {
           "check": "html_lang_ko",
@@ -8885,62 +8738,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/regex-tester/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/regex-tester/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/regex-tester/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Online Regex Tester | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Test JavaScript regular expressions with match positions, capture groups and replacement previews in a time-li"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/regex-tester/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/regex-tester/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/regex-tester/"
         },
         {
           "check": "icon_favicon.ico",
@@ -8965,12 +8818,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8978,14 +8831,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_regex-tester_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8993,29 +8841,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_regex-tester_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_regex-tester_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_regex-tester_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "room-layout-planner",
@@ -9027,7 +8859,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9067,7 +8899,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 102ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9127,12 +8959,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9183,7 +9015,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9223,7 +9055,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9283,12 +9115,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9326,7 +9158,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9366,7 +9198,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9426,12 +9258,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9477,7 +9309,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9517,7 +9349,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9577,12 +9409,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9633,7 +9465,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 119ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9673,7 +9505,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9733,12 +9565,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9789,7 +9621,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9829,7 +9661,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9889,12 +9721,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9945,7 +9777,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 155ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 215ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9985,7 +9817,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 192ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 146ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10076,7 +9908,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10116,7 +9948,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 455ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10176,12 +10008,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10219,7 +10051,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 147ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10259,7 +10091,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 155ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10350,7 +10182,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 186ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10390,7 +10222,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10481,7 +10313,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10521,7 +10353,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10581,12 +10413,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10637,7 +10469,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 228ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10677,7 +10509,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10763,22 +10595,22 @@
       "name": "스도쿠 풀이 및 정답 검사",
       "url": "https://abreda.com/tools/sudoku-solver/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "스도쿠 풀이 및 정답 검사 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "9×9 스도쿠 문제의 입력 오류, 해의 존재 여부와 복수 해를 검사하고 하나의 정답을 표시합니다."
         },
         {
           "check": "html_lang_ko",
@@ -10788,62 +10620,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/sudoku-solver/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/sudoku-solver/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/sudoku-solver/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Sudoku Solver – Check and Solve a 9×9 Grid | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Enter a nine-by-nine Sudoku puzzle, detect conflicting clues, solve the grid and check whether more than one s"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/sudoku-solver/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/sudoku-solver/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/sudoku-solver/"
         },
         {
           "check": "icon_favicon.ico",
@@ -10868,12 +10700,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10881,14 +10713,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_sudoku-solver_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10896,29 +10723,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_sudoku-solver_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_sudoku-solver_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_sudoku-solver_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "text-case-converter",
@@ -10930,7 +10741,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10970,7 +10781,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11030,12 +10841,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11081,7 +10892,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11121,7 +10932,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11181,12 +10992,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11232,7 +11043,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11272,7 +11083,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11332,12 +11143,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11378,22 +11189,22 @@
       "name": "텍스트 음성 변환 및 읽어주기",
       "url": "https://abreda.com/tools/text-to-speech/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 101ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "텍스트 음성 변환 및 읽어주기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "문장을 입력하고 기기에서 제공하는 목소리와 읽기 속도, 음높이를 선택해 듣거나 반복 재생합니다."
         },
         {
           "check": "html_lang_ko",
@@ -11403,62 +11214,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/text-to-speech/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/text-to-speech/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/text-to-speech/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Free Text to Speech – Read Text Aloud | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Read typed text aloud with your browser's available voices, adjust rate and pitch, pause, resume and replay in"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/text-to-speech/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/text-to-speech/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/text-to-speech/"
         },
         {
           "check": "icon_favicon.ico",
@@ -11483,12 +11294,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11496,14 +11307,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_text-to-speech_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11511,29 +11317,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_text-to-speech_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_text-to-speech_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_text-to-speech_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "tile-quantity-calculator",
@@ -11545,7 +11335,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11645,12 +11435,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11702,7 +11492,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11742,7 +11532,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11802,12 +11592,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11842,22 +11632,22 @@
         {
           "check": "text_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31987 bytes"
+          "detail": "HTTP 200, 36583 bytes"
         },
         {
           "check": "rss_feed.xml",
           "status": "pass",
-          "detail": "81 valid RSS entries"
+          "detail": "93 valid RSS entries"
         },
         {
           "check": "text_en_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31040 bytes"
+          "detail": "HTTP 200, 35708 bytes"
         },
         {
           "check": "rss_en_feed.xml",
           "status": "pass",
-          "detail": "81 valid RSS entries"
+          "detail": "93 valid RSS entries"
         }
       ],
       "warnings": [],
@@ -11873,7 +11663,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11913,7 +11703,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11973,12 +11763,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12024,7 +11814,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 38ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12064,7 +11854,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12124,12 +11914,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12175,7 +11965,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12215,7 +12005,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12275,12 +12065,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12326,7 +12116,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 195ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12366,7 +12156,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12457,7 +12247,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 193ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12497,7 +12287,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 146ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12588,7 +12378,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12628,7 +12418,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12719,7 +12509,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12759,7 +12549,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12819,12 +12609,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12862,7 +12652,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12902,7 +12692,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12962,12 +12752,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13018,7 +12808,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13058,7 +12848,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13149,7 +12939,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13189,7 +12979,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13249,12 +13039,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13292,7 +13082,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13332,7 +13122,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13392,12 +13182,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13438,22 +13228,22 @@
       "name": "워들 단어 찾기",
       "url": "https://abreda.com/tools/wordle-solver/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "워들 단어 찾기 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "초록색·노란색·회색 단서를 입력해 공개 영어 단어 목록을 걸러내고 가능한 다섯 글자 후보를 확인합니다."
         },
         {
           "check": "html_lang_ko",
@@ -13463,62 +13253,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/wordle-solver/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/wordle-solver/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/wordle-solver/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "Wordle Solver – Filter Five-Letter Words | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Filter a public-domain list of five-letter English words using green, yellow and gray clues, including repeate"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/wordle-solver/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/wordle-solver/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/wordle-solver/"
         },
         {
           "check": "icon_favicon.ico",
@@ -13543,12 +13333,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13556,14 +13346,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_wordle-solver_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13571,29 +13356,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_wordle-solver_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_wordle-solver_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_wordle-solver_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     },
     {
       "slug": "worktime-analyzer",
@@ -13605,7 +13374,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13645,7 +13414,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13705,12 +13474,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 378"
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13756,22 +13525,22 @@
       "name": "세계지도 지리 학습 게임",
       "url": "https://abreda.com/tools/world-map-quiz/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "세계지도 지리 학습 게임 | ABREDA"
         },
         {
           "check": "meta_description_ko",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "대륙별 지도에서 국가와 지역을 선택하며 이름과 위치를 익히고 오답을 복습하는 지리 퀴즈입니다."
         },
         {
           "check": "html_lang_ko",
@@ -13781,62 +13550,62 @@
         {
           "check": "index_directive_ko",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/world-map-quiz/"
         },
         {
           "check": "hreflang_ko_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/world-map-quiz/"
         },
         {
           "check": "hreflang_ko_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/world-map-quiz/"
         },
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 116ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "아브레다 | CSV 파일 합치기·웹소설 집필·루틴 관리 무료 도구"
+          "detail": "World Map Quiz – Learn Countries by Continent | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때. 문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요."
+          "detail": "Learn countries and territories by continent using a clickable world map, score tracking and a review of incor"
         },
         {
           "check": "html_lang_en",
-          "status": "fail",
-          "detail": "expected en; got ko"
+          "status": "pass",
+          "detail": "expected en; got en"
         },
         {
           "check": "index_directive_en",
           "status": "pass",
-          "detail": "index,follow,max-image-preview:large"
+          "detail": "(meta robots unspecified)"
         },
         {
           "check": "canonical_en",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/world-map-quiz/"
         },
         {
           "check": "hreflang_en_ko",
-          "status": "fail",
-          "detail": "https://abreda.com/"
+          "status": "pass",
+          "detail": "https://abreda.com/tools/world-map-quiz/"
         },
         {
           "check": "hreflang_en_en",
-          "status": "fail",
-          "detail": "https://abreda.com/en/"
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/world-map-quiz/"
         },
         {
           "check": "icon_favicon.ico",
@@ -13861,12 +13630,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 31354 bytes"
+          "detail": "HTTP 200, 34762 bytes"
         },
         {
           "check": "sitemap_content",
-          "status": "fail",
-          "detail": "entries: 378"
+          "status": "pass",
+          "detail": "entries: 426"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13874,14 +13643,9 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_tools_world-map-quiz_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13889,29 +13653,13 @@
           "detail": "HTTP 200, 5627 bytes"
         },
         {
-          "check": "script_en_tools_world-map-quiz_app.js",
-          "status": "fail",
-          "detail": "HTTP 200, 86454 bytes"
-        },
-        {
-          "check": "script_toolbox-traffic.js",
+          "check": "script_toolbox-public-traffic.js",
           "status": "pass",
-          "detail": "HTTP 200, 1451 bytes"
+          "detail": "HTTP 200, 1431 bytes"
         }
       ],
       "warnings": [],
-      "failures": [
-        "canonical_ko: https://abreda.com/",
-        "hreflang_ko_ko: https://abreda.com/",
-        "hreflang_ko_en: https://abreda.com/en/",
-        "html_lang_en: expected en; got ko",
-        "canonical_en: https://abreda.com/",
-        "hreflang_en_ko: https://abreda.com/",
-        "hreflang_en_en: https://abreda.com/en/",
-        "sitemap_content: entries: 378",
-        "script_tools_world-map-quiz_app.js: HTTP 200, 86454 bytes",
-        "script_en_tools_world-map-quiz_app.js: HTTP 200, 86454 bytes"
-      ]
+      "failures": []
     }
   ],
   "browserChecks": [
@@ -13921,7 +13669,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Local chapter and plot thread functions",
-      "elapsedMs": 364
+      "elapsedMs": 326
     },
     {
       "name": "English plot planner",
@@ -13929,7 +13677,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English chapter and character saved locally on mobile",
-      "elapsedMs": 329
+      "elapsedMs": 263
     },
     {
       "name": "Korean manuscript",
@@ -13937,7 +13685,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Korean word repetition detection",
-      "elapsedMs": 263
+      "elapsedMs": 245
     },
     {
       "name": "English manuscript",
@@ -13945,7 +13693,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English phrase search and repetition detection",
-      "elapsedMs": 247
+      "elapsedMs": 263
     },
     {
       "name": "Korean CSV merger",
@@ -13953,7 +13701,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "CSV header mapping and deduplication",
-      "elapsedMs": 402
+      "elapsedMs": 352
     },
     {
       "name": "English CSV merger",
@@ -13961,7 +13709,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English CSV header mapping and deduplication",
-      "elapsedMs": 261
+      "elapsedMs": 343
     },
     {
       "name": "Admin authentication gate",
@@ -13969,7 +13717,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Cloudflare Access authentication gate visible",
-      "elapsedMs": 834
+      "elapsedMs": 502
     },
     {
       "name": "Toolbox hub search",
@@ -13977,7 +13725,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Curated live site directory with working search",
-      "elapsedMs": 187
+      "elapsedMs": 209
     },
     {
       "name": "Technical deployment smoke",
@@ -13985,7 +13733,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Deployment-check JavaScript functional",
-      "elapsedMs": 185
+      "elapsedMs": 179
     },
     {
       "name": "GA4 sanitized query and successful tool completion",
@@ -13993,7 +13741,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "page_view and tool_complete accepted; debug only; query/hash absent; one pageview",
-      "elapsedMs": 5754
+      "elapsedMs": 5784
     }
   ],
   "issues": [
@@ -14006,46 +13754,6 @@
       "details": "meta_description_ko: 타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다."
     },
     {
-      "scope": "crossword-puzzle-maker",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "script_tools_crossword-puzzle-maker_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "crossword-puzzle-maker",
-      "details": "script_en_tools_crossword-puzzle-maker_app.js: HTTP 200, 86454 bytes"
-    },
-    {
       "scope": "download-storage-calculator",
       "details": "meta_description_ko: 같은 해상도의 영상이라도 비트레이트와 재생시간에 따라 파일 용량이 달라진다."
     },
@@ -14054,172 +13762,12 @@
       "details": "meta_description_ko: 완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다."
     },
     {
-      "scope": "graphing-calculator",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "script_tools_graphing-calculator_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "graphing-calculator",
-      "details": "script_en_tools_graphing-calculator_app.js: HTTP 200, 86454 bytes"
-    },
-    {
       "scope": "gravel-volume-calculator",
       "details": "meta_description_ko: 자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다."
     },
     {
-      "scope": "guitar-tuner",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "script_tools_guitar-tuner_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "guitar-tuner",
-      "details": "script_en_tools_guitar-tuner_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "script_tools_interactive-periodic-table_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "interactive-periodic-table",
-      "details": "script_en_tools_interactive-periodic-table_app.js: HTTP 200, 86454 bytes"
-    },
-    {
       "scope": "meeting-cost-calculator",
       "details": "meta_description_ko: 회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다."
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "script_tools_minecraft-skin-editor_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "minecraft-skin-editor",
-      "details": "script_en_tools_minecraft-skin-editor_app.js: HTTP 200, 86454 bytes"
     },
     {
       "scope": "moving-truck-volume",
@@ -14234,128 +13782,8 @@
       "details": "meta_description_ko: 사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다."
     },
     {
-      "scope": "random-wheel-spinner",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "script_tools_random-wheel-spinner_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "random-wheel-spinner",
-      "details": "script_en_tools_random-wheel-spinner_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "script_tools_reaction-time-test_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "reaction-time-test",
-      "details": "script_en_tools_reaction-time-test_app.js: HTTP 200, 86454 bytes"
-    },
-    {
       "scope": "recipe-serving-calculator",
       "details": "meta_description_ko: 원래 인분과 원하는 인분을 입력하고 여러 재료의 수량을 같은 비율로 변환합니다."
-    },
-    {
-      "scope": "regex-tester",
-      "details": "canonical_ko: https://abreda.com/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "sitemap_content: entries: 378"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "script_tools_regex-tester_app.js: HTTP 200, 86454 bytes"
-    },
-    {
-      "scope": "regex-tester",
-      "details": "script_en_tools_regex-tester_app.js: HTTP 200, 86454 bytes"
     },
     {
       "scope": "screen-pixel-density",
@@ -14366,36 +13794,12 @@
       "details": "meta_description_ko: 화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다."
     },
     {
-      "scope": "sudoku-solver",
-      "details": "canonical_ko: https://abreda.com/"
+      "scope": "wallpaper-roll-calculator",
+      "details": "meta_description_ko: 벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다."
     },
     {
-      "scope": "sudoku-solver",
-      "details": "hreflang_ko_ko: https://abreda.com/"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "hreflang_ko_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "html_lang_en: expected en; got ko"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "canonical_en: https://abreda.com/"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "hreflang_en_ko: https://abreda.com/"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "hreflang_en_en: https://abreda.com/en/"
-    },
-    {
-      "scope": "sudoku-solver",
-      "details": "sitemap_content: entries: 378"
+      "scope": "water-tank-volume",
+      "details": "meta_description_ko: 물통의 최대 용량과 현재 물이 차 있는 용량은 다르다."
     }
   ],
   "scope": "Factory registry + Haruhankan; private manual-only records excluded",
