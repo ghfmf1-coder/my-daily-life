@@ -1,0 +1,76 @@
+{
+  "slug": "naver-pay-receipt-family-tree-print",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "생활정보",
+  "independent_locales": true,
+  "ko": {
+    "title": "네이버페이 결제 영수증 확인과 보관 방법",
+    "description": "네이버페이 결제 내역에서 필요한 거래를 찾아 영수증과 취소 상태를 확인하는 방법",
+    "problem": "네이버페이 주문 내역에는 결제와 취소 정보가 함께 남을 수 있습니다. 실제 제출할 증빙의 종류를 구분해야 합니다.",
+    "steps": [
+      [
+        "결제 내역에서 거래 구분하기",
+        "네이버페이에 로그인한 후 결제 내역에서 주문 날짜와 결제 금액을 확인합니다. 상품 구매와 예약 등 서비스 유형이 다르면 제공되는 증빙 화면도 달라질 수 있습니다."
+      ],
+      [
+        "필요한 영수증 유형 확인하기",
+        "해당 결제의 상세 화면에서 제공되는 영수증 관련 메뉴를 확인합니다. 카드 결제 증빙과 현금영수증은 용도가 다르므로 제출 기관에서 요구하는 유형을 선택합니다."
+      ],
+      [
+        "환불 및 개인정보 확인하기",
+        "부분 취소나 전체 취소가 있었다면 최종 거래 금액을 확인한 후 문서를 보관합니다. 다른 사람에게 전달할 때는 불필요한 주소나 연락처가 포함되지 않았는지 점검합니다."
+      ]
+    ],
+    "alternative": "영수증 관련 기능이 제공되지 않으면 네이버페이 공식 도움말 또는 결제처에 문의합니다.",
+    "toolIntro": "네이버페이 공식 도움말에서 확인할 수 있는 결제 증빙의 기본 절차를 설명합니다.",
+    "limits": "모든 거래에 동일한 증빙이 제공되는 것은 아닙니다. 판매자 발급 문서가 별도로 필요한 경우도 있습니다.",
+    "faq": [
+      [
+        "취소한 거래의 원래 금액을 비용으로 제출해도 되나요?",
+        "최종 결제 상태와 환불 내역을 함께 확인해야 합니다. 원래 결제 금액만 제출하면 실제 부담액과 불일치할 수 있습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to print a family tree chart at home",
+    "description": "Use FamilySearch chart options to review ancestors and print a readable pedigree or fan chart.",
+    "problem": "A family tree can contain more people than a single sheet can display clearly. Selecting a chart format and reviewing the information before printing helps avoid incomplete records.",
+    "steps": [
+      [
+        "Choose the starting person for your chart",
+        "Open your FamilySearch Family Tree and locate the person whose ancestors you want to display. Review relationships and names before generating the chart, especially where records are incomplete."
+      ],
+      [
+        "Select a supported chart and print option",
+        "Use the available chart display and printing options described in FamilySearch Help. Select a pedigree or fan chart that fits the purpose of your document."
+      ],
+      [
+        "Preview the output before using paper",
+        "Review the generated print document for clipped labels, small text and missing branches. Use the print preview and appropriate paper settings instead of assuming every chart will fit automatically."
+      ]
+    ],
+    "alternative": "For a larger family display, use several smaller charts rather than squeezing unreadable generations onto one page.",
+    "toolIntro": "The official FamilySearch printing guide explains the available chart-printing features.",
+    "limits": "Chart availability may depend on the current FamilySearch interface. Private or living-person information should not be distributed without care.",
+    "faq": [
+      [
+        "Why are some relatives missing from my printed chart?",
+        "A chart displays the relationships and generations supported by its format. Check the underlying tree for missing connections and choose a different chart if necessary."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "네이버페이 고객센터",
+      "url": "https://help.pay.naver.com/faq/content.help?faqId=11502",
+      "locale": "ko"
+    },
+    {
+      "name": "FamilySearch Help",
+      "url": "https://articles.familysearch.org/hc/en-us/articles/41837347608091-How-do-I-print-fan-charts-and-pedigree-charts-in-Family-Tree",
+      "locale": "en"
+    }
+  ]
+}

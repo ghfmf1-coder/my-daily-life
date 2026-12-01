@@ -1,0 +1,75 @@
+{
+  "slug": "monitor-dead-pixel-diagnostic",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "IT",
+  "ko": {
+    "title": "모니터 불량화소 검사와 제조사 교환 기준 확인",
+    "description": "단색 화면으로 모니터 이상 화소를 구분하고 제조사 보증 정책을 확인하는 방법",
+    "problem": "화면의 작은 점이 불량화소인지 먼지나 영상 문제인지 먼저 구분해야 합니다. 보증 기준은 제품마다 다릅니다.",
+    "steps": [
+      [
+        "화면 표면과 입력 신호 확인하기",
+        "모니터를 끈 상태에서 표면의 먼지나 얼룩을 확인합니다. 케이블 연결과 입력 기기를 점검한 후 해상도 설정이 모니터의 권장값인지 확인합니다."
+      ],
+      [
+        "여러 단색 화면으로 화소 검사하기",
+        "검정, 흰색, 빨강, 초록, 파랑 화면을 순서대로 표시합니다. 동일한 위치에서 항상 밝거나 어둡게 나타나는 점이 있는지 확인하고 색상별 증상을 기록합니다."
+      ],
+      [
+        "제품 보증과 진단 기능 확인하기",
+        "제품 모델명과 서비스 태그 등을 확인한 뒤 제조사 공식 화소 정책을 조회합니다. 자체 진단 기능이 있는 제품은 입력 신호와 독립된 검사도 실시하고 필요한 경우 고객센터에 문의합니다."
+      ]
+    ],
+    "alternative": "다른 케이블이나 입력 장치를 사용하면 그래픽 출력 문제와 패널 자체 문제를 구분하는 데 도움이 됩니다.",
+    "toolIntro": "Dell 공식 화소 정책을 참고하여 불량화소 검사와 보증 기준 확인 절차를 정리했습니다.",
+    "limits": "웹 화면 검사만으로 패널 결함을 확정할 수 없으며, 교환 조건은 제조사와 제품의 보증 정책에 따라 다릅니다.",
+    "faq": [
+      [
+        "불량화소가 하나라도 있으면 교환받을 수 있나요?",
+        "제조사별로 밝은 화소와 어두운 화소의 허용 기준이 다를 수 있으므로 해당 모델의 실제 보증 조건을 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to test a monitor for dead and stuck pixels",
+    "description": "Inspect solid-color screens and compare suspected pixel defects with the manufacturer's warranty policy.",
+    "problem": "A persistent dot on a screen may be a defective pixel, surface contamination or an input problem. A controlled visual check helps distinguish these possibilities.",
+    "steps": [
+      [
+        "Inspect the screen and check the input",
+        "Turn off the display and look for dust or marks. Restore the recommended display resolution and check the cable and input device before conducting a pixel test."
+      ],
+      [
+        "Display solid colors and record fixed defects",
+        "Use full-screen black, white, red, green and blue patterns. Note whether a dot remains in the same physical location and whether it appears bright or dark on each pattern."
+      ],
+      [
+        "Check the model-specific pixel policy",
+        "Find the monitor model and read its manufacturer's pixel defect and warranty guidelines. If the monitor offers built-in diagnostics, use them to separate panel symptoms from computer output problems."
+      ]
+    ],
+    "alternative": "Test another input source if the defect appears only when one computer or cable is connected.",
+    "toolIntro": "Dell's official display pixel guidelines explain distinctions between pixel defect types and replacement criteria.",
+    "limits": "A visual test does not guarantee that a panel qualifies for replacement. Warranty terms and permitted defects vary by product.",
+    "faq": [
+      [
+        "Does one defective pixel qualify for a replacement?",
+        "It depends on the product's warranty policy and the type of defect. Consult the exact model's official criteria before requesting a replacement."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Dell Support",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000126004/dell-display-pixel-guidelines",
+      "locale": "ko"
+    },
+    {
+      "name": "Dell Support",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000126004/dell-display-pixel-guidelines",
+      "locale": "en"
+    }
+  ]
+}

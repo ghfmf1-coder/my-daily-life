@@ -1,0 +1,76 @@
+{
+  "slug": "boiler-energy-photo-background",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "생활정보",
+  "independent_locales": true,
+  "ko": {
+    "title": "겨울철 보일러 난방비 절약 전 확인할 설정",
+    "description": "난방 방식과 주택 조건을 확인하고 보일러 설정 및 에너지 사용 기록을 관리합니다.",
+    "problem": "난방비는 보일러 설정뿐 아니라 단열 상태와 외기온도, 사용 시간의 영향을 받습니다. 특정 설정값의 절약률을 모든 집에 적용할 수 없습니다.",
+    "steps": [
+      [
+        "사용 중인 난방 방식과 조절기 확인하기",
+        "개별난방인지 지역난방인지 확인하고 조절기 설명서에서 실내온도와 난방수 온도 등 각 모드의 의미를 읽습니다. 집의 구조와 생활 시간에 맞는 방식인지 검토합니다."
+      ],
+      [
+        "열 손실을 줄이는 환경 점검하기",
+        "창문과 문틈의 외풍을 확인하고 난방에 필요한 공간을 관리합니다. 난방 배관이나 가스기기의 안전 장치를 임의로 변경하지 않고 제조사의 안전 안내를 따릅니다."
+      ],
+      [
+        "실제 사용량과 생활 조건 기록하기",
+        "고지서의 에너지 사용량과 기간을 확인하고 난방 설정 및 생활 패턴을 기록합니다. 날씨와 요금 체계가 달라졌다면 금액 차이를 설정 변경 효과로 단정하지 않습니다."
+      ]
+    ],
+    "alternative": "에너지 절약 상담 자료와 제조사의 설명서를 함께 확인하고 동파 예방 기능을 임의로 끄지 않습니다.",
+    "toolIntro": "한국에너지공단의 에너지 절약 안내를 참고하여 안전한 난방비 관리 방법을 정리했습니다.",
+    "limits": "절약액은 주택과 기기 상태, 날씨 및 사용 조건에 따라 달라집니다. 보일러의 고장이나 가스 냄새는 전문가에게 문의해야 합니다.",
+    "faq": [
+      [
+        "외출할 때 보일러를 완전히 끄는 것이 항상 유리한가요?",
+        "그렇지 않습니다. 장시간 외출 여부, 동파 위험, 기기별 외출 기능을 고려하고 제조사 안전 지침을 따르는 것이 중요합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to remove a picture background in Microsoft Office",
+    "description": "Use the supported Office background removal feature and inspect the selected foreground before keeping changes.",
+    "problem": "Automatic background selection can be useful for presentations, but it may remove details that belong to the subject. Reviewing the selected area is essential.",
+    "steps": [
+      [
+        "Insert and select the picture",
+        "Open a supported Office application and insert the image you want to edit. Select the picture and look for the background removal command under its picture formatting tools."
+      ],
+      [
+        "Review the automatic removal selection",
+        "Inspect the parts marked for removal and use the available options to identify areas that should be kept or removed. Pay particular attention to thin edges and details similar in color to the background."
+      ],
+      [
+        "Keep the changes and verify the result",
+        "Apply the selection and inspect the result against the intended page or slide background. Keep the original image separately so you can return to it if the automatic selection was inaccurate."
+      ]
+    ],
+    "alternative": "For complex hair or transparent objects, a dedicated image editor with more precise masking controls may be appropriate.",
+    "toolIntro": "Microsoft's official instructions describe the background removal command and manual keep/remove adjustments.",
+    "limits": "The command is not available for every image type or Office version. Complex edges may require further editing.",
+    "faq": [
+      [
+        "Can Office remove every background automatically?",
+        "No. The initial selection may omit parts of the subject or retain unwanted areas, so inspect the preview and refine the selection before saving."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "한국에너지공단",
+      "url": "https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&boardNo=10024875",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/graphics-visuals/remove-the-background-of-a-picture-in-office",
+      "locale": "en"
+    }
+  ]
+}

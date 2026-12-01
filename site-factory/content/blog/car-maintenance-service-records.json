@@ -1,0 +1,75 @@
+{
+  "slug": "car-maintenance-service-records",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "자동차",
+  "ko": {
+    "title": "자동차 정비 이력 확인과 소모품 교체 관리",
+    "description": "자동차365의 정비 이력과 차량 제조사의 점검 기준을 함께 활용하는 방법",
+    "problem": "정비 이력 조회만으로 현재 소모품의 상태를 판정할 수는 없습니다. 차량별 취급설명서와 실제 정비 기록을 함께 확인해야 합니다.",
+    "steps": [
+      [
+        "자동차 정비 이력 확인하기",
+        "자동차365에서 제공하는 자동차 이력 조회 안내를 확인하고 본인 차량에 필요한 인증 절차를 진행합니다. 조회 결과의 정비 날짜와 항목을 별도 기록으로 정리합니다."
+      ],
+      [
+        "제조사 점검 기준 확인하기",
+        "차량의 연식과 엔진 형식에 맞는 취급설명서에서 점검 및 교환 기준을 확인합니다. 단거리 반복 운행이나 먼지가 많은 환경 등 가혹 조건에 해당하는지도 검토합니다."
+      ],
+      [
+        "다음 점검 시기와 증상 기록하기",
+        "정비 날짜와 주행거리, 사용한 부품 규격을 기록합니다. 이상 소음이나 경고등, 누유가 발생하면 예정된 교환 시기까지 기다리지 말고 정비업체에 점검을 요청합니다."
+      ]
+    ],
+    "alternative": "정비소에서 받은 명세서와 부품 교체 영수증을 함께 보관하면 조회 시스템에 없는 기록을 보완할 수 있습니다.",
+    "toolIntro": "자동차365 공식 이력 조회 안내를 바탕으로 정비 기록을 관리하는 방법을 설명합니다.",
+    "limits": "차량별 교환 주기가 다르므로 공통 주행거리 수치를 모든 차에 적용하지 않습니다. 조회 이력은 실제 상태를 보증하지 않습니다.",
+    "faq": [
+      [
+        "정비 이력이 없으면 정비하지 않은 차량인가요?",
+        "조회 서비스에 모든 작업이 나타난다고 단정할 수 없습니다. 소유자가 보관한 정비 명세서와 차량 상태도 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to track car maintenance and repair records",
+    "description": "Keep an organized vehicle service history and compare recommended maintenance with actual repairs.",
+    "problem": "A complete maintenance log helps you distinguish routine services from repairs. It also gives you a useful record when comparing shop recommendations.",
+    "steps": [
+      [
+        "Start with the owner's maintenance schedule",
+        "Find the manufacturer's schedule for your exact model, year and engine. Record the specified intervals and distinguish normal driving from severe-service conditions."
+      ],
+      [
+        "Request and organize itemized repair records",
+        "Keep estimates and completed repair orders. Record the date, odometer reading, work performed and parts used. Ask the shop to explain charges or additional work you do not understand."
+      ],
+      [
+        "Review upcoming work using the latest records",
+        "Compare completed services against the manufacturer's schedule. Investigate warning lights, unusual noises or other symptoms promptly rather than treating the schedule as a substitute for diagnosis."
+      ]
+    ],
+    "alternative": "A paper folder works as well as a spreadsheet if every receipt is labeled with the relevant vehicle and date.",
+    "toolIntro": "The Federal Trade Commission's auto repair guidance provides the foundation for choosing a shop and retaining records.",
+    "limits": "A service history cannot establish current mechanical condition. Follow manufacturer guidance and obtain professional inspections when necessary.",
+    "faq": [
+      [
+        "Do I need to follow every service a repair shop recommends?",
+        "Ask for the reason and compare it with the manufacturer's schedule. Necessary diagnostic or safety work may fall outside routine scheduled maintenance."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국토교통부 자동차365",
+      "url": "https://www.car365.go.kr/ccpt/schdcar/unityhstry/utztnGuidanceView.do?_menuId=M630202000&moblYn=Y",
+      "locale": "ko"
+    },
+    {
+      "name": "Federal Trade Commission",
+      "url": "https://consumer.ftc.gov/articles/0211-auto-repair-basics",
+      "locale": "en"
+    }
+  ]
+}

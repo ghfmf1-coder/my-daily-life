@@ -1,0 +1,76 @@
+{
+  "slug": "apartment-fees-holiday-budget",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "생활정보",
+  "independent_locales": true,
+  "ko": {
+    "title": "아파트 관리비 공개 자료로 우리 단지 비용 비교하기",
+    "description": "공동주택관리정보시스템에서 관리비 항목과 비교 대상 단지를 확인하는 방법",
+    "problem": "관리비 총액만 비교하면 단지 규모와 난방 방식, 사용량 차이를 놓칠 수 있습니다. 동일한 항목과 기간을 기준으로 확인해야 합니다.",
+    "steps": [
+      [
+        "공동주택관리정보시스템에서 단지 찾기",
+        "K-apt에 접속하여 관리비 공개 메뉴에서 지역과 단지명을 검색합니다. 원하는 공개 대상 월을 선택하고 해당 기간의 자료가 등록되어 있는지 확인합니다."
+      ],
+      [
+        "관리비 항목과 비교 조건 맞추기",
+        "공용관리비와 개별사용료 등 공개 항목을 구분하여 확인합니다. 단지 규모와 난방 방식 등 조건이 다른 단지의 총액을 그대로 비교하지 않도록 주의합니다."
+      ],
+      [
+        "실제 고지서와 공개 내역 확인하기",
+        "본인이 받은 관리비 고지서에서 세대 사용량과 부과 항목을 확인합니다. 공개 자료와 차이가 있는 경우 관리사무소에 산정 근거와 해당 월의 부과 내역을 문의합니다."
+      ]
+    ],
+    "alternative": "월별 공개 자료를 함께 확인하면 일회성 비용과 반복되는 항목을 구분하는 데 도움이 됩니다.",
+    "toolIntro": "K-apt 공식 공개 시스템을 활용해 관리비를 비교할 때 필요한 확인 사항을 설명합니다.",
+    "limits": "공개 대상과 자료 등록 시점에 차이가 있을 수 있으며 비교만으로 부당 부과 여부를 확정할 수 없습니다.",
+    "faq": [
+      [
+        "다른 아파트보다 관리비가 높으면 부당한 것인가요?",
+        "아닙니다. 난방 방식과 사용량, 시설 및 용역 계약 등 비용 조건이 다를 수 있으므로 세부 내역과 산정 근거를 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to build a holiday spending plan and gift tracker",
+    "description": "Organize planned purchases, track actual holiday expenses and keep the total within an amount you can afford.",
+    "problem": "Gift purchases are only part of holiday spending. Travel, meals and delivery costs can also affect the amount you need to set aside.",
+    "steps": [
+      [
+        "List the people and expenses you plan to cover",
+        "Write down gifts, gatherings, travel and other planned costs. Include delivery and applicable taxes where relevant so that your spending plan covers more than the price of individual presents."
+      ],
+      [
+        "Set limits before browsing for deals",
+        "Decide how much available money can go toward holiday purchases without leaving essential bills unpaid. Assign limits to categories and revise your list if its total exceeds your budget."
+      ],
+      [
+        "Record actual payments and review remaining funds",
+        "Enter each purchase when it is made, including refunds and shipping. Recheck the remaining amount before another order and avoid counting an available credit limit as cash already saved."
+      ]
+    ],
+    "alternative": "Use a paper list or a spreadsheet rather than buying a dedicated budgeting app if you only need simple tracking.",
+    "toolIntro": "The Consumer Financial Protection Bureau's holiday spending guidance provides a practical starting point for setting limits.",
+    "limits": "A tracker does not create additional funds or eliminate credit costs. Review your own income and essential obligations before spending.",
+    "faq": [
+      [
+        "Should I include sales and shipping in my gift budget?",
+        "Yes. Track the final amount paid, including relevant taxes and shipping, and record any subsequent refund so your remaining budget stays accurate."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "공동주택관리정보시스템",
+      "url": "https://www.k-apt.go.kr/",
+      "locale": "ko"
+    },
+    {
+      "name": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/archive/blog/five-step-spending-plan-avoid-holiday-debt/",
+      "locale": "en"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "used-laptop-inspection",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "IT",
+  "ko": {
+    "title": "중고 노트북 구매 전 사양과 상태 확인 방법",
+    "description": "중고 노트북의 실제 Windows 사양과 외관 및 기본 기능을 거래 전에 점검합니다.",
+    "problem": "판매글의 모델명만으로 현재 장착된 부품을 확인할 수 없습니다. 실물의 시스템 정보와 실제 작동 상태를 대조해야 합니다.",
+    "steps": [
+      [
+        "Windows 시스템 정보 확인하기",
+        "설정에서 시스템 정보를 열어 프로세서와 설치된 메모리, Windows 버전을 확인합니다. 제품 모델과 저장장치 용량도 판매자가 설명한 내용과 비교해 봅니다."
+      ],
+      [
+        "화면과 입력 장치 직접 검사하기",
+        "충전기를 연결한 상태와 배터리 상태에서 각각 작동을 확인합니다. 화면의 이상 화소, 키보드, 터치패드, USB 포트, 무선 연결을 실제로 사용해 봅니다."
+      ],
+      [
+        "계정과 초기화 조건 확인하기",
+        "기존 소유자가 계정 및 관리 잠금을 해제할 수 있는지 확인합니다. 초기화 후 Windows 설정 화면까지 정상적으로 접근할 수 있는지 거래 전에 합의하고 확인 가능한 증빙을 보관합니다."
+      ]
+    ],
+    "alternative": "직접 확인할 수 없는 거래에서는 제품 사양과 보증 상태를 확인할 수 있는 자료를 요구하고 반품 조건도 확인합니다.",
+    "toolIntro": "Microsoft 공식 Windows 장치 정보 안내를 기반으로 실제 사양을 확인하는 방법을 설명합니다.",
+    "limits": "시스템 정보와 간단한 작동 시험만으로 내부 손상이나 향후 고장을 모두 확인할 수 없습니다.",
+    "faq": [
+      [
+        "Windows 설정에서 본 사양이 판매글과 다르면 어떻게 하나요?",
+        "판매자에게 차이의 원인을 확인하고 실제 장착 부품을 기준으로 거래 조건을 다시 검토해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "What to check before buying a used Windows laptop",
+    "description": "Verify installed hardware, inspect basic functions and establish that the previous owner's account restrictions can be removed.",
+    "problem": "The advertised model name does not prove that the laptop still has its original components. Inspect the actual device and confirm it can be transferred safely.",
+    "steps": [
+      [
+        "Compare actual specifications with the listing",
+        "Open Windows Settings and inspect system information for the processor, installed memory and Windows version. Check the actual storage capacity and compare the displayed configuration with the seller's listing."
+      ],
+      [
+        "Test the laptop in normal use",
+        "Inspect the display, keyboard, trackpad, ports, charging and wireless networking. Try both battery and AC operation and investigate any instability, unusual noise or visible damage before paying."
+      ],
+      [
+        "Check account removal and transfer conditions",
+        "Confirm that the owner can remove their personal account and any organization management restrictions. Agree on the reset and handover process and retain the transaction documentation."
+      ]
+    ],
+    "alternative": "For a remote purchase, request evidence of device specifications and review the seller's return policy before agreeing to the transaction.",
+    "toolIntro": "Microsoft's Windows device information instructions show where to find the specifications you can compare.",
+    "limits": "A short inspection cannot detect every latent defect. Battery condition, storage wear and physical damage may need separate examination.",
+    "faq": [
+      [
+        "Is a Windows system screenshot enough to confirm laptop condition?",
+        "No. It can support a specification check, but it does not establish battery condition, physical integrity or whether all hardware works."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft 지원",
+      "url": "https://support.microsoft.com/ko-kr/windows/experience/find-information-about-your-windows-device",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/experience/find-information-about-your-windows-device",
+      "locale": "en"
+    }
+  ]
+}

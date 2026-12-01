@@ -1,0 +1,76 @@
+{
+  "slug": "coupang-receipt-resume-template",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "생활정보",
+  "independent_locales": true,
+  "ko": {
+    "title": "쿠팡 주문 영수증과 거래명세서 확인 방법",
+    "description": "쿠팡 구매 내역에서 결제 증빙을 확인하고 용도에 맞는 문서를 보관하는 방법",
+    "problem": "개인 구매 내역과 비용 증빙은 필요한 문서가 다를 수 있습니다. 주문 정보와 결제 수단을 먼저 확인해야 합니다.",
+    "steps": [
+      [
+        "주문 내역에서 대상 상품 확인하기",
+        "쿠팡 계정으로 로그인한 뒤 주문 목록에서 필요한 주문을 찾습니다. 동일한 상품을 여러 번 구매했다면 주문 날짜와 주문번호를 비교해 정확한 거래를 선택합니다."
+      ],
+      [
+        "결제 증빙에 필요한 항목 구분하기",
+        "결제 수단에 따라 카드 매출전표 또는 현금영수증 등 확인 가능한 증빙이 달라집니다. 주문 상세 정보만으로 세무상 증빙이 되는 것은 아니므로 제출처가 요구하는 서류를 확인합니다."
+      ],
+      [
+        "문서 저장 후 거래 정보 대조하기",
+        "출력이나 저장 기능을 이용한 후 결제 금액, 판매자, 주문번호를 실제 거래와 대조합니다. 취소나 부분 환불이 있었다면 최종 결제 금액을 기준으로 확인합니다."
+      ]
+    ],
+    "alternative": "증빙 메뉴가 보이지 않으면 쿠팡 고객센터에서 해당 주문의 발급 가능 여부를 확인합니다.",
+    "toolIntro": "쿠팡 공식 안내를 기준으로 주문과 영수증의 용도를 구분하는 방법을 정리했습니다.",
+    "limits": "결제 방식과 주문 상태에 따라 제공되는 문서는 다릅니다. 세무 처리 가능 여부는 별도 확인해야 합니다.",
+    "faq": [
+      [
+        "주문 상세 화면을 영수증 대신 제출해도 되나요?",
+        "제출처의 기준에 따라 달라집니다. 카드 매출전표나 현금영수증을 요구하는 경우 주문 상세 화면만으로는 부족할 수 있습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to create a resume without desktop Word",
+    "description": "Build a readable resume using Word templates and check the exported document before submitting it.",
+    "problem": "You do not need a desktop installation of Word to start formatting a resume. The important part is selecting an appropriate template and checking the finished file.",
+    "steps": [
+      [
+        "Choose a simple resume template",
+        "Open Microsoft's resume template collection and select a layout with clear headings and enough room for work history. Avoid decorative elements that make the document difficult to scan."
+      ],
+      [
+        "Replace every placeholder with your own information",
+        "Enter your contact details, work history, skills and education. Remove sections you do not need, and review the dates and employer names against your own records."
+      ],
+      [
+        "Inspect the exported document before applying",
+        "Use the available download or export option and open the resulting file. Check page breaks, readable text and contact details. Follow the employer's stated file-format requirements."
+      ]
+    ],
+    "alternative": "If a template cannot be edited online in your account, use a local word processor that supports the required document format.",
+    "toolIntro": "This guide follows Microsoft's resume template instructions and adds a practical final-document review.",
+    "limits": "Access to particular editing features can depend on the account and application. A template does not guarantee acceptance by recruiting software.",
+    "faq": [
+      [
+        "Should I submit a PDF or a Word document?",
+        "Follow the employer's instructions. A PDF preserves layout, but some application systems specifically request an editable Word document."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "쿠팡 뉴스룸",
+      "url": "https://news.coupang.com/archives/64381/?print=print",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/use-a-template-to-create-a-resume",
+      "locale": "en"
+    }
+  ]
+}
