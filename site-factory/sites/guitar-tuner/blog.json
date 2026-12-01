@@ -23,8 +23,8 @@
         "표시가 낮은 쪽이면 장력을 조금씩 올리고 높은 쪽이면 조금씩 내립니다. 지나치게 높은 음으로 조율하면 현이 끊어질 수 있으므로 목표 현을 반드시 확인하세요."
       ]
     ],
-    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "alternative": "주변 소음이 많은 장소에서는 진동을 감지하는 클립형 튜너가 마이크 기반 조율보다 적합할 수 있습니다. 기준음을 듣는 방식도 가능합니다.",
+    "toolIntro": "표준 튜닝과 여섯 번째 현을 선택하고 마이크를 시작하세요. 한 줄만 튕겨 목표 주파수와 센트 차이를 확인합니다.",
     "limits": "주변 소음이나 배음 때문에 주파수가 다르게 측정될 수 있습니다. 마이크 접근이 제한된 환경에서는 기준음 재생만 가능하며 전문 튜너를 대체하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Tighten a flat string gently and loosen a sharp one. Verify the selected string before increasing tension to avoid breaking it. Listen to the reference tone if pitch detection is unstable."
       ]
     ],
-    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
-    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "alternative": "In a noisy room, a vibration-sensing clip-on tuner may work better than microphone detection. You can also tune by comparing reference tones.",
+    "toolIntro": "Select standard tuning and the sixth string, start the microphone and pluck only that string to compare its frequency with the target.",
     "limits": "Noise, harmonics and weak signals can cause inaccurate pitch estimates. Microphone permission is required for detection; reference tones remain available without it.",
     "faq": [
       [

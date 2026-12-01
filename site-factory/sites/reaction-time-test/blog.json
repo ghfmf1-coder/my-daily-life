@@ -23,8 +23,8 @@
         "여러 차례 측정하고 중앙값을 확인합니다. 중앙값은 매우 빠르거나 느린 한 번의 결과가 전체 기록을 과도하게 바꾸는 것을 줄입니다. 기기나 입력 방식이 바뀌면 별도로 기록하세요."
       ]
     ],
-    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "alternative": "정확한 장치 지연을 측정해야 한다면 광센서와 입력 신호를 기록하는 전용 장비를 사용해야 합니다. 화면상 반응시간과 구분하세요.",
+    "toolIntro": "같은 마우스 또는 터치 화면에서 여러 번 측정하세요. 너무 일찍 누른 시도는 기록되지 않으며 유효 기록의 중앙값을 표시합니다.",
     "limits": "디스플레이 주사율, 입력 장치, 브라우저와 운영체제의 처리 지연이 포함됩니다. 의학적 평가나 전문 경기 능력의 판정에는 사용할 수 없습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Repeat the measurement and use the median of the valid trials. It is less sensitive to isolated unusually fast or slow results than the mean. Compare results only under similar device conditions."
       ]
     ],
-    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
-    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "alternative": "For hardware latency measurements, use a photodiode and input recording equipment rather than a browser reaction test.",
+    "toolIntro": "Repeat the test on the same mouse or touchscreen. Early clicks are rejected, and the median is calculated only from recorded valid attempts.",
     "limits": "Display refresh, input hardware and browser scheduling affect the measured time. This is not a medical or professional athletic assessment.",
     "faq": [
       [

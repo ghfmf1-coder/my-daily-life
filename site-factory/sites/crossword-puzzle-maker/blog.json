@@ -23,8 +23,8 @@
         "모든 단어를 연결할 수 없으면 배치되지 않은 정답이 표시됩니다. 공유 글자가 많은 단어로 바꾸거나 정답을 줄인 뒤 다시 생성할 수 있습니다. 정답 표시를 전환해 별도 답안지를 인쇄하세요."
       ]
     ],
-    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "alternative": "정해진 격자 모양에 단어를 모두 넣어야 하는 경우에는 종이에 배치하거나 제약 조건을 지정할 수 있는 전문 퍼즐 편집기가 필요합니다.",
+    "toolIntro": "공통 글자가 있는 정답과 힌트를 입력하고 퍼즐을 생성하세요. 미배치 단어 목록을 확인한 뒤 답안 표시를 전환해 인쇄합니다.",
     "limits": "이 도구는 사용자가 제공한 정답과 힌트만 사용하며 자동 사전 생성이나 모든 가능한 배치의 완전 탐색은 지원하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Some combinations cannot be connected by the placement algorithm. Review the unplaced list, replace words with ones that share letters, and regenerate. Toggle the answer key to print a separate solution sheet."
       ]
     ],
-    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
-    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "alternative": "If every word must fit a fixed grid, lay it out manually or use a specialized crossword editor with explicit layout constraints.",
+    "toolIntro": "Enter intersecting answers with clues, generate the grid, review unplaced words and switch between the puzzle and answer key before printing.",
     "limits": "The maker uses your supplied words and clues. It does not generate a dictionary automatically or exhaustively search every possible crossword arrangement.",
     "faq": [
       [

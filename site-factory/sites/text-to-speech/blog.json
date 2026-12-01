@@ -23,8 +23,8 @@
         "문장 선택 목록에서 원하는 문장을 고르고 반복 기능을 켭니다. 일시정지, 계속, 정지 버튼으로 재생 상태를 제어하며 텍스트를 바꾸면 문장 목록도 다시 생성됩니다."
       ]
     ],
-    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "alternative": "브라우저에 원하는 목소리가 나타나지 않으면 운영체제의 접근성 설정에서 해당 언어의 음성 팩을 설치할 수 있는지 확인하세요.",
+    "toolIntro": "외국어 문장을 넣고 언어에 맞는 목소리를 선택한 뒤 속도를 낮춰 재생하세요. 문장 선택 메뉴에서 한 문장만 반복할 수 있습니다.",
     "limits": "브라우저 음성 합성 기능을 사용하므로 음성 종류와 품질은 기기에 따라 다릅니다. 일부 음성은 네트워크를 사용할 수 있고 음성 파일 다운로드는 지원하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Select a sentence from the generated list and enable repetition if needed. Pause, resume or stop playback using the buttons. Editing the text regenerates the sentence choices."
       ]
     ],
-    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
-    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "alternative": "If the desired voice is missing, check whether your operating system provides an installable speech or accessibility voice for that language.",
+    "toolIntro": "Paste a foreign-language passage, choose a matching voice and slow the rate. Select one sentence to repeat without replaying the whole passage.",
     "limits": "Browser-provided speech synthesis determines available voices and quality. Some voices may use network services. Audio-file downloads are not supported.",
     "faq": [
       [

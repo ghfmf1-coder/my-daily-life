@@ -23,8 +23,8 @@
         "한 문제에 대한 오답은 별도로 기록됩니다. 다음 버튼으로 새 문제를 풀고 오답 목록을 확인해 놓쳤던 국가와 지역의 위치를 반복해서 익히세요."
       ]
     ],
-    "alternative": "결과를 별도로 보존하고 공식 지도나 게임에서 제공하는 원본 자료와 비교하여 필요한 부분을 확인하세요.",
-    "toolIntro": "아래 도구에서 설정을 바꾸고 결과를 직접 확인해 보세요. 제한 사항을 함께 읽고 목적에 맞게 활용하세요.",
+    "alternative": "작은 섬이나 도시국가까지 정확히 학습해야 한다면 축척이 더 상세한 지도를 함께 사용하고 경계 정보의 기준일을 확인하세요.",
+    "toolIntro": "아프리카를 선택해 지역 지도를 열고 표시된 국가를 클릭하세요. 틀렸다면 정답 위치가 강조되고 오답 목록에 두 이름이 기록됩니다.",
     "limits": "Natural Earth 1:110m 지도에 포함된 국가와 지역만 제공합니다. 작은 섬이나 미소국가는 생략될 수 있으며 경계 표시는 영유권에 대한 입장을 의미하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Incorrect selections are recorded with the expected answer. Move to the next question and review the mistakes to reinforce the locations you missed. Reset to begin a fresh session."
       ]
     ],
-    "alternative": "Keep your original work and compare results with an authoritative map or the original game documentation when accuracy is important.",
-    "toolIntro": "Try the interactive tool below and inspect its output. Review the documented limitations before relying on it for your intended purpose.",
+    "alternative": "Use a more detailed map when learning small islands or city-states, and check the reference date of geographic boundaries.",
+    "toolIntro": "Choose Africa, identify the named location on the map and check the highlighted correct region if you miss. The mistake list records both names.",
     "limits": "The quiz includes only features represented in Natural Earth's 1:110m dataset. Small islands and states may be omitted. Displayed boundaries are not a statement about sovereignty.",
     "faq": [
       [

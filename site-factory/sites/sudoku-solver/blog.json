@@ -23,8 +23,8 @@
         "결과에서 원래 입력한 숫자와 새로 채운 숫자는 다른 색으로 나타납니다. 잘못 입력한 단서를 수정한 뒤 다시 실행하면 수정한 단서를 기준으로 해를 탐색합니다."
       ]
     ],
-    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "alternative": "종이로 풀 때는 각 행과 열, 상자에서 이미 사용된 숫자를 지우고 남은 후보가 하나인 칸부터 찾아보는 방법이 있습니다.",
+    "toolIntro": "예제 버튼으로 문제를 불러와 정답과 유일성을 확인하세요. 같은 행에 동일한 숫자를 넣으면 충돌을 감지해 풀이를 중단합니다.",
     "limits": "표준 9×9 스도쿠만 지원합니다. 대각선이나 합계 조건이 추가된 변형 퍼즐은 지원하지 않으며 탐색 제한에 도달하면 유일성을 확정하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Original entries and solver-filled values use different colors. Edit an incorrect clue and run the solver again to solve from the revised set of original givens rather than the previous solution."
       ]
     ],
-    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
-    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "alternative": "To solve on paper, eliminate digits already present in each row, column and box, starting with cells that have only one candidate.",
+    "toolIntro": "Load the example to check the solution and uniqueness. Enter a duplicate clue in a row to see the conflict detection before solving.",
     "limits": "Only standard nine-by-nine Sudoku is supported. Diagonal and cage-sum variants are excluded, and an exceeded search limit does not establish uniqueness.",
     "faq": [
       [

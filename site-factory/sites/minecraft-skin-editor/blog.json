@@ -23,8 +23,8 @@
         "회전 각도 슬라이더를 움직여 캐릭터의 앞면과 뒷면을 확인하고 두 번째 레이어의 표시 여부를 전환하세요. 완성한 스킨은 64×64 PNG 파일로 내려받을 수 있습니다."
       ]
     ],
-    "alternative": "결과를 별도로 보존하고 공식 지도나 게임에서 제공하는 원본 자료와 비교하여 필요한 부분을 확인하세요.",
-    "toolIntro": "아래 도구에서 설정을 바꾸고 결과를 직접 확인해 보세요. 제한 사항을 함께 읽고 목적에 맞게 활용하세요.",
+    "alternative": "슬림 팔 모델이나 구형 스킨을 편집해야 한다면 해당 텍스처 규격을 명시적으로 지원하는 편집기를 사용하고 원본 PNG를 보관하세요.",
+    "toolIntro": "기본 스킨의 색상을 바꾸고 회전 슬라이더로 앞뒷면을 확인하세요. 외부 레이어 표시를 전환한 뒤 PNG 파일로 저장합니다.",
     "limits": "클래식 4픽셀 팔 모델의 64×64 PNG만 지원합니다. 슬림 팔이나 구형 64×32 스킨은 지원하지 않으며 실제 게임 내 조명과 애니메이션은 재현하지 않습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Move the rotation slider to inspect the front, sides and back of the character. Toggle the outer skin layer to compare the appearance. Export your completed work as a 64 by 64 PNG file."
       ]
     ],
-    "alternative": "Keep your original work and compare results with an authoritative map or the original game documentation when accuracy is important.",
-    "toolIntro": "Try the interactive tool below and inspect its output. Review the documented limitations before relying on it for your intended purpose.",
+    "alternative": "For slim-arm or legacy skins, choose an editor that explicitly supports the corresponding texture layout and retain your original PNG.",
+    "toolIntro": "Recolor the starter skin, rotate the preview to inspect both sides, toggle the outer layer, and export the resulting PNG.",
     "limits": "Only the classic four-pixel-wide arm model and 64 by 64 PNG skins are supported. Slim-arm and legacy 64 by 32 skins, game lighting and animations are not supported.",
     "faq": [
       [

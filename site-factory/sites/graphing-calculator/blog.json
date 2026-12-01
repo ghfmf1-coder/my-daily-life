@@ -23,8 +23,8 @@
         "두 그래프의 차이가 부호를 바꾸는 구간을 찾아 수치적으로 교점을 계산합니다. 그래프 이미지 저장 버튼으로 현재 화면을 PNG로 내보낼 수 있습니다."
       ]
     ],
-    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
-    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "alternative": "접점이나 정확한 교점이 필요하다면 두 함수식의 차를 정리해 인수분해하거나 미분을 활용해 수학적으로 확인하세요.",
+    "toolIntro": "첫 식에 x^2, 두 번째 식에 2*x+3을 넣고 그래프를 그리세요. 좌표 범위를 바꾸면 검출된 교점 주변을 확대할 수 있습니다.",
     "limits": "표시된 교점은 수치 근사값이며 모든 접점이나 매우 가까운 교점을 찾아낸다는 보장은 없습니다. 불연속 함수와 정확한 증명에는 별도 수학적 검토가 필요합니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "The calculator searches for sign changes in the difference between two functions, refines crossing locations numerically and marks detected intersections. Export the current plotted image as a PNG."
       ]
     ],
-    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
-    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "alternative": "For exact intersections or tangent points, solve the difference of the functions algebraically or inspect its derivative.",
+    "toolIntro": "Plot x^2 and 2*x+3, then narrow the coordinate window around a detected intersection and export the displayed graph.",
     "limits": "Intersections are numerical approximations. Tangential roots, extremely close crossings and discontinuities can be missed; use mathematical analysis for proofs.",
     "faq": [
       [

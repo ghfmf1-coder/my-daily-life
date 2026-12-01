@@ -23,8 +23,8 @@
         "필터에 남은 단어는 모든 입력 조건을 충족하는 공개 사전의 후보입니다. 후보가 하나라도 공식 게임에서 반드시 정답으로 채택된다는 뜻은 아닙니다."
       ]
     ],
-    "alternative": "원본 단서와 결과를 별도로 기록하고 공식 서비스 또는 교과서의 정보와 비교해 확인하세요.",
-    "toolIntro": "아래 도구에서 입력 조건을 변경하고 결과를 직접 확인할 수 있습니다. 모든 항목을 읽은 뒤 실제 학습에 활용하세요.",
+    "alternative": "특정 게임이 공개한 허용 단어 목록을 직접 사용할 수 있다면 그 목록에서 동일한 색상 단서를 적용해 후보를 좁힐 수 있습니다.",
+    "toolIntro": "실제 시도한 다섯 글자 단어와 색상 코드를 한 줄씩 넣으세요. 두 번째 시도부터는 모든 단서를 동시에 만족하는 단어만 남습니다.",
     "limits": "공식 뉴욕타임스 정답 목록을 사용하지 않습니다. 공개 사전에 포함되지 않은 단어는 후보에서 누락될 수 있습니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "The results are words from the public ENABLE dictionary that satisfy every entered row. They are not an official answer list and cannot guarantee the daily answer."
       ]
     ],
-    "alternative": "Keep your original clues and results, and compare them with an official game or an authoritative chemistry reference.",
-    "toolIntro": "Try the interactive tool below and review its results alongside the documented limitations before using it for study.",
+    "alternative": "If a particular word game publishes its allowed vocabulary, apply the same feedback constraints to that vocabulary instead of a general dictionary.",
+    "toolIntro": "Enter each five-letter guess and its feedback digits on a separate line. The filter retains only words satisfying every row, including repeated letters.",
     "limits": "This is an independent dictionary filter, not an official New York Times answer service. Words outside the supplied dictionary may be absent.",
     "faq": [
       [

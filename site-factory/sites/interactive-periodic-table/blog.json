@@ -23,8 +23,8 @@
         "퀴즈 버튼을 누르면 원소의 영문 이름과 원자번호를 제시합니다. 해당 원소 카드 또는 기호를 선택해 확인하고 틀린 답은 다시 복습합니다."
       ]
     ],
-    "alternative": "원본 단서와 결과를 별도로 기록하고 공식 서비스 또는 교과서의 정보와 비교해 확인하세요.",
-    "toolIntro": "아래 도구에서 입력 조건을 변경하고 결과를 직접 확인할 수 있습니다. 모든 항목을 읽은 뒤 실제 학습에 활용하세요.",
+    "alternative": "원자량이나 동위원소 정보가 필요한 과제라면 IUPAC 표와 공신력 있는 화학 데이터베이스에서 해당 원소의 세부 자료를 확인하세요.",
+    "toolIntro": "검색창에 Fe, 26 또는 Iron을 입력해 원소 위치를 찾으세요. 퀴즈 모드에서는 이름에 맞는 기호가 있는 칸을 선택합니다.",
     "limits": "원자량, 전자배치, 동위원소 및 화학적 안전성 데이터는 제공하지 않습니다. 공식 원소명은 IUPAC 영문 명칭을 사용합니다.",
     "faq": [
       [
@@ -51,8 +51,8 @@
         "Start a quiz to see an element's English name and atomic number. Choose the matching tile to check your answer before moving on to a new question."
       ]
     ],
-    "alternative": "Keep your original clues and results, and compare them with an official game or an authoritative chemistry reference.",
-    "toolIntro": "Try the interactive tool below and review its results alongside the documented limitations before using it for study.",
+    "alternative": "For atomic weights and isotope data, consult the IUPAC table and an authoritative chemistry database rather than relying on a symbol quiz.",
+    "toolIntro": "Search for Fe, 26 or Iron to locate the element. Start a quiz to practice matching an element name to its symbol.",
     "limits": "This table does not provide atomic weights, electron configurations, isotopic abundances or chemical safety information. The group-three position is not assigned to a specific f-block element.",
     "faq": [
       [
