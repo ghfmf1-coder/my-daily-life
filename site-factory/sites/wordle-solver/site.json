@@ -1,0 +1,16 @@
+{
+  "slug": "wordle-solver",
+  "project": "tb-wordle-solver",
+  "title": "워들 단어 찾기",
+  "title_en": "Wordle Solver – Filter Five-Letter Words",
+  "description": "초록색·노란색·회색 단서를 입력해 공개 영어 단어 목록을 걸러내고 가능한 다섯 글자 후보를 확인합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "interactive-periodic-table",
+  "project": "tb-interactive-periodic-table",
+  "title": "인터랙티브 원소주기율표",
+  "title_en": "Interactive Periodic Table of Elements",
+  "description": "118개 원소의 기호와 원자번호를 검색하고 주기율표에서 위치를 확인하며 원소 퀴즈로 복습합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

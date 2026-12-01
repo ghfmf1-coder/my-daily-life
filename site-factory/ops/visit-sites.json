@@ -285,6 +285,13 @@
       ]
     },
     {
+      "siteId": "tb-interactive-periodic-table",
+      "url": "https://abreda.com/tools/interactive-periodic-table/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-inventory-diff",
       "url": "https://abreda.com/tools/inventory-diff/",
       "origins": [
@@ -767,6 +774,13 @@
     {
       "siteId": "tb-word-character-counter",
       "url": "https://abreda.com/tools/word-character-counter/"
+    },
+    {
+      "siteId": "tb-wordle-solver",
+      "url": "https://abreda.com/tools/wordle-solver/",
+      "origins": [
+        "https://abreda.com"
+      ]
     },
     {
       "siteId": "tb-worktime-analyzer",

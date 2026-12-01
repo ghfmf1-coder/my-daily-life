@@ -1,0 +1,64 @@
+{
+  "slug": "interactive-periodic-table-guide",
+  "type": "tool",
+  "tool": "interactive-periodic-table",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "인터랙티브 원소주기율표 사용법과 결과 해석",
+    "description": "118개 원소의 기호와 원자번호를 검색하고 주기율표에서 위치를 확인하며 원소 퀴즈로 복습합니다.",
+    "problem": "원자번호는 원자핵의 양성자 수이며 주기율표의 순서를 결정합니다. 기호와 영문 이름을 검색하면 해당 원소의 카드가 강조됩니다.",
+    "steps": [
+      [
+        "원자번호와 원소기호 확인하기",
+        "원자번호는 원자핵의 양성자 수이며 주기율표의 순서를 결정합니다. 기호와 영문 이름을 검색하면 해당 원소의 카드가 강조됩니다."
+      ],
+      [
+        "주기율표에서 원소 위치 확인",
+        "원소를 선택하면 원자번호와 기호, 영문 명칭을 확인할 수 있습니다. 란타넘족과 악티늄족은 표의 폭을 줄이기 위해 아래의 별도 행에 표시합니다."
+      ],
+      [
+        "원소기호 퀴즈로 반복 학습",
+        "퀴즈 버튼을 누르면 원소의 영문 이름과 원자번호를 제시합니다. 해당 원소 카드 또는 기호를 선택해 확인하고 틀린 답은 다시 복습합니다."
+      ]
+    ],
+    "alternative": "원본 단서와 결과를 별도로 기록하고 공식 서비스 또는 교과서의 정보와 비교해 확인하세요.",
+    "toolIntro": "아래 도구에서 입력 조건을 변경하고 결과를 직접 확인할 수 있습니다. 모든 항목을 읽은 뒤 실제 학습에 활용하세요.",
+    "limits": "원자량, 전자배치, 동위원소 및 화학적 안전성 데이터는 제공하지 않습니다. 공식 원소명은 IUPAC 영문 명칭을 사용합니다.",
+    "faq": [
+      [
+        "도구에서 확인한 결과를 공식 자료로 사용할 수 있나요?",
+        "원자량, 전자배치, 동위원소 및 화학적 안전성 데이터는 제공하지 않습니다. 공식 원소명은 IUPAC 영문 명칭을 사용합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Interactive Periodic Table of Elements – How to use the tool",
+    "description": "Explore all 118 elements by symbol, atomic number and English name, compare their positions, and practice with a quiz.",
+    "problem": "Atomic number is the number of protons in an atom's nucleus. Search by an atomic number, chemical symbol or English name to highlight matching elements.",
+    "steps": [
+      [
+        "Look up an element by its identifier",
+        "Atomic number is the number of protons in an atom's nucleus. Search by an atomic number, chemical symbol or English name to highlight matching elements."
+      ],
+      [
+        "Read the layout and select an element",
+        "Select an element to inspect its symbol, name and atomic number. The lanthanide and actinide series are displayed in separate rows to keep the long-form table compact."
+      ],
+      [
+        "Practice recalling chemical symbols",
+        "Start a quiz to see an element's English name and atomic number. Choose the matching tile to check your answer before moving on to a new question."
+      ]
+    ],
+    "alternative": "Keep your original clues and results, and compare them with an official game or an authoritative chemistry reference.",
+    "toolIntro": "Try the interactive tool below and review its results alongside the documented limitations before using it for study.",
+    "limits": "This table does not provide atomic weights, electron configurations, isotopic abundances or chemical safety information. The group-three position is not assigned to a specific f-block element.",
+    "faq": [
+      [
+        "Can these results replace an official reference?",
+        "This table does not provide atomic weights, electron configurations, isotopic abundances or chemical safety information. The group-three position is not assigned to a specific f-block element."
+      ]
+    ]
+  }
+}
