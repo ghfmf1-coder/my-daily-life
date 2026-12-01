@@ -1,0 +1,76 @@
+{
+  "slug": "medical-expense-receipts-us-tax-documents",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "money",
+  "independent_locales": true,
+  "ko": {
+    "title": "연말정산 의료비 간소화 자료가 누락됐을 때 확인 방법",
+    "description": "의료비 영수증과 간소화 조회 내역을 대조하고 국세청 안내에 따라 누락 자료를 확인합니다.",
+    "problem": "연말정산 간소화 자료에 지출 내역이 표시되지 않을 수 있습니다. 조회 결과와 실제 증빙을 비교하고 공제 요건을 별도로 확인해야 합니다.",
+    "steps": [
+      [
+        "의료비 영수증과 조회 항목 대조하기",
+        "병원과 약국 등에서 받은 영수증을 보관하고 간소화 서비스가 해당 연도의 자료를 공개하면 실제 지출 내역과 비교합니다. 환급이나 취소가 있었던 거래는 최종 금액도 확인합니다."
+      ],
+      [
+        "누락 자료의 발급처와 신고 절차 확인",
+        "국세청의 2026년 1월 연말정산 안내에는 조회되지 않는 의료비 신고센터 이용 방법이 포함되어 있습니다. 다음 정산 기간에는 해당 연도의 최신 운영 일정과 안내를 다시 확인합니다."
+      ],
+      [
+        "공제 가능 여부와 제출 기준 확인하기",
+        "자료가 조회되더라도 자동으로 공제 요건을 충족하는 것은 아닙니다. 근로자와 가족의 관계, 실제 부담액 및 회사의 제출 안내 등을 확인하고 필요한 별도 증빙을 준비합니다."
+      ]
+    ],
+    "alternative": "간소화에 표시되지 않는 자료는 해당 의료기관 등 발급처에서 직접 증빙을 요청할 수 있는지 확인합니다.",
+    "toolIntro": "국세청의 2026년 1월 간소화 서비스 안내를 토대로 의료비 자료 누락 시 확인할 사항을 정리했습니다.",
+    "limits": "2026년 귀속 정산의 세부 운영 기간이나 변경 사항은 최신 국세청 공지에서 확인해야 합니다. 공제액은 개인별 요건에 따라 달라집니다.",
+    "faq": [
+      [
+        "간소화 자료에 없으면 의료비 공제를 받을 수 없나요?",
+        "간소화에 나타나지 않는다는 이유만으로 공제가 불가능한 것은 아닙니다. 실제 지출 증빙과 적용되는 공제 요건을 함께 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Documents to gather before filing your 2026 US tax return in 2027",
+    "description": "Organize tax forms, income records and filing information using the IRS preparation guidance for the 2027 filing season.",
+    "problem": "Preparing records before filing can help identify missing documents and avoid filing with incomplete information. The required records depend on the taxpayer's actual income and circumstances.",
+    "steps": [
+      [
+        "List your income sources for the tax year",
+        "Identify employers, financial accounts, business income and other sources relevant to your return. Gather the corresponding tax forms as they become available and compare them with your own records."
+      ],
+      [
+        "Organize supporting documents and prior filing information",
+        "Keep records supporting applicable deductions or credits together with identification and relevant information from the prior return. If you have multiple income sources, organize documents by source rather than relying on a single folder of unmarked files."
+      ],
+      [
+        "Confirm all documents before submitting the return",
+        "Use the IRS document checklist and current filing guidance to identify missing items. Check names, taxpayer identification details and figures on the forms, and resolve discrepancies before filing."
+      ]
+    ],
+    "alternative": "Consult a qualified tax preparer if your situation involves complex business, investment or other reporting requirements.",
+    "toolIntro": "The IRS November 2026 reminder encourages taxpayers to gather records now for the 2027 filing season.",
+    "limits": "This is a records checklist, not a determination of your tax liability or eligibility for deductions and credits. Use the rules applicable to your tax year.",
+    "faq": [
+      [
+        "Should I file before receiving all expected tax forms?",
+        "The IRS advises taxpayers to gather the documents needed for an accurate return. If an expected form is missing, follow the IRS guidance for obtaining or correcting it before filing."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1347979",
+      "locale": "ko"
+    },
+    {
+      "name": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
+      "locale": "en"
+    }
+  ]
+}

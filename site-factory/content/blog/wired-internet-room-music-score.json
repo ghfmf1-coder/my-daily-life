@@ -1,0 +1,76 @@
+{
+  "slug": "wired-internet-room-music-score",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "independent_locales": true,
+  "ko": {
+    "title": "다른 방에 유선 인터넷 연결하기 전에 확인할 사항",
+    "description": "방마다 설치된 랜포트와 기존 공유기 연결 상태를 확인하고 Windows에서 이더넷 연결을 점검합니다.",
+    "problem": "벽에 랜포트가 있다고 해서 인터넷 신호가 연결되어 있는 것은 아닙니다. 실제 회선 연결과 네트워크 장비 구성을 확인해야 합니다.",
+    "steps": [
+      [
+        "기존 인터넷 연결 장비 위치 확인",
+        "현재 인터넷이 작동하는 공유기나 통신사 장비의 위치를 확인합니다. 설치된 벽면 랜포트가 어느 단자함으로 이어지는지 모른다면 임의로 배선을 변경하지 말고 관리사무소나 통신사에 문의합니다."
+      ],
+      [
+        "유선 연결 상태와 케이블 점검",
+        "사용 가능한 공유기 LAN 포트와 PC 이더넷 포트를 적절한 네트워크 케이블로 연결합니다. 다른 방의 벽면 포트를 사용할 경우 실제로 같은 네트워크에 연결되어 있는지 먼저 확인합니다."
+      ],
+      [
+        "Windows에서 연결 문제 구분하기",
+        "네트워크 및 인터넷 설정에서 이더넷 연결 상태를 확인합니다. 인터넷 연결이 되지 않으면 기존 정상 포트와 케이블을 이용해 문제 범위를 좁히고 필요한 경우 통신사 점검을 요청합니다."
+      ]
+    ],
+    "alternative": "벽면 배선이 연결되지 않았다면 기존 공유기 위치에서 직접 케이블을 연결하거나 통신사에 추가 설치를 문의합니다.",
+    "toolIntro": "Microsoft의 이더넷 연결 문제 해결 안내를 참고하여 연결 장비와 PC 문제를 구분하는 순서를 설명합니다.",
+    "limits": "주택마다 통신 배선과 서비스 조건이 달라 벽면 랜포트 활성화 여부를 외부에서 확정할 수 없습니다.",
+    "faq": [
+      [
+        "공유기를 새로 구매해야 다른 방에서도 인터넷을 쓸 수 있나요?",
+        "기존 공유기와 방 사이의 배선이 연결되어 있다면 추가 공유기가 필요하지 않을 수 있습니다. 실제 배선과 이용할 기기를 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to prepare a printable music score in MuseScore Studio",
+    "description": "Create a score, select the instrument and measures, and export a PDF for practice or handwritten notation.",
+    "problem": "A notation document needs an appropriate staff layout and enough space for the intended music. Creating the score first makes it possible to inspect the layout before printing.",
+    "steps": [
+      [
+        "Create a score for the intended instrument",
+        "Use the new score workflow in MuseScore Studio and choose an instrument or template. Select the intended time signature, key signature and initial measure count for your practice material."
+      ],
+      [
+        "Adjust the measures and inspect the layout",
+        "Add or remove measures as needed and inspect the page layout. If you want a practice sheet rather than a completed composition, check that the empty measures and staff spacing are suitable for writing."
+      ],
+      [
+        "Export the score and review the PDF",
+        "Use the supported export command to create a PDF. Open the exported file and check page breaks, staff size and margins before printing using your desired paper size."
+      ]
+    ],
+    "alternative": "For simple unmarked staff paper, use a dedicated blank manuscript template if you do not need clefs or measures.",
+    "toolIntro": "The official MuseScore Studio handbook documents score creation, measure editing and export to PDF.",
+    "limits": "The default empty score may include rests, clefs and barlines. Additional layout changes or a dedicated template may be needed for truly blank staff paper.",
+    "faq": [
+      [
+        "Can I print the score without sharing it online?",
+        "Yes. MuseScore Studio supports local document export to PDF and printing; inspect the output before making copies."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft 지원",
+      "url": "https://support.microsoft.com/ko-kr/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+      "locale": "ko"
+    },
+    {
+      "name": "MuseScore Studio Handbook",
+      "url": "https://handbook.musescore.org/introduction/create-your-first-score",
+      "locale": "en"
+    }
+  ]
+}
