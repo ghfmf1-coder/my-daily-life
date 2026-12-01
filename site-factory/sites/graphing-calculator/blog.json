@@ -1,0 +1,64 @@
+{
+  "slug": "graphing-calculator-guide",
+  "type": "tool",
+  "tool": "graphing-calculator",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "온라인 함수 그래프 그리기 사용법과 결과 확인하기",
+    "description": "두 함수의 그래프를 동시에 그려 교점을 찾고 좌표 범위를 조절하거나 PNG로 저장합니다.",
+    "problem": "변수는 x를 사용하고 거듭제곱은 ^, 곱셈은 별표로 입력합니다. 예를 들어 x의 제곱은 x^2이고 2 곱하기 x는 2*x입니다. 두 번째 식은 비워도 됩니다.",
+    "steps": [
+      [
+        "함수식 두 개를 직접 입력하기",
+        "변수는 x를 사용하고 거듭제곱은 ^, 곱셈은 별표로 입력합니다. 예를 들어 x의 제곱은 x^2이고 2 곱하기 x는 2*x입니다. 두 번째 식은 비워도 됩니다."
+      ],
+      [
+        "좌표 범위를 조절해 그래프 비교하기",
+        "가로축과 세로축의 최솟값, 최댓값을 입력합니다. 함수가 급격히 변하거나 교점 주변을 자세히 보고 싶다면 표시 범위를 좁힌 뒤 다시 그립니다."
+      ],
+      [
+        "근사 교점과 이미지 저장하기",
+        "두 그래프의 차이가 부호를 바꾸는 구간을 찾아 수치적으로 교점을 계산합니다. 그래프 이미지 저장 버튼으로 현재 화면을 PNG로 내보낼 수 있습니다."
+      ]
+    ],
+    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "limits": "표시된 교점은 수치 근사값이며 모든 접점이나 매우 가까운 교점을 찾아낸다는 보장은 없습니다. 불연속 함수와 정확한 증명에는 별도 수학적 검토가 필요합니다.",
+    "faq": [
+      [
+        "결과를 사용할 때 주의할 점이 있나요?",
+        "표시된 교점은 수치 근사값이며 모든 접점이나 매우 가까운 교점을 찾아낸다는 보장은 없습니다. 불연속 함수와 정확한 증명에는 별도 수학적 검토가 필요합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Graphing Calculator – Plot Functions Online – Practical Guide",
+    "description": "Plot two functions, inspect numerical intersections, change the coordinate range and export the graph as a PNG image.",
+    "problem": "Use x as the independent variable, a caret for powers and an asterisk for multiplication. For example, x^2 is x squared and 2*x means twice x. The second function is optional.",
+    "steps": [
+      [
+        "Enter expressions explicitly",
+        "Use x as the independent variable, a caret for powers and an asterisk for multiplication. For example, x^2 is x squared and 2*x means twice x. The second function is optional."
+      ],
+      [
+        "Adjust the coordinate window",
+        "Enter a minimum and maximum for both axes. Narrow the displayed interval to inspect a crossing or examine the behavior of a rapidly changing function at a smaller scale."
+      ],
+      [
+        "Inspect numerical intersections and export",
+        "The calculator searches for sign changes in the difference between two functions, refines crossing locations numerically and marks detected intersections. Export the current plotted image as a PNG."
+      ]
+    ],
+    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
+    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "limits": "Intersections are numerical approximations. Tangential roots, extremely close crossings and discontinuities can be missed; use mathematical analysis for proofs.",
+    "faq": [
+      [
+        "What limitations should I consider before relying on the result?",
+        "Intersections are numerical approximations. Tangential roots, extremely close crossings and discontinuities can be missed; use mathematical analysis for proofs."
+      ]
+    ]
+  }
+}

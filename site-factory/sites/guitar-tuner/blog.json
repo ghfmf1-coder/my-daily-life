@@ -1,0 +1,64 @@
+{
+  "slug": "guitar-tuner-guide",
+  "type": "tool",
+  "tool": "guitar-tuner",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "온라인 기타 튜너 사용법과 결과 확인하기",
+    "description": "마이크로 기타 현의 음높이를 측정하고 표준, 드롭 D, 반음 내림 튜닝의 목표 음과 비교합니다.",
+    "problem": "표준 튜닝은 굵은 줄부터 E A D G B E입니다. 드롭 D는 가장 굵은 현을 D로 내리며 반음 내림 방식은 모든 현의 목표 음을 반음씩 낮춥니다.",
+    "steps": [
+      [
+        "튜닝 방식과 기타 줄 선택하기",
+        "표준 튜닝은 굵은 줄부터 E A D G B E입니다. 드롭 D는 가장 굵은 현을 D로 내리며 반음 내림 방식은 모든 현의 목표 음을 반음씩 낮춥니다."
+      ],
+      [
+        "마이크 권한 허용 후 한 줄씩 측정하기",
+        "마이크 시작 버튼을 눌러 브라우저 권한을 허용하고 다른 현이 울리지 않도록 한 줄만 튕깁니다. 측정 주파수와 선택한 목표 주파수의 차이가 센트 단위로 표시됩니다."
+      ],
+      [
+        "낮거나 높은 음을 조금씩 조절하기",
+        "표시가 낮은 쪽이면 장력을 조금씩 올리고 높은 쪽이면 조금씩 내립니다. 지나치게 높은 음으로 조율하면 현이 끊어질 수 있으므로 목표 현을 반드시 확인하세요."
+      ]
+    ],
+    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "limits": "주변 소음이나 배음 때문에 주파수가 다르게 측정될 수 있습니다. 마이크 접근이 제한된 환경에서는 기준음 재생만 가능하며 전문 튜너를 대체하지 않습니다.",
+    "faq": [
+      [
+        "결과를 사용할 때 주의할 점이 있나요?",
+        "주변 소음이나 배음 때문에 주파수가 다르게 측정될 수 있습니다. 마이크 접근이 제한된 환경에서는 기준음 재생만 가능하며 전문 튜너를 대체하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Online Guitar Tuner – Microphone Tuning – Practical Guide",
+    "description": "Tune guitar strings using microphone pitch detection, a cents indicator, standard tuning, drop D or half-step-down reference tones.",
+    "problem": "Standard tuning uses E A D G B E from the thickest to the thinnest string. Drop D lowers the thickest string, while half-step-down tuning lowers every target note by one semitone.",
+    "steps": [
+      [
+        "Select a tuning and target string",
+        "Standard tuning uses E A D G B E from the thickest to the thinnest string. Drop D lowers the thickest string, while half-step-down tuning lowers every target note by one semitone."
+      ],
+      [
+        "Allow the microphone and pluck one string",
+        "Start the microphone and grant browser permission. Mute other strings while plucking the selected one. The tuner compares the detected frequency with the target and reports the difference in cents."
+      ],
+      [
+        "Make small adjustments and check again",
+        "Tighten a flat string gently and loosen a sharp one. Verify the selected string before increasing tension to avoid breaking it. Listen to the reference tone if pitch detection is unstable."
+      ]
+    ],
+    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
+    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "limits": "Noise, harmonics and weak signals can cause inaccurate pitch estimates. Microphone permission is required for detection; reference tones remain available without it.",
+    "faq": [
+      [
+        "What limitations should I consider before relying on the result?",
+        "Noise, harmonics and weak signals can cause inaccurate pitch estimates. Microphone permission is required for detection; reference tones remain available without it."
+      ]
+    ]
+  }
+}

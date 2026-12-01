@@ -1,0 +1,16 @@
+{
+  "slug": "guitar-tuner",
+  "project": "tb-guitar-tuner",
+  "title": "온라인 기타 튜너",
+  "description": "마이크로 기타 현의 음높이를 측정하고 표준, 드롭 D, 반음 내림 튜닝의 목표 음과 비교합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Online Guitar Tuner – Microphone Tuning",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

@@ -746,6 +746,34 @@
       "origins": [
         "https://tb-worktime-analyzer.pages.dev"
       ]
+    },
+    {
+      "siteId": "tb-graphing-calculator",
+      "url": "https://abreda.com/tools/graphing-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-text-to-speech",
+      "url": "https://abreda.com/tools/text-to-speech/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-guitar-tuner",
+      "url": "https://abreda.com/tools/guitar-tuner/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-crossword-puzzle-maker",
+      "url": "https://abreda.com/tools/crossword-puzzle-maker/",
+      "origins": [
+        "https://abreda.com"
+      ]
     }
   ]
 }

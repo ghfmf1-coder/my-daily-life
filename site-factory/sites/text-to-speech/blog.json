@@ -1,0 +1,64 @@
+{
+  "slug": "text-to-speech-guide",
+  "type": "tool",
+  "tool": "text-to-speech",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "텍스트 음성 변환 및 읽어주기 사용법과 결과 확인하기",
+    "description": "문장을 입력하고 기기에서 제공하는 목소리와 읽기 속도, 음높이를 선택해 듣거나 반복 재생합니다.",
+    "problem": "읽을 문장을 입력한 다음 기기에 설치된 음성 목록에서 원하는 언어와 목소리를 선택합니다. 브라우저와 운영체제에 따라 음성 목록이 다를 수 있습니다.",
+    "steps": [
+      [
+        "텍스트를 입력하고 목소리 선택하기",
+        "읽을 문장을 입력한 다음 기기에 설치된 음성 목록에서 원하는 언어와 목소리를 선택합니다. 브라우저와 운영체제에 따라 음성 목록이 다를 수 있습니다."
+      ],
+      [
+        "읽는 속도와 음높이 조절하기",
+        "속도 조절 막대를 움직인 다음 읽기 버튼을 누르면 해당 속도가 적용됩니다. 외국어 발음을 연습할 때는 느린 속도로 듣고 원래 속도와 비교할 수 있습니다."
+      ],
+      [
+        "특정 문장만 반복 재생하기",
+        "문장 선택 목록에서 원하는 문장을 고르고 반복 기능을 켭니다. 일시정지, 계속, 정지 버튼으로 재생 상태를 제어하며 텍스트를 바꾸면 문장 목록도 다시 생성됩니다."
+      ]
+    ],
+    "alternative": "출력이나 재생 결과가 기대와 다르면 입력값과 실행 환경을 먼저 확인하고, 원본 자료는 변경하지 않은 상태로 보관하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 수정하고 기능을 직접 실행해 보세요. 결과를 확인한 뒤 필요한 설정을 바꿔 다시 시험할 수 있습니다.",
+    "limits": "브라우저 음성 합성 기능을 사용하므로 음성 종류와 품질은 기기에 따라 다릅니다. 일부 음성은 네트워크를 사용할 수 있고 음성 파일 다운로드는 지원하지 않습니다.",
+    "faq": [
+      [
+        "결과를 사용할 때 주의할 점이 있나요?",
+        "브라우저 음성 합성 기능을 사용하므로 음성 종류와 품질은 기기에 따라 다릅니다. 일부 음성은 네트워크를 사용할 수 있고 음성 파일 다운로드는 지원하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Free Text to Speech – Read Text Aloud – Practical Guide",
+    "description": "Read typed text aloud with your browser's available voices, adjust rate and pitch, pause, resume and replay individual sentences.",
+    "problem": "Paste or type the material you want to hear. Select a voice and language from the list of voices exposed by your device and browser. Installed voices vary across operating systems.",
+    "steps": [
+      [
+        "Choose text and an available voice",
+        "Paste or type the material you want to hear. Select a voice and language from the list of voices exposed by your device and browser. Installed voices vary across operating systems."
+      ],
+      [
+        "Adjust speaking rate and pitch",
+        "Set the rate and pitch before pressing Speak. For listening practice, try a slower setting and then compare it with normal speed. The selected voice determines pronunciation quality."
+      ],
+      [
+        "Repeat a sentence rather than the entire passage",
+        "Select a sentence from the generated list and enable repetition if needed. Pause, resume or stop playback using the buttons. Editing the text regenerates the sentence choices."
+      ]
+    ],
+    "alternative": "If output differs from what you expect, check the inputs and operating environment, and preserve the original material separately.",
+    "toolIntro": "Use the interactive tool below with your own data and settings. Inspect the result before changing inputs and running another test.",
+    "limits": "Browser-provided speech synthesis determines available voices and quality. Some voices may use network services. Audio-file downloads are not supported.",
+    "faq": [
+      [
+        "What limitations should I consider before relying on the result?",
+        "Browser-provided speech synthesis determines available voices and quality. Some voices may use network services. Audio-file downloads are not supported."
+      ]
+    ]
+  }
+}

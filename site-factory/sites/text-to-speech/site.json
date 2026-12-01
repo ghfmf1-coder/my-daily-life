@@ -1,0 +1,16 @@
+{
+  "slug": "text-to-speech",
+  "project": "tb-text-to-speech",
+  "title": "텍스트 음성 변환 및 읽어주기",
+  "description": "문장을 입력하고 기기에서 제공하는 목소리와 읽기 속도, 음높이를 선택해 듣거나 반복 재생합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Free Text to Speech – Read Text Aloud",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

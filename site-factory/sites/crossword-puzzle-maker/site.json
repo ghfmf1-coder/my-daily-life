@@ -1,0 +1,16 @@
+{
+  "slug": "crossword-puzzle-maker",
+  "project": "tb-crossword-puzzle-maker",
+  "title": "십자말풀이 만들기",
+  "description": "정답과 힌트를 입력하면 교차하는 퍼즐을 생성하고 문제지 또는 정답지를 인쇄합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Crossword Puzzle Maker – Create Printable Puzzles",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

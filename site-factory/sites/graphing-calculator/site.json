@@ -1,0 +1,16 @@
+{
+  "slug": "graphing-calculator",
+  "project": "tb-graphing-calculator",
+  "title": "온라인 함수 그래프 그리기",
+  "description": "두 함수의 그래프를 동시에 그려 교점을 찾고 좌표 범위를 조절하거나 PNG로 저장합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Graphing Calculator – Plot Functions Online",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
