@@ -1,0 +1,75 @@
+{
+  "slug": "excel-workbook-combine",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "document",
+  "ko": {
+    "title": "엑셀 여러 파일을 하나로 합치는 방법: 시트 복사와 Power Query",
+    "description": "여러 엑셀 통합문서의 시트를 모으는 방법과 동일한 표 데이터를 Power Query로 합치는 방법을 구분합니다.",
+    "problem": "엑셀 파일을 하나로 합친다는 말에는 시트를 각각 보존하는 작업과 여러 표의 행을 이어 붙이는 작업이 있다. 먼저 원하는 결과를 정한다.",
+    "steps": [
+      [
+        "개별 시트 보존이 필요할 때",
+        "원본과 대상 통합문서를 열고 이동하거나 복사할 시트 탭에서 이동 또는 복사 메뉴를 사용한다. 복사본 만들기를 선택해 원본을 유지한 뒤 대상 통합문서를 지정한다."
+      ],
+      [
+        "동일한 표는 폴더에서 통합하기",
+        "열 이름과 데이터 구조가 같은 파일만 별도 폴더에 모은다. Excel Power Query에서 데이터 가져오기, 파일에서, 폴더에서를 선택하고 예제 파일과 결합할 표를 지정한다."
+      ],
+      [
+        "수식과 행 개수를 검증하기",
+        "시트를 복사하면 다른 파일을 참조하는 수식이나 차트가 달라질 수 있다. 표를 결합한 경우 원본별 행 수와 열의 데이터 형식을 확인하고 결과를 새 파일로 저장한다."
+      ]
+    ],
+    "alternative": "구조가 다른 표는 열 이름을 표준화한 뒤 결합하는 편이 낫다. 시트 복사와 표 결합을 혼합하지 말고 목적에 맞는 방법을 사용한다.",
+    "toolIntro": "Microsoft의 시트 이동·복사와 폴더 가져오기 공식 문서를 참고하면 두 작업의 차이를 확인할 수 있다.",
+    "limits": "매크로, 외부 링크 및 서식은 파일 구조에 따라 별도 검증이 필요하다. Power Query 결합은 동일한 구조의 파일에 적합하다.",
+    "faq": [
+      [
+        "서로 다른 열을 가진 엑셀 파일도 자동으로 합칠 수 있나요?",
+        "열 구조가 다르면 결합 과정에서 값이 누락되거나 잘못 정렬될 수 있으므로 먼저 열 이름과 자료형을 정리해야 한다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to combine multiple Excel workbooks into one file",
+    "description": "Choose worksheet copying for separate sheets or Power Query for appending same-schema tables, and verify formulas and row counts.",
+    "problem": "Combining workbooks can mean preserving worksheets inside one file or appending records into one table. The appropriate Excel workflow depends on which result you need.",
+    "steps": [
+      [
+        "Copy worksheets when their layout must remain separate",
+        "Open the source and destination workbooks in desktop Excel. Use the worksheet tab's Move or Copy command and choose the destination workbook. Select the copy option to preserve the original."
+      ],
+      [
+        "Append matching tables using Power Query",
+        "Collect compatible files in a dedicated folder and use Data, Get Data, From File, From Folder. Inspect the selected sample file, table names and column types before combining and loading the data."
+      ],
+      [
+        "Reconcile output against original files",
+        "Check totals and record counts by source file. Inspect copied formulas, named ranges, charts and external references; save the consolidated workbook under a separate filename."
+      ]
+    ],
+    "alternative": "For tables that differ substantially, map their columns explicitly before appending. A worksheet copy does not automatically normalize those structures.",
+    "toolIntro": "Microsoft's worksheet copying and Power Query documentation describes the two workflows and the requirements for combining files from a folder.",
+    "limits": "Power Query does not preserve every source worksheet's original layout when appending tables. Copied sheets may retain external references requiring review.",
+    "faq": [
+      [
+        "Can I combine workbooks without losing source files?",
+        "Yes, use copies and save the combined output separately. Inspect the resulting formulas and data before discarding any original."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft 지원",
+      "url": "https://support.microsoft.com/en-us/excel/import-data-from-a-folder-with-multiple-files-power-query",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/move-or-copy-worksheets-or-worksheet-data",
+      "locale": "en"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "iphone-storage-mac-large-files",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "independent_locales": true,
+  "ko": {
+    "title": "아이폰 시스템 데이터가 너무 클 때 저장공간 확보하는 방법",
+    "description": "아이폰 저장 공간의 시스템 데이터와 앱 데이터를 구분하고 원본 손실을 줄이면서 공간을 정리합니다.",
+    "problem": "시스템 데이터에는 로그와 캐시 등 여러 종류의 파일이 포함된다. 숫자가 크다고 해서 한 번에 전부 제거할 수 있는 것은 아니다.",
+    "steps": [
+      [
+        "저장 공간 화면에서 큰 항목 찾기",
+        "설정에서 일반, iPhone 저장 공간을 열고 분류별 사용량과 앱 목록이 계산될 때까지 기다린다. 시스템 데이터뿐 아니라 사진, 영상, 메시지 첨부 파일도 확인한다."
+      ],
+      [
+        "다운로드 파일과 앱 데이터 정리",
+        "동영상 및 음악 앱의 오프라인 다운로드와 파일 앱에 보관한 대용량 자료를 확인한다. 사용하지 않는 앱 정리 기능은 앱 자체를 제거하되 문서와 데이터를 유지할 수 있다."
+      ],
+      [
+        "사진 원본과 동기화 상태 확인",
+        "iCloud 사진을 사용하는 경우 사진 삭제가 다른 기기에도 반영될 수 있다. 사진을 삭제하기 전에 원본 백업을 확인하고 기기 저장 공간 최적화 기능을 검토한다."
+      ]
+    ],
+    "alternative": "용량이 계속 부족하면 컴퓨터나 외장 저장장치에 복사한 사진과 영상이 실제로 열리는지 확인한 뒤 기기 공간을 정리한다.",
+    "toolIntro": "Apple의 저장 공간 설명에서 기타 또는 시스템 데이터에 포함되는 항목과 앱 정리 옵션을 구분해 확인한다.",
+    "limits": "시스템 데이터 자체를 모두 삭제하는 공식 버튼은 없다. 캐시가 다시 생성될 수 있으므로 특정 용량 확보를 보장하지 않는다.",
+    "faq": [
+      [
+        "시스템 데이터가 크면 초기화해야 하나요?",
+        "초기화부터 진행하지 말고 앱의 다운로드와 사진 백업을 먼저 확인한다. 초기화를 선택하더라도 복구 가능한 백업이 필요하다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to find large files taking up space on a Mac",
+    "description": "Use macOS storage settings and Finder to locate large files, check downloads and safely reclaim space without removing essential system data.",
+    "problem": "When a Mac reports low storage, deleting random system folders is risky. Start by identifying files you recognize and checking which copies are actually backed up.",
+    "steps": [
+      [
+        "Open the macOS storage overview",
+        "From the Apple menu, open System Settings, General, Storage. Review the categories after their sizes finish calculating. Older macOS versions place the overview under About This Mac."
+      ],
+      [
+        "Review user files before deleting",
+        "Inspect Downloads, old disk images, video exports and other large documents. In Finder, use list view and size information to identify files you recognize; verify copies on another drive first."
+      ],
+      [
+        "Check cloud synchronization and empty trash carefully",
+        "Determine whether a file is stored locally, synchronized to iCloud or both. Deleting synchronized files can affect other devices. Review Trash before emptying it and recheck available storage afterward."
+      ]
+    ],
+    "alternative": "Move large archival files to a separate storage device if you need them later. Open a few copied files before removing the originals.",
+    "toolIntro": "Apple's storage guide describes the built-in storage overview and options for identifying and managing files without third-party cleanup tools.",
+    "limits": "System Data is not a single deletable folder. Some managed or shared files cannot be removed safely, and storage indicators may take time to update.",
+    "faq": [
+      [
+        "Is it safe to delete the System Data category?",
+        "Do not delete unknown system folders to clear the category. Identify supported cleanup actions and your own files first."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Apple 지원",
+      "url": "https://support.apple.com/ko-kr/108429",
+      "locale": "ko"
+    },
+    {
+      "name": "Apple Support",
+      "url": "https://support.apple.com/en-gb/102624",
+      "locale": "en"
+    }
+  ]
+}

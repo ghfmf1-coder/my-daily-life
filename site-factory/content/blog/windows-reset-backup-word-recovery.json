@@ -1,0 +1,76 @@
+{
+  "slug": "windows-reset-backup-word-recovery",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "document",
+  "independent_locales": true,
+  "ko": {
+    "title": "윈도우 11 초기화 전 백업해야 할 파일과 설정",
+    "description": "PC를 초기화하기 전에 개인 파일, 암호화 복구 키, 앱별 데이터를 확인하고 복구할 수 있는 백업을 준비하는 방법입니다.",
+    "problem": "내 파일 유지 옵션도 설치한 앱과 설정을 제거할 수 있다. 초기화 전에 별도 저장장치와 클라우드의 실제 파일을 확인해야 한다.",
+    "steps": [
+      [
+        "개인 파일과 앱별 데이터 위치 확인",
+        "파일 탐색기에서 바탕 화면, 문서, 다운로드, 사진 폴더를 확인한다. 브라우저 북마크와 메일 보관 파일, 게임 저장 데이터처럼 앱에 따라 별도로 보관되는 항목도 점검한다."
+      ],
+      [
+        "복구 키와 계정 접근 수단 확보",
+        "장치 암호화를 사용한다면 BitLocker 복구 키를 별도로 확보하고 Microsoft 계정에 다른 기기에서 로그인할 수 있는지 확인한다. 인증 앱이나 복구 코드도 초기화 전에 준비한다."
+      ],
+      [
+        "백업 파일 열어 보고 초기화 선택",
+        "외장 저장장치에 복사한 문서와 사진을 직접 열어 손상 여부를 확인한다. 설정의 시스템 복구에서 PC 초기화를 선택하되 내 파일 유지와 모든 항목 제거의 차이를 먼저 읽는다."
+      ]
+    ],
+    "alternative": "Windows 백업을 이용할 수도 있지만 동기화가 완료되지 않은 파일이나 앱별 로컬 데이터를 별도로 확인해야 한다.",
+    "toolIntro": "Microsoft 공식 PC 초기화 안내에서 사용할 초기화 옵션과 복구 환경 진입 절차를 확인할 수 있다.",
+    "limits": "내 파일 유지도 완전한 백업이 아니다. 디스크 고장이나 암호화 문제로 복구가 실패할 수 있으므로 다른 장치에서 백업을 검사한다.",
+    "faq": [
+      [
+        "초기화하면 설치한 프로그램도 남아 있나요?",
+        "내 파일 유지로 초기화하더라도 설치한 프로그램과 일부 설정은 제거될 수 있으므로 재설치 방법과 라이선스를 확보한다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to recover an unsaved Word document on Windows",
+    "description": "Locate AutoRecover drafts, recover unsaved Word documents and keep a separate copy before attempting further repairs.",
+    "problem": "A crash or accidental close can leave a temporary recovery file even when the intended document was never saved. Recovery depends on whether Word created and retained a usable draft.",
+    "steps": [
+      [
+        "Check the document recovery pane",
+        "Restart Word and inspect any Document Recovery entries. Open the most recent plausible draft and compare its content with what you remember editing. Save a separate copy immediately."
+      ],
+      [
+        "Look for an unsaved document",
+        "In desktop Word, open File, Info, Manage Document, then Recover Unsaved Documents if available. Select the relevant recovered file and save it with a new name in a known folder."
+      ],
+      [
+        "Review saved versions for cloud files",
+        "If the document was saved to OneDrive or SharePoint, inspect its version history instead of relying only on local temporary files. Compare the content before restoring a previous version."
+      ]
+    ],
+    "alternative": "An existing local backup or a previous version from cloud storage may be more useful than a temporary recovery file if the latest draft is incomplete.",
+    "toolIntro": "Use Microsoft's Word recovery guide to distinguish a never-saved document from an earlier saved version and choose the appropriate recovery command.",
+    "limits": "AutoRecover does not preserve every keystroke. If recovery was disabled or temporary data was deleted, there may be no file to restore.",
+    "faq": [
+      [
+        "Can Word recover every document after a crash?",
+        "No. The available draft depends on AutoRecover settings, elapsed time and whether the recovery file survived."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft 지원",
+      "url": "https://support.microsoft.com/ko-kr/windows/experience/backup-recovery/reset-your-pc",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/word/recover-an-earlier-version-of-a-word-file",
+      "locale": "en"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "android-iphone-migration-photo-import",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "privacy",
+  "independent_locales": true,
+  "ko": {
+    "title": "갤럭시에서 아이폰으로 연락처와 사진 옮기는 방법",
+    "description": "iOS로 이동 앱을 사용해 새 아이폰 초기 설정 중 연락처와 사진을 옮기고 전송 누락 여부를 확인합니다.",
+    "problem": "새 아이폰으로 변경할 때 사진과 연락처가 자동으로 전부 복사된다고 생각하면 일부 데이터가 누락될 수 있다. 두 기기의 설정과 저장 공간을 먼저 확인한다.",
+    "steps": [
+      [
+        "두 기기 준비하고 저장공간 확인",
+        "갤럭시의 중요 데이터를 별도로 백업하고 아이폰에 필요한 공간이 있는지 확인한다. 양쪽 기기를 충전기에 연결하고 전송 중에는 연결이 끊기지 않도록 준비한다."
+      ],
+      [
+        "아이폰 초기 설정에서 전송 시작",
+        "새 아이폰의 앱 및 데이터 전송 단계에서 Android 기기에서 전송하는 옵션을 선택한다. 갤럭시에서 iOS로 이동 앱을 실행하고 화면에 표시된 연결 코드를 사용한다."
+      ],
+      [
+        "전송 완료까지 기다린 후 자료 확인",
+        "아이폰에서 전송 진행 표시가 끝날 때까지 두 기기를 그대로 둔다. 설정 완료 후 연락처 목록과 사진, 동영상이 제대로 열리는지 확인한 다음 기존 기기의 데이터를 정리한다."
+      ]
+    ],
+    "alternative": "이미 아이폰 설정을 끝낸 상태라면 모든 내용을 지우고 다시 설정할지, 사진과 연락처를 개별적으로 옮길지 먼저 결정한다.",
+    "toolIntro": "Apple 공식 Android 이동 안내에는 전송 가능한 항목과 연결 실패 시 확인해야 할 설정이 설명되어 있다.",
+    "limits": "앱 내부 데이터와 인증 정보는 개별 서비스의 이전 정책에 따라 누락될 수 있다. 이전 기기를 바로 초기화하지 않는다.",
+    "faq": [
+      [
+        "이미 설정한 아이폰에서도 같은 방식으로 옮길 수 있나요?",
+        "초기 설정 단계에서 사용하는 이동 절차이므로 설정이 끝났다면 초기화 또는 수동 이전 방법을 검토해야 한다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to transfer photos from iPhone to Windows without iTunes",
+    "description": "Import iPhone photos with a USB cable and Windows Photos, handle trust prompts and check for cloud-only originals before copying.",
+    "problem": "An iPhone connected to a Windows PC may show no photos if the device is locked, the computer has not been trusted or originals are only available in iCloud.",
+    "steps": [
+      [
+        "Prepare the Windows PC and unlock the iPhone",
+        "Install Apple's Apple Devices app from the Microsoft Store as recommended in Apple's transfer instructions. Connect the phone using a data-capable USB cable, unlock it and respond to the trust prompt."
+      ],
+      [
+        "Import the available photos",
+        "Open the Photos app on Windows, choose its import function and select the connected device. Review the items and destination rather than assuming every photo will be copied to the same folder."
+      ],
+      [
+        "Handle iCloud originals and verify the files",
+        "If iCloud Photos uses optimized storage, download full-resolution originals to the phone before USB import or use an appropriate iCloud method. Open copied images and videos on the PC before removing anything from the phone."
+      ]
+    ],
+    "alternative": "If a USB transfer is impractical, use iCloud Photos for Windows or download selected originals through iCloud's supported interface.",
+    "toolIntro": "Apple's photo transfer documentation covers the Apple Devices app, trust prompts and the original-resolution requirement for Windows imports.",
+    "limits": "The import tool cannot copy files unavailable locally on the phone. Unsupported formats or interrupted connections can also cause incomplete transfers.",
+    "faq": [
+      [
+        "Why does Windows show only some iPhone photos?",
+        "The missing items may be cloud-only originals or may not have been accessible while the phone was connected. Review synchronization and trust settings."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Apple 지원",
+      "url": "https://support.apple.com/en-us/118670",
+      "locale": "ko"
+    },
+    {
+      "name": "Apple Support",
+      "url": "https://support.apple.com/en-ke/120267",
+      "locale": "en"
+    }
+  ]
+}
