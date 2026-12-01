@@ -1,0 +1,16 @@
+{
+  "slug": "world-map-quiz",
+  "project": "tb-world-map-quiz",
+  "title": "세계지도 지리 학습 게임",
+  "title_en": "World Map Quiz – Learn Countries by Continent",
+  "description": "대륙별 지도에서 국가와 지역을 선택하며 이름과 위치를 익히고 오답을 복습하는 지리 퀴즈입니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

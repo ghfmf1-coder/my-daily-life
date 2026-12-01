@@ -360,6 +360,13 @@
       ]
     },
     {
+      "siteId": "tb-minecraft-skin-editor",
+      "url": "https://abreda.com/tools/minecraft-skin-editor/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-move-evidence",
       "url": "https://abreda.com/tools/move-evidence/",
       "origins": [
@@ -787,6 +794,13 @@
       "url": "https://abreda.com/tools/worktime-analyzer/",
       "origins": [
         "https://tb-worktime-analyzer.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-world-map-quiz",
+      "url": "https://abreda.com/tools/world-map-quiz/",
+      "origins": [
+        "https://abreda.com"
       ]
     }
   ]

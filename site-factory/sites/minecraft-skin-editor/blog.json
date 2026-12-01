@@ -1,0 +1,64 @@
+{
+  "slug": "minecraft-skin-editor-guide",
+  "type": "tool",
+  "tool": "minecraft-skin-editor",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "마인크래프트 3D 스킨 제작기 사용법과 활용 방법",
+    "description": "64×64 PNG 스킨을 불러와 픽셀 단위로 색칠하고 클래식 캐릭터의 3D 미리보기를 확인하며 파일을 저장합니다.",
+    "problem": "64×64 픽셀의 PNG 스킨 파일을 선택하면 원본 픽셀을 편집 화면에 표시합니다. 파일이 없다면 기본 클래식 스킨에서 시작해 직접 색을 지정할 수 있습니다.",
+    "steps": [
+      [
+        "기존 PNG 스킨 불러오기",
+        "64×64 픽셀의 PNG 스킨 파일을 선택하면 원본 픽셀을 편집 화면에 표시합니다. 파일이 없다면 기본 클래식 스킨에서 시작해 직접 색을 지정할 수 있습니다."
+      ],
+      [
+        "픽셀 단위 색칠 및 지우기",
+        "색상을 선택하고 편집 영역의 원하는 칸을 클릭하거나 드래그하세요. 지우개를 선택하면 투명 픽셀을 만들 수 있으며 실행 취소 버튼은 이전 편집 상태를 복구합니다."
+      ],
+      [
+        "캐릭터 미리보기 확인 및 저장",
+        "회전 각도 슬라이더를 움직여 캐릭터의 앞면과 뒷면을 확인하고 두 번째 레이어의 표시 여부를 전환하세요. 완성한 스킨은 64×64 PNG 파일로 내려받을 수 있습니다."
+      ]
+    ],
+    "alternative": "결과를 별도로 보존하고 공식 지도나 게임에서 제공하는 원본 자료와 비교하여 필요한 부분을 확인하세요.",
+    "toolIntro": "아래 도구에서 설정을 바꾸고 결과를 직접 확인해 보세요. 제한 사항을 함께 읽고 목적에 맞게 활용하세요.",
+    "limits": "클래식 4픽셀 팔 모델의 64×64 PNG만 지원합니다. 슬림 팔이나 구형 64×32 스킨은 지원하지 않으며 실제 게임 내 조명과 애니메이션은 재현하지 않습니다.",
+    "faq": [
+      [
+        "모든 환경과 자료에서 동일하게 사용할 수 있나요?",
+        "클래식 4픽셀 팔 모델의 64×64 PNG만 지원합니다. 슬림 팔이나 구형 64×32 스킨은 지원하지 않으며 실제 게임 내 조명과 애니메이션은 재현하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Minecraft 3D Skin Editor – Create and Export PNG – How to use and practice",
+    "description": "Paint, import and export 64×64 PNG skins with a rotatable three-dimensional classic character preview and an optional overlay layer.",
+    "problem": "Choose a 64 by 64 pixel PNG skin file to load its original pixels onto the editing canvas. If you do not have a file, start with the supplied simple classic skin and choose your own colors.",
+    "steps": [
+      [
+        "Import an existing PNG skin",
+        "Choose a 64 by 64 pixel PNG skin file to load its original pixels onto the editing canvas. If you do not have a file, start with the supplied simple classic skin and choose your own colors."
+      ],
+      [
+        "Paint pixels and erase unwanted areas",
+        "Choose a color, then click or drag across the texture grid. Use the eraser to make a pixel transparent and the undo button to restore an earlier editing state. The character preview follows the texture."
+      ],
+      [
+        "Inspect the character and export the skin",
+        "Move the rotation slider to inspect the front, sides and back of the character. Toggle the outer skin layer to compare the appearance. Export your completed work as a 64 by 64 PNG file."
+      ]
+    ],
+    "alternative": "Keep your original work and compare results with an authoritative map or the original game documentation when accuracy is important.",
+    "toolIntro": "Try the interactive tool below and inspect its output. Review the documented limitations before relying on it for your intended purpose.",
+    "limits": "Only the classic four-pixel-wide arm model and 64 by 64 PNG skins are supported. Slim-arm and legacy 64 by 32 skins, game lighting and animations are not supported.",
+    "faq": [
+      [
+        "Can I use this tool with every possible dataset?",
+        "Only the classic four-pixel-wide arm model and 64 by 64 PNG skins are supported. Slim-arm and legacy 64 by 32 skins, game lighting and animations are not supported."
+      ]
+    ]
+  }
+}

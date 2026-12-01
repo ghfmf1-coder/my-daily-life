@@ -1,0 +1,64 @@
+{
+  "slug": "world-map-quiz-guide",
+  "type": "tool",
+  "tool": "world-map-quiz",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "세계지도 지리 학습 게임 사용법과 활용 방법",
+    "description": "대륙별 지도에서 국가와 지역을 선택하며 이름과 위치를 익히고 오답을 복습하는 지리 퀴즈입니다.",
+    "problem": "학습할 대륙을 선택하면 해당 대륙의 지형에 맞춰 지도 범위가 조정됩니다. 전 세계 모드에서는 모든 대륙의 국가 및 지역을 함께 학습합니다.",
+    "steps": [
+      [
+        "대륙 선택과 지도 범위 확인",
+        "학습할 대륙을 선택하면 해당 대륙의 지형에 맞춰 지도 범위가 조정됩니다. 전 세계 모드에서는 모든 대륙의 국가 및 지역을 함께 학습합니다."
+      ],
+      [
+        "문제의 국가나 지역을 지도에서 선택",
+        "화면 위에 표시되는 이름에 해당하는 지도 영역을 누르세요. 마우스나 터치 대신 선택 목록을 사용할 수도 있으며 정답 여부가 즉시 표시됩니다."
+      ],
+      [
+        "오답 기록을 확인하고 다시 학습",
+        "한 문제에 대한 오답은 별도로 기록됩니다. 다음 버튼으로 새 문제를 풀고 오답 목록을 확인해 놓쳤던 국가와 지역의 위치를 반복해서 익히세요."
+      ]
+    ],
+    "alternative": "결과를 별도로 보존하고 공식 지도나 게임에서 제공하는 원본 자료와 비교하여 필요한 부분을 확인하세요.",
+    "toolIntro": "아래 도구에서 설정을 바꾸고 결과를 직접 확인해 보세요. 제한 사항을 함께 읽고 목적에 맞게 활용하세요.",
+    "limits": "Natural Earth 1:110m 지도에 포함된 국가와 지역만 제공합니다. 작은 섬이나 미소국가는 생략될 수 있으며 경계 표시는 영유권에 대한 입장을 의미하지 않습니다.",
+    "faq": [
+      [
+        "모든 환경과 자료에서 동일하게 사용할 수 있나요?",
+        "Natural Earth 1:110m 지도에 포함된 국가와 지역만 제공합니다. 작은 섬이나 미소국가는 생략될 수 있으며 경계 표시는 영유권에 대한 입장을 의미하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "World Map Quiz – Learn Countries by Continent – How to use and practice",
+    "description": "Learn countries and territories by continent using a clickable world map, score tracking and a review of incorrect answers.",
+    "problem": "Select a continent to fit the map to that region, or choose the world view to practice locations across all inhabited continents. The quiz uses the same geographic data for every language.",
+    "steps": [
+      [
+        "Choose a continent and inspect its map",
+        "Select a continent to fit the map to that region, or choose the world view to practice locations across all inhabited continents. The quiz uses the same geographic data for every language."
+      ],
+      [
+        "Identify the named country or territory",
+        "Click or tap the region matching the displayed name. You can also use the accessible selection list instead of pointing at the map. The tool immediately reports whether your selection was correct."
+      ],
+      [
+        "Review mistakes and practice again",
+        "Incorrect selections are recorded with the expected answer. Move to the next question and review the mistakes to reinforce the locations you missed. Reset to begin a fresh session."
+      ]
+    ],
+    "alternative": "Keep your original work and compare results with an authoritative map or the original game documentation when accuracy is important.",
+    "toolIntro": "Try the interactive tool below and inspect its output. Review the documented limitations before relying on it for your intended purpose.",
+    "limits": "The quiz includes only features represented in Natural Earth's 1:110m dataset. Small islands and states may be omitted. Displayed boundaries are not a statement about sovereignty.",
+    "faq": [
+      [
+        "Can I use this tool with every possible dataset?",
+        "The quiz includes only features represented in Natural Earth's 1:110m dataset. Small islands and states may be omitted. Displayed boundaries are not a statement about sovereignty."
+      ]
+    ]
+  }
+}

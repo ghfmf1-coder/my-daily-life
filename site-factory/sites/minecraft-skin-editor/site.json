@@ -1,0 +1,16 @@
+{
+  "slug": "minecraft-skin-editor",
+  "project": "tb-minecraft-skin-editor",
+  "title": "마인크래프트 3D 스킨 제작기",
+  "title_en": "Minecraft 3D Skin Editor – Create and Export PNG",
+  "description": "64×64 PNG 스킨을 불러와 픽셀 단위로 색칠하고 클래식 캐릭터의 3D 미리보기를 확인하며 파일을 저장합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
