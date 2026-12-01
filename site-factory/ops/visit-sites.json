@@ -444,6 +444,20 @@
       ]
     },
     {
+      "siteId": "tb-random-wheel-spinner",
+      "url": "https://abreda.com/tools/random-wheel-spinner/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-reaction-time-test",
+      "url": "https://abreda.com/tools/reaction-time-test/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-reading-time-calculator",
       "url": "https://abreda.com/tools/reading-time-calculator/",
       "origins": [
@@ -462,6 +476,13 @@
       "url": "https://abreda.com/tools/recurring-payment-finder/",
       "origins": [
         "https://tb-recurring-payment-finder.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-regex-tester",
+      "url": "https://abreda.com/tools/regex-tester/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -578,6 +599,13 @@
       "url": "https://abreda.com/tools/subtitle-sync-studio/",
       "origins": [
         "https://tb-subtitle-sync-studio.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-sudoku-solver",
+      "url": "https://abreda.com/tools/sudoku-solver/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -717,34 +745,6 @@
       "url": "https://abreda.com/tools/worktime-analyzer/",
       "origins": [
         "https://tb-worktime-analyzer.pages.dev"
-      ]
-    },
-    {
-      "siteId": "tb-random-wheel-spinner",
-      "url": "https://abreda.com/tools/random-wheel-spinner/",
-      "origins": [
-        "https://abreda.com"
-      ]
-    },
-    {
-      "siteId": "tb-reaction-time-test",
-      "url": "https://abreda.com/tools/reaction-time-test/",
-      "origins": [
-        "https://abreda.com"
-      ]
-    },
-    {
-      "siteId": "tb-regex-tester",
-      "url": "https://abreda.com/tools/regex-tester/",
-      "origins": [
-        "https://abreda.com"
-      ]
-    },
-    {
-      "siteId": "tb-sudoku-solver",
-      "url": "https://abreda.com/tools/sudoku-solver/",
-      "origins": [
-        "https://abreda.com"
       ]
     }
   ]
