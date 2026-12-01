@@ -1,0 +1,64 @@
+{
+  "slug": "reaction-time-test-guide",
+  "type": "tool",
+  "tool": "reaction-time-test",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "반응속도 테스트 사용법과 결과 확인 방법",
+    "description": "화면이 바뀌는 순간 누르는 방식으로 반응시간을 반복 측정하고 중앙값과 기록을 비교합니다.",
+    "problem": "화면 밝기와 입력 장치를 일정하게 유지하고 다른 탭이나 무거운 프로그램을 닫습니다. 초록색 신호를 보기 전에는 버튼을 누르지 않습니다.",
+    "steps": [
+      [
+        "같은 환경에서 측정하기",
+        "화면 밝기와 입력 장치를 일정하게 유지하고 다른 탭이나 무거운 프로그램을 닫습니다. 초록색 신호를 보기 전에는 버튼을 누르지 않습니다."
+      ],
+      [
+        "여러 번 반복하여 기록하기",
+        "초록색으로 변하면 가능한 한 빠르게 버튼을 누릅니다. 신호 대기 시간은 매번 달라지므로 일정한 리듬으로 미리 누르는 행동은 측정값에 포함하지 않습니다."
+      ],
+      [
+        "중앙값으로 비교하기",
+        "여러 차례 측정하고 중앙값을 확인합니다. 중앙값은 매우 빠르거나 느린 한 번의 결과가 전체 기록을 과도하게 바꾸는 것을 줄입니다. 기기나 입력 방식이 바뀌면 별도로 기록하세요."
+      ]
+    ],
+    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "limits": "디스플레이 주사율, 입력 장치, 브라우저와 운영체제의 처리 지연이 포함됩니다. 의학적 평가나 전문 경기 능력의 판정에는 사용할 수 없습니다.",
+    "faq": [
+      [
+        "모든 환경에서 결과가 항상 동일한가요?",
+        "디스플레이 주사율, 입력 장치, 브라우저와 운영체제의 처리 지연이 포함됩니다. 의학적 평가나 전문 경기 능력의 판정에는 사용할 수 없습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Reaction Time Test – How to use and interpret results",
+    "description": "Measure visual reaction time with randomized signals, track early clicks and compare repeated trials using the median.",
+    "problem": "Use the same input device and display configuration across trials. Close demanding applications and keep the test visible. Do not click before the signal changes.",
+    "steps": [
+      [
+        "Keep the test environment consistent",
+        "Use the same input device and display configuration across trials. Close demanding applications and keep the test visible. Do not click before the signal changes."
+      ],
+      [
+        "Collect multiple valid trials",
+        "Click as quickly as possible after the button turns green. The delay is randomized; clicking before the visual signal cancels the attempt instead of recording a time."
+      ],
+      [
+        "Compare the median rather than a single record",
+        "Repeat the measurement and use the median of the valid trials. It is less sensitive to isolated unusually fast or slow results than the mean. Compare results only under similar device conditions."
+      ]
+    ],
+    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
+    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "limits": "Display refresh, input hardware and browser scheduling affect the measured time. This is not a medical or professional athletic assessment.",
+    "faq": [
+      [
+        "Does the tool produce identical results in every environment?",
+        "Display refresh, input hardware and browser scheduling affect the measured time. This is not a medical or professional athletic assessment."
+      ]
+    ]
+  }
+}

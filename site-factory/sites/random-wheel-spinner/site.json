@@ -1,0 +1,16 @@
+{
+  "slug": "random-wheel-spinner",
+  "project": "tb-random-wheel-spinner",
+  "title": "랜덤 룰렛 돌리기",
+  "description": "이름과 가중치를 입력하고 무작위로 당첨자를 뽑는 온라인 룰렛입니다. 당첨자 제외와 추첨 기록을 지원합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Spin the Wheel – Random Name Picker",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

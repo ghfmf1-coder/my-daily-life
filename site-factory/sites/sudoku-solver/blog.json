@@ -1,0 +1,64 @@
+{
+  "slug": "sudoku-solver-guide",
+  "type": "tool",
+  "tool": "sudoku-solver",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "스도쿠 풀이 및 정답 검사 사용법과 결과 확인 방법",
+    "description": "9×9 스도쿠 문제의 입력 오류, 해의 존재 여부와 복수 해를 검사하고 하나의 정답을 표시합니다.",
+    "problem": "문제에 처음부터 인쇄된 숫자를 해당 칸에 입력하고 나머지는 비워 둡니다. 같은 행, 열, 3×3 상자에 동일한 숫자가 이미 들어 있는지 먼저 확인합니다.",
+    "steps": [
+      [
+        "주어진 숫자만 입력하기",
+        "문제에 처음부터 인쇄된 숫자를 해당 칸에 입력하고 나머지는 비워 둡니다. 같은 행, 열, 3×3 상자에 동일한 숫자가 이미 들어 있는지 먼저 확인합니다."
+      ],
+      [
+        "풀이와 유일성 검사하기",
+        "도구는 후보가 적은 칸부터 탐색하며 가능한 숫자를 대입합니다. 해를 하나 찾은 뒤 두 번째 해가 존재하는지 확인하므로 단순히 정답을 출력하는 것과 달리 문제의 유일성도 검사합니다."
+      ],
+      [
+        "원래 단서와 채운 숫자 구분하기",
+        "결과에서 원래 입력한 숫자와 새로 채운 숫자는 다른 색으로 나타납니다. 잘못 입력한 단서를 수정한 뒤 다시 실행하면 수정한 단서를 기준으로 해를 탐색합니다."
+      ]
+    ],
+    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "limits": "표준 9×9 스도쿠만 지원합니다. 대각선이나 합계 조건이 추가된 변형 퍼즐은 지원하지 않으며 탐색 제한에 도달하면 유일성을 확정하지 않습니다.",
+    "faq": [
+      [
+        "모든 환경에서 결과가 항상 동일한가요?",
+        "표준 9×9 스도쿠만 지원합니다. 대각선이나 합계 조건이 추가된 변형 퍼즐은 지원하지 않으며 탐색 제한에 도달하면 유일성을 확정하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Sudoku Solver – Check and Solve a 9×9 Grid – How to use and interpret results",
+    "description": "Enter a nine-by-nine Sudoku puzzle, detect conflicting clues, solve the grid and check whether more than one solution exists.",
+    "problem": "Copy the printed digits into the corresponding cells and leave unknown cells empty. Look for accidental repeated digits in a row, column or three-by-three box before solving.",
+    "steps": [
+      [
+        "Enter only the original clues",
+        "Copy the printed digits into the corresponding cells and leave unknown cells empty. Look for accidental repeated digits in a row, column or three-by-three box before solving."
+      ],
+      [
+        "Solve and test uniqueness",
+        "The solver explores cells with the fewest available candidates first. After locating one solution it searches for a second, so it can distinguish a unique puzzle from one with multiple completions."
+      ],
+      [
+        "Separate original clues from solved cells",
+        "Original entries and solver-filled values use different colors. Edit an incorrect clue and run the solver again to solve from the revised set of original givens rather than the previous solution."
+      ]
+    ],
+    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
+    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "limits": "Only standard nine-by-nine Sudoku is supported. Diagonal and cage-sum variants are excluded, and an exceeded search limit does not establish uniqueness.",
+    "faq": [
+      [
+        "Does the tool produce identical results in every environment?",
+        "Only standard nine-by-nine Sudoku is supported. Diagonal and cage-sum variants are excluded, and an exceeded search limit does not establish uniqueness."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "sudoku-solver",
+  "project": "tb-sudoku-solver",
+  "title": "스도쿠 풀이 및 정답 검사",
+  "description": "9×9 스도쿠 문제의 입력 오류, 해의 존재 여부와 복수 해를 검사하고 하나의 정답을 표시합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Sudoku Solver – Check and Solve a 9×9 Grid",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

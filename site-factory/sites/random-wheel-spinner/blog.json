@@ -1,0 +1,64 @@
+{
+  "slug": "random-wheel-spinner-guide",
+  "type": "tool",
+  "tool": "random-wheel-spinner",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "랜덤 룰렛 돌리기 사용법과 결과 확인 방법",
+    "description": "이름과 가중치를 입력하고 무작위로 당첨자를 뽑는 온라인 룰렛입니다. 당첨자 제외와 추첨 기록을 지원합니다.",
+    "problem": "추첨에 참여할 이름을 한 줄에 하나씩 입력합니다. 이름이 반복되면 별개의 항목으로 취급되므로 같은 사람에게 여러 기회를 주려는 의도가 아니라면 중복을 제거해야 합니다.",
+    "steps": [
+      [
+        "항목 입력과 중복 확인",
+        "추첨에 참여할 이름을 한 줄에 하나씩 입력합니다. 이름이 반복되면 별개의 항목으로 취급되므로 같은 사람에게 여러 기회를 주려는 의도가 아니라면 중복을 제거해야 합니다."
+      ],
+      [
+        "가중치 설정과 당첨자 제외",
+        "모두 같은 확률을 원할 때는 이름만 입력합니다. 이름 뒤에 세로줄과 양수를 넣으면 그 숫자가 가중치가 됩니다. 당첨자 제외를 선택하면 다음 추첨에서 해당 항목을 제외합니다."
+      ],
+      [
+        "결과 기록과 공정성 확인",
+        "룰렛의 애니메이션은 당첨 결과를 시각화합니다. 브라우저의 난수 기능을 이용해 먼저 결과를 선택하고 그 결과에 맞춰 회전합니다. 중요한 추첨이라면 참여 목록과 가중치를 사전에 공개하고 결과도 별도로 보존하세요."
+      ]
+    ],
+    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "limits": "이 도구는 독립적으로 검증된 경품 추첨 시스템이 아닙니다. 브라우저를 닫으면 화면의 추첨 기록이 사라지므로 중요한 기록은 별도로 보존하세요.",
+    "faq": [
+      [
+        "모든 환경에서 결과가 항상 동일한가요?",
+        "이 도구는 독립적으로 검증된 경품 추첨 시스템이 아닙니다. 브라우저를 닫으면 화면의 추첨 기록이 사라지므로 중요한 기록은 별도로 보존하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Spin the Wheel – Random Name Picker – How to use and interpret results",
+    "description": "Spin a weighted random wheel for names, classroom choices or giveaways, remove winners and keep a local draw history.",
+    "problem": "Put one name on each line. Repeating a name creates separate entries, so remove accidental duplicates before drawing unless multiple entries are intentional.",
+    "steps": [
+      [
+        "Enter and review the participant list",
+        "Put one name on each line. Repeating a name creates separate entries, so remove accidental duplicates before drawing unless multiple entries are intentional."
+      ],
+      [
+        "Choose equal or weighted chances",
+        "Leave out the weight for equal chances. To set a weight, add a vertical bar and a positive number after a name. Enable winner removal to draw without replacement."
+      ],
+      [
+        "Keep a record of the drawing",
+        "The animation visualizes a result selected using the browser's cryptographic random number generator. For consequential drawings, publish the rules and weights beforehand and retain a separate record of the results."
+      ]
+    ],
+    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
+    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "limits": "This is not an independently audited giveaway service. The on-screen history is not permanent, so save consequential results separately.",
+    "faq": [
+      [
+        "Does the tool produce identical results in every environment?",
+        "This is not an independently audited giveaway service. The on-screen history is not permanent, so save consequential results separately."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "regex-tester",
+  "project": "tb-regex-tester",
+  "title": "정규표현식 테스트",
+  "description": "JavaScript 정규표현식의 매칭 위치, 캡처 그룹, 치환 결과를 실제 문자열에서 확인합니다.",
+  "approved": true,
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "deploy_mode": "hub_only",
+  "title_en": "Online Regex Tester",
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

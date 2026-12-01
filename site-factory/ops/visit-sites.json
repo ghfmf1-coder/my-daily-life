@@ -718,6 +718,34 @@
       "origins": [
         "https://tb-worktime-analyzer.pages.dev"
       ]
+    },
+    {
+      "siteId": "tb-random-wheel-spinner",
+      "url": "https://abreda.com/tools/random-wheel-spinner/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-reaction-time-test",
+      "url": "https://abreda.com/tools/reaction-time-test/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-regex-tester",
+      "url": "https://abreda.com/tools/regex-tester/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-sudoku-solver",
+      "url": "https://abreda.com/tools/sudoku-solver/",
+      "origins": [
+        "https://abreda.com"
+      ]
     }
   ]
 }

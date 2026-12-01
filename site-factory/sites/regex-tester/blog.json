@@ -1,0 +1,64 @@
+{
+  "slug": "regex-tester-guide",
+  "type": "tool",
+  "tool": "regex-tester",
+  "status": "reviewed",
+  "published": "2026-12-01",
+  "category": "knowledge",
+  "ko": {
+    "title": "정규표현식 테스트 사용법과 결과 확인 방법",
+    "description": "JavaScript 정규표현식의 매칭 위치, 캡처 그룹, 치환 결과를 실제 문자열에서 확인합니다.",
+    "problem": "처리하려는 문자열의 정상 사례와 예외 사례를 함께 넣습니다. 정규표현식은 JavaScript 문법을 기준으로 하며 슬래시 구분자를 입력할 필요가 없습니다.",
+    "steps": [
+      [
+        "실제 입력 예시로 패턴 만들기",
+        "처리하려는 문자열의 정상 사례와 예외 사례를 함께 넣습니다. 정규표현식은 JavaScript 문법을 기준으로 하며 슬래시 구분자를 입력할 필요가 없습니다."
+      ],
+      [
+        "플래그와 캡처 그룹 확인하기",
+        "여러 일치를 찾을 때는 g 플래그를 사용합니다. 대소문자를 구분하지 않으려면 i를 선택합니다. 결과 목록에서 일치 문자열의 시작 위치와 괄호로 캡처된 값을 확인하세요."
+      ],
+      [
+        "치환 결과를 먼저 검토하기",
+        "치환 문자열에서 달러 기호와 그룹 번호를 사용하면 캡처한 값을 재사용할 수 있습니다. 실제 파일을 변경하기 전에 정상 사례뿐 아니라 공백, 빈 문자열, 잘못된 형식이 포함된 예시도 시험하세요."
+      ]
+    ],
+    "alternative": "중요한 결과는 원본 입력값과 함께 별도 기록하고, 다른 환경에서 다시 실행할 경우 조건을 동일하게 유지하세요.",
+    "toolIntro": "아래 도구에서 실제 입력값을 변경하고 실행해 보세요. 결과를 확인한 다음 입력 오류가 없는지 다시 검토할 수 있습니다.",
+    "limits": "JavaScript 정규표현식만 지원합니다. Python이나 PCRE의 일부 문법은 다르며 매우 복잡한 패턴은 별도 실행 스레드의 시간 제한으로 중단됩니다.",
+    "faq": [
+      [
+        "모든 환경에서 결과가 항상 동일한가요?",
+        "JavaScript 정규표현식만 지원합니다. Python이나 PCRE의 일부 문법은 다르며 매우 복잡한 패턴은 별도 실행 스레드의 시간 제한으로 중단됩니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Online Regex Tester – How to use and interpret results",
+    "description": "Test JavaScript regular expressions with match positions, capture groups and replacement previews in a time-limited worker.",
+    "problem": "Include valid inputs and examples that must not match. The tool accepts JavaScript regular expression syntax without the surrounding slash delimiters used in source code.",
+    "steps": [
+      [
+        "Prepare representative test strings",
+        "Include valid inputs and examples that must not match. The tool accepts JavaScript regular expression syntax without the surrounding slash delimiters used in source code."
+      ],
+      [
+        "Inspect flags and capture groups",
+        "Use the global flag to inspect multiple matches and the ignore-case flag when case should not matter. Each result includes its starting index and captured groups, which help identify an overly broad pattern."
+      ],
+      [
+        "Preview replacements before modifying data",
+        "Use replacement references such as dollar sign followed by a group number to reuse captured text. Test edge cases, including empty strings, unusual punctuation and inputs that should remain unchanged, before running a replacement on real data."
+      ]
+    ],
+    "alternative": "For important results, save the original input along with the output and keep the same conditions when repeating the process.",
+    "toolIntro": "Use the interactive tool below with your own inputs. Review the results and check the original values before relying on the output.",
+    "limits": "The tool uses JavaScript syntax, not Python or PCRE. A separate worker stops patterns that exceed the time limit, and result sizes are capped.",
+    "faq": [
+      [
+        "Does the tool produce identical results in every environment?",
+        "The tool uses JavaScript syntax, not Python or PCRE. A separate worker stops patterns that exceed the time limit, and result sizes are capped."
+      ]
+    ]
+  }
+}
