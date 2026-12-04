@@ -1,3 +1,7 @@
+# 2026-12-04 하루한칸 공개 카탈로그 정리
+
+- 2026-12-04 11:29 KST [아브레다 한국어 홈](https://abreda.com/)과 [영어 홈](https://abreda.com/en/)의 HTTP 200 및 하루한칸 실행 링크 제거를 확인했습니다. 공통 홈 카드 생성기에서 종료된 서비스만 제외했습니다. [수정 커밋](https://github.com/ghfmf1-coder/my-daily-life/commit/4dded35ae12aaca8716a0653eae3136428540d05), [허브 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/47251712227) 성공. 종료 안내 페이지, 기존 기록, 데이터베이스 및 다른 프로젝트는 변경하지 않았습니다.
+
 # 2026-11-30 아브레다 대표 URL 복구
 
 - 11:28 KST [Google URL Inspection](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/46341080797/job/141592653189)에서 Google은 자막 싱크 도구의 이전 Pages URL을 선택했습니다. 페이지에서 지정한 대표 URL은 아브레다 주소였지만 이전 주소도 HTTP 200으로 응답했습니다. 아브레다 자막 싱크와 단체 주문 합계 URL은 발견 후 미색인 상태이며 검사 응답에는 크롤링 시각 및 선택 대표 URL이 없습니다.
