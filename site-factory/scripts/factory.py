@@ -230,7 +230,8 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
             blocks=[]
             titles={}
             for site in items:
-                if site['slug'] == 'toolbox-hub':
+                # A retired legacy app can still exist in marketing and historical records.
+                if site['slug'] in {'toolbox-hub', 'my-daily-life'}:
                     continue
                 # Keep language-specific catalogues separate; never show untranslated tools.
                 if language not in site.get('langs',[]):
