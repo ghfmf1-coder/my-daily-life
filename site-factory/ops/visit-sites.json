@@ -138,6 +138,13 @@
       ]
     },
     {
+      "siteId": "tb-csv-file-splitter",
+      "url": "https://abreda.com/tools/csv-file-splitter/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-cut-plan-optimizer",
       "url": "https://abreda.com/tools/cut-plan-optimizer/",
       "origins": [
@@ -460,6 +467,13 @@
     {
       "siteId": "tb-prorated-rent-calculator",
       "url": "https://abreda.com/tools/prorated-rent-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-pto-accrual-calculator",
+      "url": "https://abreda.com/tools/pto-accrual-calculator/",
       "origins": [
         "https://abreda.com"
       ]

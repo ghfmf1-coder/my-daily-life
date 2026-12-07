@@ -1,0 +1,74 @@
+{
+  "slug": "compare-excel-workbook-versions",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "document",
+  "sources": [
+    {
+      "name": "Microsoft Support — Compare two versions of a workbook using Spreadsheet Compare",
+      "url": "https://support.microsoft.com/en-us/excel/compare-two-versions-of-a-workbook-by-using-spreadsheet-compare",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Compare Two Excel Files and Find Changed Cells",
+    "description": "Use Spreadsheet Compare where supported, review formula and value differences, and export a change report without overwriting either workbook.",
+    "problem": "Two copies of an inventory or reconciliation workbook can look identical at first glance while containing different formulas or values. Looking only at the last total can hide a row-level change. Compare preserved copies and first decide whether you need formula, formatting or value differences rather than trying to reconcile everything by eye.",
+    "steps": [
+      [
+        "Keep both workbook versions and identify the baseline",
+        "Save separate read-only copies of the original and revised workbook. Record which one came first and which was received later. Make sure the worksheets represent comparable periods or records; an inserted row or a rearranged sheet can produce many cell-position differences that are not necessarily data errors."
+      ],
+      [
+        "Check whether Spreadsheet Compare is installed",
+        "Microsoft documents Spreadsheet Compare for supported Windows enterprise Excel editions. Search for Spreadsheet Compare in the Windows Start menu. If it is not present, verify your Office edition with your administrator; the same utility may not be included in personal or Mac installations."
+      ],
+      [
+        "Run a side-by-side workbook comparison",
+        "Open Spreadsheet Compare and use its Compare Files command. Choose the older workbook in the comparison field and the updated workbook in the destination field, then run the comparison. If a file is password protected, follow Microsoft's workbook access instructions rather than removing security from an original."
+      ],
+      [
+        "Inspect the change types instead of just the highlighted count",
+        "Review the legend and the detailed results below the worksheet grids. Separate entered-value changes from formula and formatting differences. Hidden worksheets can also appear in the comparison. Inspect inserted rows and structural shifts against the workbook's business identifiers before deciding that a highlighted cell is an error."
+      ],
+      [
+        "Export the differences and preserve the source copies",
+        "Use Home and Export Results to save the comparison report in a separate workbook, or copy the comparison output for a review document. Record the source file names, versions and reviewer. Reopen the report and check a few known changes against both originals before relying on it."
+      ]
+    ],
+    "alternative": "If Spreadsheet Compare is unavailable, compare corresponding ranges in separate copies using cell-reference formulas, or reconcile rows by a stable unique ID with lookup functions. A value-only comparison will not establish that formulas, formatting, hidden sheets or VBA code are identical.",
+    "toolIntro": "This guide explains the documented Microsoft utility. ABREDA does not provide a full Excel workbook comparison tool in this article or upload the reader's workbooks.",
+    "limits": "Microsoft Support instructions checked December 7, 2026. Availability depends on the Office edition and platform. Cell-position comparisons can overreport changes after rows are inserted or sorted, and password-protected or unsupported files may not open. Do not upload confidential company records to unknown comparison services.",
+    "faq": [
+      [
+        "Can I compare two Excel files with the same filename?",
+        "Yes, Microsoft documents selecting files with the same name from different folders. Check the full paths and which version is the baseline before starting the comparison."
+      ]
+    ]
+  },
+  "media": {
+    "category": "document",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1779729686198-117c1307894d?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-desk-with-a-calculator-papers-eyeglasses-and-office-supplies-QV5VoI18Ld8",
+          "credit": "Berke Citak / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "계산기와 분석용 그래프 문서 및 안경",
+            "en": "Calculator, printed analytical charts and glasses"
+          },
+          "caption": {
+            "ko": "계산기와 분석용 그래프 문서 및 안경 — 주제 관련 예시 사진",
+            "en": "Calculator, printed analytical charts and glasses — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

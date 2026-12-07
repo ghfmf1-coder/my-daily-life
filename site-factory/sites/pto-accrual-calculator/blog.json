@@ -1,0 +1,118 @@
+{
+  "slug": "calculate-remaining-paid-time-off",
+  "type": "tool",
+  "tool": "pto-accrual-calculator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "회사 연차 잔여 일수와 시간 단위 휴가 계산하는 방법",
+    "description": "인사 시스템의 확정 연차 잔액과 회사가 승인한 추가 적립 및 사용 시간을 대조해 실제 휴가 계획을 세우는 방법입니다.",
+    "problem": "회사 휴가대장에는 연차를 일수로 표시하거나 시간으로 표시할 수 있습니다. 반차, 시간차 또는 근무시간 변경이 있으면 단순히 사용한 날짜 수를 세는 방식으로는 잔액이 맞지 않을 수 있습니다. 먼저 근로기준법상 발생한 연차와 회사가 실제 부여한 휴가 시간을 구분하고 확정 대장을 확인해야 합니다.",
+    "steps": [
+      [
+        "인사팀에서 현재 사용 가능한 연차 잔액을 확인합니다",
+        "입사일 또는 회계연도 기준인지 확인하고 회사가 실제 부여한 휴가와 이미 사용한 휴가를 대조합니다. 고용노동부 안내에 따르면 법정 연차에는 사업장 규모, 주 소정근로시간, 근속기간 및 출근율 요건이 있으므로 이 계산기에 임의의 법정 발생량을 넣지 않습니다."
+      ],
+      [
+        "하루 소정근로시간과 사용 단위를 기록합니다",
+        "회사에서 하루 연차로 차감하는 시간을 확인하고 반차 및 시간 단위 휴가의 처리 기준을 묻습니다. 교대근무 또는 근로시간 변경이 있을 때 하루 환산 기준이 동일한지 확인하세요. 휴가대장의 시간을 분 단위로 기록했다면 시간 단위로 바꾼 뒤 입력합니다."
+      ],
+      [
+        "추가 부여와 예정 사용량을 실제 회사 규정으로 입력합니다",
+        "추가 휴가가 매월 또는 정해진 기간별로 적립되는 제도가 있다면 적립 시간과 횟수를 넣습니다. 정기 적립이 없는 경우 추가 적립 시간은 영으로 입력합니다. 잔액 상한은 회사가 실제로 적용하는 경우에만 기재하고 적립 완료 뒤 사용하려는 시간과 하루 근무 시간을 입력합니다."
+      ],
+      [
+        "잔여 시간과 환산 일수를 확인하고 휴가를 신청합니다",
+        "계산 결과에 표시된 추가 적립, 사용 전 잔액, 최종 잔여 시간을 회사 기록과 비교합니다. 음수 잔액이 나오면 신청 가능 여부를 담당자에게 확인하세요. 중간에 사용이나 휴가 소멸이 있었다면 여러 기간으로 나누어 실제 발생 순서대로 다시 계산합니다."
+      ]
+    ],
+    "alternative": "엑셀에 기초 잔액, 부여 시간, 사용 시간과 소멸 시간을 날짜별로 기록하여 잔액을 누적할 수 있습니다. 법정 발생 일수 자체에 이견이 있는 경우에는 고용노동부 1350 또는 노무 상담에서 입사일과 근무기록을 근거로 확인하세요.",
+    "toolIntro": "회사에서 이미 확인한 휴가 적립 기준을 시간 단위로 입력하면 향후 사용 이후 잔여 시간과 근무일 환산 값을 계산합니다.",
+    "limits": "2026년 12월 7일 고용노동부 안내를 확인했습니다. 이 계산기는 법정 연차 발생량을 결정하지 않으며 회계연도 부여, 사용촉진, 미사용수당 또는 연차 소멸을 자동 적용하지 않습니다. 입력한 순서와 실제 회사의 차감 순서가 다르면 결과도 달라질 수 있습니다.",
+    "faq": [
+      [
+        "이 계산기로 법적으로 받을 연차 일수를 알 수 있나요?",
+        "아닙니다. 실제 인사 대장에 확인된 부여량과 회사의 적립 기준을 입력하는 보조 도구입니다. 법정 권리는 근속기간, 출근율, 소정근로시간 등 조건으로 별도 판단해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Calculate Your Remaining PTO Hours Before Requesting Leave",
+    "description": "Use your employer's actual PTO accrual policy and payroll balance to calculate remaining paid leave after planned time off.",
+    "problem": "A payroll statement may report an available PTO balance, while a vacation request is scheduled for a later pay period. Adding future accrual without checking a balance cap can overstate the hours available. U.S. federal wage-and-hour law does not itself create a general paid-vacation requirement; the actual employer policy and applicable state rules matter.",
+    "steps": [
+      [
+        "Find the confirmed opening balance in your HR portal",
+        "Use the most recent available PTO ledger or pay statement and check its effective date. Separate vacation PTO from sick leave, holiday hours or other restricted banks unless the policy combines them. Record the balance in hours, not calendar days."
+      ],
+      [
+        "Read the rate and timing in the employer's policy",
+        "Determine whether PTO accrues each pay period, each month, or only after specified conditions are met. Count the actual eligible periods from the opening-balance date through the intended leave date. Do not enter an annual grant as a per-period accrual amount."
+      ],
+      [
+        "Enter the relevant cap and planned usage",
+        "Input your opening hours, hours earned per period, number of periods, and planned hours to use after those accruals. Enter a cap only if it applies to the balance at that point. Set the workday conversion to your actual daily schedule; an eight-hour day may not match your shift."
+      ],
+      [
+        "Reconcile the projection before submitting the request",
+        "Check the result against the HR system and verify the date accrual becomes available. If you use leave or lose hours before future accrual is posted, calculate separate periods in sequence. Obtain approval through the employer's request process rather than treating a calculated balance as an approved vacation."
+      ]
+    ],
+    "alternative": "For irregular accrual or multiple leave requests, keep a chronological ledger of posted accrual, usage, expiration and transfers. Apply employer rounding and caps at each actual posting event rather than only at the final balance.",
+    "toolIntro": "The ABREDA tool calculates a simple opening-balance-plus-accrual-minus-usage projection and converts the final hours into equivalent workdays. It keeps inputs in the browser.",
+    "limits": "U.S. Department of Labor guidance checked December 7, 2026. The FLSA does not generally require paid vacation. State law, collective bargaining, public-sector rules and employer policies can change entitlement and treatment of unused hours. This calculation does not determine legal eligibility or grant approval.",
+    "faq": [
+      [
+        "Can I use the projected balance as proof my leave request is approved?",
+        "No. A projection only applies the entered policy inputs. The employer's official balance, accrual dates and approval process determine whether the request can be taken."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "고용노동부 1350 — 연차유급휴가 발생 기준",
+      "url": "https://1350.moel.go.kr/rtmview.do?id=1000325013",
+      "locale": "ko"
+    },
+    {
+      "name": "U.S. Department of Labor — Vacation Leave",
+      "url": "https://www.dol.gov/index.php/general/topic/benefits-leave/vacation_leave",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "daily",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1762341110466-7d493b93ab4c?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/woman-working-on-laptop-at-desk-with-notebooks-pzjeeyl5C38",
+          "credit": "Zulfugar Karimov / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트와 노트북을 이용해 사무 업무를 정리하는 사람",
+            "en": "Office worker organizing records with a laptop and notebooks"
+          },
+          "caption": {
+            "ko": "노트와 노트북을 이용해 사무 업무를 정리하는 사람 — 주제와 관련된 예시 사진",
+            "en": "Office worker organizing records with a laptop and notebooks — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1676287569661-5f2836a91c64?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-spiral-notebook-with-a-notepad-and-pen-on-top-of-it-VGAl6JCHlTY",
+          "credit": "Walls.io / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "날짜와 일정이 표시된 종이 계획 수첩",
+            "en": "Dated paper planner with a written schedule"
+          },
+          "caption": {
+            "ko": "날짜와 일정이 표시된 종이 계획 수첩 — 주제 관련 예시 사진",
+            "en": "Dated paper planner with a written schedule — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}
