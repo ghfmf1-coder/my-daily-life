@@ -54,7 +54,7 @@ class ConsumerTools(unittest.TestCase):
         self.assertEqual(len(original),14)
         ids=[]
         for post in posts:
-            for lang in ('ko','en'):
+            for lang in post['locales']:
                 photos=photo_set(post,lang)
                 ids.extend(q['url'].split('?')[0] for q in photos)
                 markup=head(lang,post)
