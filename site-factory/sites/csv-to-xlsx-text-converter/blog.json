@@ -1,0 +1,110 @@
+{
+  "slug": "convert-csv-to-xlsx-preserve-leading-zeros",
+  "type": "tool",
+  "tool": "csv-to-xlsx-text-converter",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "CSV 파일을 엑셀 XLSX로 변환하고 상품코드 앞자리 0 보존하는 방법",
+    "description": "업무 시스템의 UTF-8 CSV 자료를 Excel 통합문서로 바꾸되 숫자처럼 생긴 코드와 한글을 텍스트로 유지하는 절차입니다.",
+    "problem": "엑셀에서 CSV를 바로 열면 상품코드의 앞자리 0이 사라지거나 긴 식별번호가 숫자로 바뀔 수 있습니다. 파일 확장자만 XLSX로 변경하는 것은 실제 엑셀 통합문서를 만드는 것과 다릅니다. 원본 텍스트를 유지한 변환 후 필요한 열만 숫자로 처리하는 것이 안전합니다.",
+    "steps": [
+      [
+        "업무 시스템에서 UTF-8 CSV 원본을 확보합니다",
+        "주문 또는 재고 자료를 내보낼 때 쉼표로 구분된 UTF-8 CSV 형식을 선택합니다. 원본 파일을 따로 보관하고 줄바꿈이 있는 비고란은 정상적으로 따옴표 처리되어 있는지 확인하세요."
+      ],
+      [
+        "파일을 선택하고 실제 XLSX 통합문서를 생성합니다",
+        "파일 선택 또는 CSV 붙여넣기 중 한 가지를 이용해 실행합니다. 도구는 CSV 레코드의 각 필드를 읽어 XLSX의 한 개 워크시트에 텍스트 셀로 작성합니다. 다운로드 버튼에서 변환 파일을 내려받습니다."
+      ],
+      [
+        "엑셀에서 파일을 열어 필요한 열만 변환합니다",
+        "상품코드의 앞자리 0, 한글, 줄바꿈과 행 수를 원본과 대조합니다. 금액이나 수량처럼 연산에 필요한 열은 사본에서 올바른 숫자 형식으로 변환합니다. 원본의 모든 셀을 텍스트로 보존하므로 합계 함수 사용 전 데이터형을 확인해야 합니다."
+      ]
+    ],
+    "alternative": "엑셀의 텍스트 또는 CSV 가져오기에서 코드 열의 데이터 형식을 텍스트로 지정하고 다른 이름으로 저장에서 XLSX를 선택할 수도 있습니다.",
+    "toolIntro": "UTF-8 CSV를 로컬 브라우저에서 읽어 압축 패키지 형식의 실제 XLSX 통합문서를 생성합니다.",
+    "limits": "UTF-8 쉼표 구분 자료만 지원하고 한 시트의 최대 10,000행, 200열, 250,000셀 제한을 적용합니다. 원본 스타일, 여러 시트 및 수식은 재현하지 않으며 모든 값이 텍스트입니다.",
+    "faq": [
+      [
+        "변환한 엑셀에서 수량 합계가 자동 계산되나요?",
+        "텍스트 보존을 우선하므로 필요한 수량 열만 숫자로 변환한 후 합계 함수를 사용해야 합니다. 코드나 식별번호 열은 텍스트 상태로 유지하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Convert CSV to Excel XLSX Without Losing Leading Zeros",
+    "description": "Create an actual XLSX workbook from a UTF-8 CSV export while preserving ZIP codes, product IDs and long identifiers as text.",
+    "problem": "Opening a CSV by double-clicking it can trigger Excel's automatic data conversion. A US ZIP code beginning with zero or a lengthy account identifier can be changed before the workbook is saved. Preserve the original data as strings first, then convert only columns that actually need numeric calculations.",
+    "steps": [
+      [
+        "Export the original comma-delimited UTF-8 file",
+        "Keep a fresh export from the source business system and do not overwrite it after opening it in a spreadsheet. Check that the source uses comma separators and valid quotes around fields containing commas, quotes or line breaks."
+      ],
+      [
+        "Create the workbook instead of renaming the extension",
+        "Choose the original file or paste the raw CSV into the converter, then download the generated XLSX file. The tool creates a spreadsheet package with one worksheet, and stores each field as an inline text cell rather than interpreting it as a number or formula."
+      ],
+      [
+        "Verify the workbook and convert calculation columns deliberately",
+        "Open the XLSX in Excel and compare the row count and representative identifiers with the original export. Check a leading-zero ZIP code and a long product identifier. For price or quantity columns, explicitly convert a copy of the relevant range to numeric values before using formulas."
+      ]
+    ],
+    "alternative": "Microsoft's Text Import Wizard or Get Data from Text/CSV can preserve selected columns as text before saving an Excel workbook. Use that workflow for files beyond the browser tool's supported limits.",
+    "toolIntro": "ABREDA generates a genuine single-sheet XLSX file entirely in the browser using text cells. No source data is sent to a conversion server.",
+    "limits": "Only valid UTF-8 comma-delimited CSV is supported, with limits on file size, rows, columns and cell length. Formatting, formulas, macros and multiple sheets are not created. Values intentionally remain text.",
+    "faq": [
+      [
+        "Will a CSV value starting with an equals sign run as a formula?",
+        "The generated workbook stores the source value as a text cell, not a formula element. If you later manually convert or re-import the value, keep spreadsheet security settings and review untrusted content."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft Support — 텍스트 또는 CSV 파일 가져오기",
+      "url": "https://support.microsoft.com/ko-kr/excel/get-started/import-or-export-text-txt-or-csv-files",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support — Save a workbook in another file format",
+      "url": "https://support.microsoft.com/en-us/excel/save-a-workbook-in-another-file-format",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "document",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1636484227749-9bbeaf58be1e?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-person-using-a-laptop-computer-on-a-desk-SkP5Ppijj7I",
+          "credit": "Greg Rosenke / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북으로 업무 자료를 확인하는 사람의 손",
+            "en": "Person using a laptop for work records"
+          },
+          "caption": {
+            "ko": "노트북으로 업무 자료를 확인하는 사람의 손 — 설명용 사진",
+            "en": "Person using a laptop for work records — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1722159475028-d38e511f7853?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GLhDVcndCLg",
+          "credit": "Huy Phan / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "데이터 파일을 다룰 수 있는 컴퓨터와 노트북 작업대",
+            "en": "Computer and laptop on a work desk"
+          },
+          "caption": {
+            "ko": "데이터 파일을 다룰 수 있는 컴퓨터와 노트북 작업대 — 설명용 사진",
+            "en": "Computer and laptop on a work desk — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

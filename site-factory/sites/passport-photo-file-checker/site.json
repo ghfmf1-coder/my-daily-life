@@ -1,0 +1,18 @@
+{
+  "slug": "passport-photo-file-checker",
+  "project": "tb-passport-photo-file-checker",
+  "title": "온라인 여권 사진 파일 규격 검사기",
+  "title_en": "US Online Passport Renewal Photo File Checker",
+  "description": "외교부 온라인 재발급 사진의 파일 형식, 크기와 픽셀 범위를 브라우저에서 확인합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

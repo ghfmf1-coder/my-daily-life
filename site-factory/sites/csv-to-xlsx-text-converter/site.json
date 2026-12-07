@@ -1,0 +1,18 @@
+{
+  "slug": "csv-to-xlsx-text-converter",
+  "project": "tb-csv-to-xlsx-text-converter",
+  "title": "CSV 엑셀 XLSX 변환기",
+  "title_en": "CSV to Excel XLSX Converter",
+  "description": "UTF-8 CSV의 한글, 따옴표와 앞자리 0을 텍스트 셀로 보존해 실제 XLSX 파일을 생성합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

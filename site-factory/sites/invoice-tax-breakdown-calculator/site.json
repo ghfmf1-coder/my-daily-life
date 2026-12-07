@@ -1,0 +1,18 @@
+{
+  "slug": "invoice-tax-breakdown-calculator",
+  "project": "tb-invoice-tax-breakdown-calculator",
+  "title": "부가세 포함·별도 공급가액 계산기",
+  "title_en": "Sales Tax Invoice Calculator",
+  "description": "확정 세율을 입력해 공급가액, 부가세와 합계 금액을 구분합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
