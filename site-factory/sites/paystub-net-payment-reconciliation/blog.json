@@ -77,16 +77,16 @@
     "photos": {
       "ko": [
         {
-          "url": "https://images.unsplash.com/photo-1779729686198-117c1307894d?auto=format&fit=crop&w=1400&q=78",
-          "source": "https://unsplash.com/photos/a-desk-with-a-calculator-papers-eyeglasses-and-office-supplies-QV5VoI18Ld8",
-          "credit": "Berke Citak / Unsplash (Unsplash License)",
+          "url": "https://images.unsplash.com/photo-1762831063505-68022b6133a9?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/desk-with-calculator-notebook-pencil-and-glasses-amZGVqf0cGw",
+          "credit": "Cht Gsml / Unsplash (Unsplash License)",
           "alt": {
-            "ko": "계산기와 안경 및 수치가 적힌 서류를 보여 주는 사진",
-            "en": "Calculator, eyeglasses and numerical records on a desk"
+            "ko": "계산기와 수첩 및 영수증을 놓아둔 책상 사진",
+            "en": "Calculator, notebook and receipts on a desk"
           },
           "caption": {
-            "ko": "계산기와 서류 — 설명용 사진",
-            "en": "Calculator and documents — illustrative photograph"
+            "ko": "계산기와 영수증 — 설명용 사진",
+            "en": "Calculator and receipts — illustrative photograph"
           }
         }
       ],
