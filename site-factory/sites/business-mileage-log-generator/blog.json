@@ -1,0 +1,118 @@
+{
+  "slug": "create-vehicle-mileage-log",
+  "type": "tool",
+  "tool": "business-mileage-log-generator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "업무용 차량 운행기록부 작성 전 주행거리와 운행목적 정리 방법",
+    "description": "국세청 공식 운행기록부에 옮길 실제 계기판 거리와 운행 목적을 차량별로 정리하는 절차입니다.",
+    "problem": "업무용승용차 비용을 신고할 때 운행기록은 지출 내역을 설명하는 자료가 됩니다. 차량마다 계기판 누적 주행거리가 다르고 운행 목적도 구별해야 하므로 월말에 주행거리 합계만 적는 방식으로는 개별 운행 내역을 확인하기 어렵습니다.",
+    "steps": [
+      [
+        "적용되는 국세청 운행기록 양식 확인하기",
+        "국세청 고시 제2025-5호와 법인에 해당하는 경우 제2025-8호의 운행기록 방법을 확인합니다. 차량 정보, 사용자, 업무용 사용거리 등 공식 서식에서 요구하는 항목은 따로 준비합니다."
+      ],
+      [
+        "매 운행의 실제 계기판 숫자와 목적을 기록하기",
+        "출발하기 전과 도착한 후 누적 주행거리 및 실제 목적지를 기록하세요. 업무, 출퇴근, 기타 개인 운행을 식별할 수 있도록 목적을 구체적으로 남깁니다. 세법상 업무 사용 분류는 별도로 확인합니다."
+      ],
+      [
+        "기록을 탭 구분 자료로 정리하여 계산하기",
+        "엑셀에서 날짜, 출발 및 도착 계기판 수치, 구분, 목적지, 목적의 여섯 열을 순서대로 복사합니다. 단일 차량의 기록을 날짜와 계기판 증가 순으로 넣으면 잘못된 순서와 음수 거리를 검출합니다."
+      ],
+      [
+        "CSV를 보관하고 공식 운행기록부에 반영하기",
+        "다운로드한 파일에서 기록 건수와 주행거리 합계를 확인합니다. 차량의 실제 누적 주행거리와 비교해 누락 여부를 확인한 뒤 국세청 공식 서식에 필요한 추가 항목을 채워 제출 또는 보관합니다."
+      ]
+    ],
+    "alternative": "국세청에서 제공하는 해당 고시의 공식 양식을 직접 내려받아 작성할 수 있습니다. 계산기의 CSV는 기록을 정리하기 위한 보조 자료입니다.",
+    "toolIntro": "한 차량의 운행 순서와 거리 차이를 검증해 업무·출퇴근·개인 구분별 합계 및 CSV 다운로드를 제공합니다.",
+    "limits": "공식 운행기록부의 모든 항목을 포함하지 않으며 세법상 업무용 인정 비율을 계산하지 않습니다. 계기판 교체, 차량 변경, 누락된 운행은 별도 기록을 통해 확인해야 합니다.",
+    "faq": [
+      [
+        "이 CSV만 제출하면 국세청 운행기록부가 되나요?",
+        "아닙니다. 공식 고시의 서식과 필수 항목을 확인하여 차량 정보와 사용자 등 필요한 사항을 추가하고 실제 운행기록과 대조해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Create a Business Mileage Log for US Tax Records",
+    "description": "Record actual trip dates, odometer readings, destinations and business purposes before preparing US vehicle-expense records.",
+    "problem": "A year-end mileage estimate does not replace a contemporaneous record of business use. IRS Publication 463 explains that mileage, the date and business purpose of vehicle use are important substantiation details. Keep each vehicle's records separate and distinguish business travel from commuting and personal trips.",
+    "steps": [
+      [
+        "Set up a separate record for each vehicle",
+        "Record the vehicle identity and beginning odometer reading in a separate file. The calculator handles one vehicle at a time; use the same unit throughout. Keep any service record that establishes the odometer reading if the vehicle was acquired or replaced during the year."
+      ],
+      [
+        "Capture the actual trip information when it occurs",
+        "Write down the date, start and end odometer readings, destination and a meaningful business purpose. Mark commuting and personal trips separately rather than assuming every work-related destination qualifies for a deduction."
+      ],
+      [
+        "Paste the chronological records and review the mileage totals",
+        "Use six tab-separated columns in the order shown on the tool. The tool rejects backwards readings and invalid dates and sums the logged categories. Investigate gaps by comparing the recorded trips with the vehicle's actual odometer."
+      ],
+      [
+        "Export the CSV and retain supporting records",
+        "Download the CSV and store it with relevant receipts, calendars and vehicle information. Record total annual mileage independently and review the IRS requirements for the chosen expense method. Do not infer eligibility simply from the existence of a mileage entry."
+      ]
+    ],
+    "alternative": "An approved spreadsheet or paper log can be used if it captures the required information and is maintained accurately. Publication 463 contains further examples of records and supporting documentation.",
+    "toolIntro": "ABREDA validates and exports the actual trip data you enter. The calculation reports logged business, commuting and personal distance without applying a tax mileage rate.",
+    "limits": "IRS Publication 463, 2025 edition, checked December 7, 2026. This log is not a filed tax form and does not decide whether a trip is deductible. Reimbursement, annual mileage, vehicle expense methods and tax-year rules need separate review.",
+    "faq": [
+      [
+        "Can I classify my regular home-to-office commute as business mileage?",
+        "Do not automatically do so. Ordinary commuting and qualifying business travel are treated differently under IRS guidance. Keep commuting in its own category and check the applicable rules."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청 — 업무용승용차 운행기록 방법에 관한 고시",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=&nttSn=1341755",
+      "locale": "ko"
+    },
+    {
+      "name": "IRS — Publication 463, Travel, Gift, and Car Expenses",
+      "url": "https://www.irs.gov/publications/p463",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1772631239140-fba5f3c51c57?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/digital-car-dashboard-showing-speed-and-mileage-kvzAB2Cn3YI",
+          "credit": "Ansis Kančs / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "속도와 주행거리를 표시하는 자동차 디지털 계기판",
+            "en": "Digital car dashboard displaying speed and mileage"
+          },
+          "caption": {
+            "ko": "속도와 주행거리를 표시하는 자동차 디지털 계기판 — 설명용 사진",
+            "en": "Digital car dashboard displaying speed and mileage — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1612926580255-cc50471b128b?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/black-car-instrument-panel-cluster-sJSZquw4zUs",
+          "credit": "Cole Freeman / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "누적 주행거리 확인에 사용하는 자동차 계기판",
+            "en": "Black car instrument panel with an odometer"
+          },
+          "caption": {
+            "ko": "누적 주행거리 확인에 사용하는 자동차 계기판 — 설명용 사진",
+            "en": "Black car instrument panel with an odometer — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

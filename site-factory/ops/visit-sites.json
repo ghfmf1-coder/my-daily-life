@@ -61,6 +61,13 @@
       ]
     },
     {
+      "siteId": "tb-business-mileage-log-generator",
+      "url": "https://abreda.com/tools/business-mileage-log-generator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-camera-lens-check",
       "url": "https://abreda.com/tools/camera-lens-check/",
       "origins": [
@@ -149,6 +156,13 @@
       "url": "https://abreda.com/tools/cut-plan-optimizer/",
       "origins": [
         "https://tb-cut-plan-optimizer.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-date-column-format-converter",
+      "url": "https://abreda.com/tools/date-column-format-converter/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
@@ -292,6 +306,13 @@
       ]
     },
     {
+      "siteId": "tb-installment-payment-cost-calculator",
+      "url": "https://abreda.com/tools/installment-payment-cost-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-interactive-periodic-table",
       "url": "https://abreda.com/tools/interactive-periodic-table/",
       "origins": [
@@ -362,6 +383,13 @@
     {
       "siteId": "tb-meeting-cost-calculator",
       "url": "https://abreda.com/tools/meeting-cost-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-meeting-time-zone-planner",
+      "url": "https://abreda.com/tools/meeting-time-zone-planner/",
       "origins": [
         "https://abreda.com"
       ]

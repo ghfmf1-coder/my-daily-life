@@ -1,0 +1,18 @@
+{
+  "slug": "installment-payment-cost-calculator",
+  "project": "tb-installment-payment-cost-calculator",
+  "title": "카드 할부 수수료·결제금액 비교 계산기",
+  "title_en": "Installment Payment Cost Calculator",
+  "description": "구매금액과 할부 횟수, 약정 수수료 방식을 입력해 납부 일정과 총비용을 확인합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

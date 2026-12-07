@@ -1,0 +1,113 @@
+{
+  "slug": "schedule-meetings-across-time-zones",
+  "type": "tool",
+  "tool": "meeting-time-zone-planner",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "한국과 미국 해외 회의 시간을 서머타임까지 확인하는 방법",
+    "description": "회의 초대장의 UTC 시각을 서울과 미국 도시의 현지 시각으로 변환하고 날짜 변경을 확인합니다.",
+    "problem": "미국과 한국의 시차를 고정된 숫자로 기억하면 미국 일광절약시간 전환 시기에 회의 시간이 한 시간씩 어긋날 수 있습니다. 미국 내에서도 지역에 따라 시간대와 서머타임 적용 여부가 다르므로 참석자의 실제 도시와 날짜를 확인해야 합니다.",
+    "steps": [
+      [
+        "회의 초대장의 확정 UTC 시각 확인하기",
+        "보낸 사람이 지정한 시간대와 회의 날짜를 확인합니다. 이미 초대장이 있으면 캘린더에서 UTC 표시로 전환하여 정확한 날짜와 시간을 확인하고 기록하세요."
+      ],
+      [
+        "참석자가 위치한 미국 도시와 시간대 확인하기",
+        "뉴욕, 시카고, 덴버, 로스앤젤레스는 서로 다른 시간대입니다. 피닉스와 호놀룰루도 별도로 확인하며 같은 주에 시간대 예외가 있는 경우 참석자의 실제 도시 기준으로 비교합니다."
+      ],
+      [
+        "UTC 시각을 입력하고 각 도시 날짜까지 대조하기",
+        "변환기의 입력란에는 한국 현지 시간이 아니라 확정된 UTC 시각을 넣습니다. 결과에 표시된 서울과 참석 도시의 날짜, 시간 및 UTC 오프셋을 함께 확인하세요. 자정을 넘는 경우 날짜가 달라질 수 있습니다."
+      ],
+      [
+        "캘린더 초대에서 날짜와 시간대를 고정하기",
+        "회의 시각을 확정하면 실제 일정 초대에 정확한 시간대를 지정하고 참가자들에게 현지 표시가 맞는지 확인합니다. 반복 회의는 서머타임 전환 이후의 날짜도 다시 점검해야 합니다."
+      ]
+    ],
+    "alternative": "Google Calendar나 Outlook에서 이벤트에 명시적인 시간대를 지정하고 참석자별 현지 표시를 확인할 수 있습니다. 초대에 UTC가 없다면 먼저 캘린더에서 정확한 순간을 확인하세요.",
+    "toolIntro": "입력한 하나의 UTC 시각을 브라우저가 보유한 시간대 규칙을 이용하여 주요 도시의 현지 날짜와 시간으로 표시합니다.",
+    "limits": "브라우저의 시간대 데이터가 최신이 아닐 수 있고 참석자 휴무일이나 근무 가능시간은 알 수 없습니다. 반복 일정이나 정책 변경이 있는 지역은 캘린더의 최신 표시를 재확인하세요.",
+    "faq": [
+      [
+        "미국 시차를 한 번만 설정해 매년 사용해도 되나요?",
+        "미국의 여러 시간대는 날짜에 따라 일광절약시간 오프셋이 달라질 수 있으므로 실제 회의 날짜별 시간대 규칙을 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Schedule Meetings Across US Time Zones Without DST Mistakes",
+    "description": "Convert a fixed UTC meeting instant to Eastern, Central, Mountain, Pacific and selected international city times.",
+    "problem": "An invitation labeled only as nine o'clock can mean different instants for participants in New York and Los Angeles. Daylight saving changes and local exceptions can make a fixed offset unreliable. Establish one exact instant and then inspect the local date and time for every participant.",
+    "steps": [
+      [
+        "Find the meeting's exact UTC timestamp",
+        "Open the existing calendar invitation and identify the organizer's explicit time zone. Display the scheduled instant in UTC using the calendar before copying it. Do not type an unconverted local clock time into a UTC input."
+      ],
+      [
+        "Confirm the participants' actual city time zones",
+        "Use the location names rather than a generic abbreviation such as CST. New York, Chicago, Denver, Los Angeles, Phoenix and Honolulu represent different time-zone rules. Check a participant's specific location when a state or region has exceptions."
+      ],
+      [
+        "Compare the converted local dates and offsets",
+        "Enter the UTC date and clock time into the planner. Read the local date as well as the hour for each city. The browser applies its installed time-zone data, so daylight saving is evaluated for the chosen instant rather than a fixed present-day offset."
+      ],
+      [
+        "Send an invitation and review recurring occurrences",
+        "Create the calendar event with its intended time zone and ask attendees to verify their local display. A weekly series may shift in one region relative to another when daylight saving changes. Check the dates near those transitions instead of relying on the first occurrence."
+      ]
+    ],
+    "alternative": "Use the multiple-time-zone display in your calendar service when you need to choose among actual attendee availability or create a recurring event. This planner does not query anyone's calendar.",
+    "toolIntro": "ABREDA converts one explicitly supplied UTC instant using named IANA time zones through the browser's Intl date formatter.",
+    "limits": "IANA time-zone database documentation checked December 7, 2026. Browser updates determine the installed rules; recent political time-zone changes may not be present. The tool does not resolve ambiguous local-time input or check holidays and availability.",
+    "faq": [
+      [
+        "Why do I have to enter UTC instead of my local time?",
+        "An explicit UTC timestamp identifies one instant even during a repeated local hour when clocks move back. Convert the organizer's local time through a calendar with a known time zone first."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "IANA — Time Zone Database",
+      "url": "https://www.iana.org/time-zones",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "daily",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1769311483086-bf6be274a143?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/laptop-displaying-a-digital-clock-on-a-desk-EJfAeNy9Dy8",
+          "credit": "Robiul Islam / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "책상 위 노트북 화면에 표시된 디지털 시계",
+            "en": "Laptop displaying a digital clock on a desk"
+          },
+          "caption": {
+            "ko": "책상 위 노트북 화면에 표시된 디지털 시계 — 설명용 사진",
+            "en": "Laptop displaying a digital clock on a desk — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1673196649617-3f644ab5de74?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-clock-sitting-on-top-of-a-desk-next-to-a-laptop-l0yH9VSRIs8",
+          "credit": "Maria / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북 옆 책상에 놓인 아날로그 시계",
+            "en": "Analog clock on a desk next to a laptop"
+          },
+          "caption": {
+            "ko": "노트북 옆 책상에 놓인 아날로그 시계 — 설명용 사진",
+            "en": "Analog clock on a desk next to a laptop — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

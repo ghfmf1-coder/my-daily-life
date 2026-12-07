@@ -1,0 +1,118 @@
+{
+  "slug": "compare-installment-payment-fees",
+  "type": "tool",
+  "tool": "installment-payment-cost-calculator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "신용카드 할부 수수료와 매달 결제금액 계산하는 방법",
+    "description": "카드사 명세서와 약정 수수료를 바탕으로 할부 원금과 비용을 분리해 확인하는 방법입니다.",
+    "problem": "같은 구매가격이라도 할부기간과 적용 수수료율에 따라 총 지출이 달라집니다. 무이자 행사, 일부 회차만 면제되는 부분 무이자, 실제 이용일수에 따른 카드사 계산이 서로 다를 수 있으므로 결제 전에 본인에게 적용되는 조건부터 확인해야 합니다.",
+    "steps": [
+      [
+        "본인에게 적용되는 할부 수수료율 확인하기",
+        "카드 앱이나 이용대금명세서에서 구매 건에 적용되는 수수료율과 무이자 적용 회차를 확인합니다. 여신금융협회 공시의 평균이나 범위를 자신의 약정 수수료율로 사용하면 실제 금액과 다를 수 있습니다."
+      ],
+      [
+        "할부 원금과 선납액을 별도로 입력하기",
+        "결제 금액에서 실제 선납한 원금이 있다면 구분하여 적고 남은 분할 횟수를 입력합니다. 잔액에 연 수수료율의 12분의 1을 적용하는 모델 또는 회차마다 같은 고정 비용을 입력하는 모델 중 자신의 계약과 맞는 것을 선택합니다."
+      ],
+      [
+        "회차별 원금과 수수료를 각각 비교하기",
+        "계산 결과에서 각 결제액의 원금과 수수료가 차지하는 금액을 확인합니다. 원금을 동일하게 나누되 원 단위 나머지는 앞 회차에 배분합니다. 실제 카드사의 일할 계산과 반올림 기준은 다를 수 있어 명세서와 대조해야 합니다."
+      ],
+      [
+        "무이자 여부와 실제 청구일을 다시 확인하기",
+        "부분 무이자나 중간 상환이 있다면 전체 회차에 동일한 수수료율을 적용한 결과를 실제 청구액으로 사용하지 않습니다. 카드사의 할부 예상금액 조회 또는 상담을 이용하여 최종 결제 조건을 확정합니다."
+      ]
+    ],
+    "alternative": "카드사 앱에서 결제 전 제공하는 할부 예상 수수료와 결제 예정금액을 조회하는 것이 실제 약정 비용 확인에 가장 직접적인 방법입니다.",
+    "toolIntro": "입력한 조건으로 균등 원금 배분과 단순 월 잔액 수수료 또는 고정 회차 수수료를 계산합니다. 카드사와 직접 연결되지 않습니다.",
+    "limits": "일별 이자, 카드사별 반올림, 부분 무이자, 연체, 조기상환, 변동 수수료는 반영하지 않습니다. 실제 약정 및 이용대금명세서가 우선입니다.",
+    "faq": [
+      [
+        "무이자 할부인데 수수료율을 어떻게 넣나요?",
+        "계약상 모든 회차가 무이자이고 별도 수수료도 없다면 적용되는 수수료를 영으로 입력합니다. 부분 무이자는 이 도구의 균일 수수료 모델과 다릅니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Compare Installment Payment Plans Before Checking Out",
+    "description": "Calculate the total outlay of equal-principal installments using the actual fee terms disclosed by a payment provider.",
+    "problem": "A US checkout may display a small installment amount without making the full purchase cost equally prominent. Some buy-now-pay-later plans are interest-free, while other installment products may use interest or separate fees. Compare the written disclosures and timing before treating any plan as cheaper.",
+    "steps": [
+      [
+        "Read the provider's written payment schedule",
+        "Find the purchase price, any down payment, number of remaining payments and fee disclosures on the checkout page or agreement. A pay-in-four plan may use biweekly payments, while another product may bill monthly. Record the actual frequency and do not substitute a monthly interest assumption for a biweekly schedule."
+      ],
+      [
+        "Separate principal from disclosed fees",
+        "Enter the purchase price and any upfront principal already paid. For equal-principal payments with the same disclosed fee each time, choose the fixed-fee option. Use the declining-balance option only when the contract actually uses a monthly fee derived from an annual rate divided by twelve."
+      ],
+      [
+        "Compare the full cost and each payment",
+        "Read the total fees and total outlay before comparing the individual installments. Rounding of principal is allocated across payments by the calculator. Compare these figures with the provider's actual disclosure and confirm whether an initial payment has a separate charge."
+      ],
+      [
+        "Check missed-payment and autopay conditions",
+        "Review the provider's late-payment terms and your bank's overdraft rules. The CFPB explains that fees may arise if automatic withdrawals meet insufficient funds. Keep the payment schedule and confirm due dates in the provider's own service."
+      ]
+    ],
+    "alternative": "If payments are unequal, the contract uses daily interest or a different amortization formula, use the provider's complete payment schedule and add its disclosed costs instead of forcing it into this model.",
+    "toolIntro": "ABREDA compares simple equal-principal payment schedules using fees that you enter. It neither offers credit nor retrieves provider terms.",
+    "limits": "CFPB installment fee guidance checked December 7, 2026. This is not an APR calculation or a lender quote. Late fees, daily interest, promotional changes, taxes and external bank fees are excluded.",
+    "faq": [
+      [
+        "Is a no-interest payment plan always free of fees?",
+        "Not necessarily. Review the agreement for service charges, missed-payment fees and possible bank fees from automatic withdrawals. Enter zero only for charges the actual disclosure confirms are zero."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "여신금융협회 소비자지원센터 — 신용카드 수수료 안내",
+      "url": "https://customer.crefia.or.kr/common/forward.xx?url=%2Fcustomer%2Fguard%2FguardCreditcardUseGuide4",
+      "locale": "ko"
+    },
+    {
+      "name": "CFPB — Do Buy Now, Pay Later loans have fees?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1673837552444-7a90431588fe?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-person-holding-a-credit-card-next-to-a-calculator-75hT3SBCe-o",
+          "credit": "Thriday / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "카드와 계산기를 함께 들고 결제 금액을 확인하는 모습",
+            "en": "Person holding a credit card beside a calculator"
+          },
+          "caption": {
+            "ko": "카드와 계산기를 함께 들고 결제 금액을 확인하는 모습 — 설명용 사진",
+            "en": "Person holding a credit card beside a calculator — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1758876202430-a0595cf17d3e?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/woman-holding-credit-card-and-phone-at-desk-HDp1gq6FsRI",
+          "credit": "Vitaly Gariev / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "휴대전화와 신용카드를 손에 들고 있는 여성",
+            "en": "Woman holding a credit card and phone at a desk"
+          },
+          "caption": {
+            "ko": "휴대전화와 신용카드를 손에 들고 있는 여성 — 설명용 사진",
+            "en": "Woman holding a credit card and phone at a desk — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}
