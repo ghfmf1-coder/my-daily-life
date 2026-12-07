@@ -1,0 +1,110 @@
+{
+  "slug": "check-tax-refund-or-balance-due",
+  "type": "tool",
+  "tool": "tax-settlement-balance-calculator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "연말정산 차감징수세액으로 환급과 추가 납부 확인하기",
+    "description": "원천징수영수증의 결정세액과 기납부세액 및 납부특례세액을 대조하는 방법입니다.",
+    "problem": "환급금은 납부한 세금 전체를 그대로 돌려받는 금액이 아닙니다. 국세청의 정산 흐름도에 따라 확정된 결정세액과 이미 낸 세액 등의 차이를 비교해야 합니다.",
+    "steps": [
+      [
+        "같은 귀속연도의 결정세액을 확인합니다",
+        "회사에서 발급받은 원천징수영수증의 결정세액을 찾습니다. 소득세와 지방소득세를 혼합하여 입력하지 말고 같은 세목끼리 각각 계산합니다."
+      ],
+      [
+        "기납부세액과 납부특례세액을 확인합니다",
+        "해당 영수증의 기납부세액 합계를 입력하고 납부특례세액은 실제 해당 항목이 있는 경우에만 입력합니다. 이미 합계에 포함된 금액을 두 번 빼지 않습니다."
+      ],
+      [
+        "차감징수세액의 부호를 확인합니다",
+        "결정세액에서 기납부세액과 납부특례세액을 차감합니다. 양수는 추가 납부액, 음수는 환급액의 방향을 뜻하며 영수증의 실제 차감징수세액과 대조합니다."
+      ]
+    ],
+    "alternative": "홈택스 연말정산 예상세액 계산 서비스는 공제자료를 바탕으로 결정세액 자체를 계산할 때 사용할 수 있습니다.",
+    "toolIntro": "확인된 세액 세 항목의 차이를 원 단위로 표시해 영수증 검산을 돕습니다.",
+    "limits": "총급여나 공제자료에서 결정세액을 산출하는 도구는 아닙니다. 지방소득세와 회사 급여 정산 시점 및 실제 입금액은 별도로 확인해야 합니다.",
+    "faq": [
+      [
+        "차감징수세액이 마이너스면 추가 납부인가요?",
+        "국세청 계산 흐름도에서 차감징수세액이 음수인 경우 환급 방향을 의미합니다. 실제 지급액과 지급 시기는 회사에 확인하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Check Your Federal Tax Refund or Balance Due",
+    "description": "Compare known total tax and payments from your federal return rather than guessing the refund from wages alone.",
+    "problem": "A large amount withheld from paychecks does not by itself establish the size of a federal income tax refund. The calculation depends on total tax and the payments and refundable credits reported on the return.",
+    "steps": [
+      [
+        "Find total tax on the same year's return",
+        "Use the total tax amount from the applicable federal return or a completed tax preparation worksheet. Do not use taxable income or your gross wages in place of total tax."
+      ],
+      [
+        "Review total payments and refundable credits",
+        "Use the reported total payments, which can include withholding, estimated payments and applicable refundable credits. Add a separately verified payment only when it has not already been included in that total."
+      ],
+      [
+        "Compare the arithmetic result with the return",
+        "Subtract total tax from total payments. A positive difference indicates an overpayment, while a negative difference indicates a balance due before adjustments. Check any applied overpayment or offsets separately."
+      ]
+    ],
+    "alternative": "Use IRS filing instructions or the IRS Tax Withholding Estimator if the amount of total tax has not been calculated yet.",
+    "toolIntro": "The calculator verifies the difference between tax and payments already known to you; it does not calculate tax liability from income.",
+    "limits": "Refund offsets, penalties, interest, state taxes and amounts applied to next year's estimated tax are not included. An arithmetic overpayment is not a guaranteed bank deposit.",
+    "faq": [
+      [
+        "Can this calculate my refund from my salary alone?",
+        "No. The tool requires total tax and payments from the return or another verified calculation. Salary alone is insufficient to determine federal income tax."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청 — 연말정산 세액 계산 흐름도",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&mi=40609",
+      "locale": "ko"
+    },
+    {
+      "name": "IRS — Understanding Taxes: Refund and Amount Due",
+      "url": "https://apps.irs.gov/app/understandingTaxes/hows/tax_tutorials/mod12/tt_mod12_01.jsp",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "finance",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1582137490248-c53207ec5602?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/person-writing-on-white-paper-xcvXS6wDCAY",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "수첩에 숫자를 기록하는 손",
+            "en": "Hands writing in a notebook"
+          },
+          "caption": {
+            "ko": "수첩에 숫자를 기록하는 손 — 설명용 사진",
+            "en": "Hands writing in a notebook — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627527-db42040f3a8b?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/calculator-and-tax-forms-on-a-dark-surface-X2soeHdvkLY",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 세금 신고서와 계산기",
+            "en": "US income tax return forms and calculator"
+          },
+          "caption": {
+            "ko": "미국 세금 신고서와 계산기 — 설명용 사진",
+            "en": "US income tax return forms and calculator — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "tax-filing-document-checklist",
+  "project": "tb-tax-filing-document-checklist",
+  "title": "연말정산 서류 체크리스트",
+  "title_en": "Tax Filing Document Checklist",
+  "description": "필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

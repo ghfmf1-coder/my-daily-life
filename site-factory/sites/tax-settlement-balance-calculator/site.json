@@ -1,0 +1,18 @@
+{
+  "slug": "tax-settlement-balance-calculator",
+  "project": "tb-tax-settlement-balance-calculator",
+  "title": "연말정산 차감징수세액 계산기",
+  "title_en": "Tax Refund or Balance Due Calculator",
+  "description": "확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
