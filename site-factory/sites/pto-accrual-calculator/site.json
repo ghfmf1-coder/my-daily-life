@@ -1,0 +1,18 @@
+{
+  "slug": "pto-accrual-calculator",
+  "project": "tb-pto-accrual-calculator",
+  "title": "연차 잔여 시간·휴가 적립 계산기",
+  "title_en": "PTO Accrual Calculator",
+  "description": "회사에서 확정한 휴가 잔여 시간, 기간별 적립량, 사용 예정 시간을 기준으로 휴가 잔액을 계산합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

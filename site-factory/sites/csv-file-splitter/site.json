@@ -1,0 +1,18 @@
+{
+  "slug": "csv-file-splitter",
+  "project": "tb-csv-file-splitter",
+  "title": "CSV 파일 행 단위 분할기",
+  "title_en": "CSV File Splitter",
+  "description": "CSV 파일의 논리적 레코드를 지정한 개수로 분할하고 각 파일에 머리글을 반복합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

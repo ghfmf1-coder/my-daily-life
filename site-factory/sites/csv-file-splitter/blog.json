@@ -1,0 +1,113 @@
+{
+  "slug": "split-large-csv-file-with-header",
+  "type": "tool",
+  "tool": "csv-file-splitter",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "대용량 CSV 파일을 머리글 유지하며 여러 파일로 나누는 방법",
+    "description": "쇼핑몰 주문 파일이나 엑셀에서 내보낸 CSV를 레코드 단위로 분할하고 헤더와 한글 인코딩을 유지하는 절차입니다.",
+    "problem": "주문 또는 거래 자료를 다른 업무 시스템에 올릴 때 파일당 행 수 제한을 만날 수 있습니다. 메모장에서 줄 수만 기준으로 자르면 주소나 비고란의 따옴표 내부 줄바꿈을 잘라 데이터가 손상될 수 있습니다. 첫 행의 열 이름이 모든 분할 파일에 필요한지도 대상 시스템의 양식에서 확인해야 합니다.",
+    "steps": [
+      [
+        "원본 CSV 인코딩과 열 구분자를 확인합니다",
+        "엑셀이나 원래 업무 시스템에서 내보낸 파일을 확인합니다. CSV UTF-8 형식과 쉼표 구분을 선택할 수 있으면 그 형식을 사용하고 원본은 별도로 보관합니다. 한글이 깨지는 CP949 파일이나 세미콜론 구분 파일은 지원되는 CSV 형식으로 다시 내보냅니다."
+      ],
+      [
+        "파일당 데이터 행 수와 머리글 기준을 입력합니다",
+        "업로드 서비스에서 허용하는 데이터 행 수를 확인하고 분할기의 파일당 행 수 항목에 넣습니다. 첫 행에 상품코드, 수량 등 열 이름이 있다면 머리글 반복을 켭니다. 머리글은 데이터 행 제한에 포함하지 않으므로 업로드 시스템이 머리글까지 센다면 제한을 한 행 줄여 입력합니다."
+      ],
+      [
+        "분할 결과를 다운로드해 원본과 대조합니다",
+        "아브레다 분할기에서 실행하면 실제 CSV 레코드 수와 생성 파일 수를 표시합니다. 개별 링크로 파일을 내려받아 모든 파일의 데이터 행 합계를 원본 레코드 수와 비교하고 첫 행과 마지막 행을 확인합니다. Excel로 열어 한글과 앞자리 0이 필요하면 텍스트 가져오기에서 열 형식을 별도로 지정하세요."
+      ],
+      [
+        "실패한 파일의 구분자와 따옴표를 점검합니다",
+        "처리 오류가 나면 원본에서 닫히지 않은 큰따옴표, 서로 다른 열 개수 및 파일 크기를 확인합니다. 비고란의 줄바꿈은 따옴표 내부에 있어야 하나의 필드로 유지됩니다. 잘못된 원본을 임의로 수정해 누락을 숨기지 말고 원본 시스템에서 정상 파일을 다시 받습니다."
+      ]
+    ],
+    "alternative": "파일이 지원 범위를 넘으면 Python의 csv 모듈처럼 레코드를 인식하는 방식으로 파일을 스트리밍 분할할 수 있습니다. 회사 데이터라면 승인된 로컬 프로그램과 저장 위치를 이용하세요.",
+    "toolIntro": "브라우저에서 파일을 직접 읽어 레코드 단위로 분할하고 각 결과 파일의 행 수와 다운로드 링크를 제공합니다. 머리글 반복과 UTF-8 BOM 옵션을 지원합니다.",
+    "limits": "파일 크기와 레코드 수 및 출력 파일 수에 제한이 있으며 UTF-8 쉼표 구분 CSV만 처리합니다. 필드 내용은 유지하지만 레코드 사이 줄바꿈은 CRLF로 정리됩니다. XLSX 변환이나 외부 시스템 업로드는 제공하지 않습니다.",
+    "faq": [
+      [
+        "따옴표 안의 줄바꿈도 한 행으로 셀 수 있나요?",
+        "정상적인 CSV 문법에 따라 따옴표로 둘러싼 필드의 줄바꿈은 같은 논리 레코드에 포함합니다. 따옴표가 닫히지 않았거나 열 수가 다르면 오류를 표시합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Split a Large CSV File Into Smaller Files With Headers",
+    "description": "Split a UTF-8 comma-separated export into record-limited files while preserving quoted multiline fields and optional column headers.",
+    "problem": "A CRM, mailing-list or inventory import may impose a per-file record limit. Cutting the file at physical newline boundaries can corrupt records when a quoted address or notes field spans several lines. A safe split preserves the CSV record structure and makes the destination application's header requirement explicit.",
+    "steps": [
+      [
+        "Export a compatible file and retain the original",
+        "From the source spreadsheet or business application, export comma-separated UTF-8 data. Keep the original file unchanged. Check whether the first record contains column names and whether the destination requires those names in every import batch. Other delimiters and encodings need a separate conversion."
+      ],
+      [
+        "Choose the destination's actual record limit",
+        "Enter the maximum number of data records allowed in each part. Select header repetition if the first CSV record holds column names. This tool treats a repeated header separately from the data-row count, so reduce the configured row limit if the destination counts every record including the header."
+      ],
+      [
+        "Download the parts and reconcile the record counts",
+        "Run the browser splitter and review the displayed total data records and number of parts. Download the individual files, checking the first and last records in each part and adding their data-record counts. Use the target importer or a CSV-aware viewer to confirm that the header and field order match the original."
+      ],
+      [
+        "Investigate malformed records rather than skipping them",
+        "A delimiter mismatch, an unclosed quoted field, inconsistent column counts or excessive output size can stop processing. Correct the source export or ask its provider to regenerate it. When a CSV comes from an untrusted party, use safe text import rather than enabling spreadsheet formulas automatically."
+      ]
+    ],
+    "alternative": "A streaming CSV parser is preferable for files larger than this browser tool can hold. Use an approved local script and ensure it reads logical records, repeats the requested header and reports malformed input rather than silently dropping lines.",
+    "toolIntro": "ABREDA performs a local UTF-8 CSV split with optional header repetition and BOM. Each output part is downloadable and includes its data-record count.",
+    "limits": "The tool is not an Excel workbook converter and does not support non-comma delimiters or invalid UTF-8. Output record separators are standardized to CRLF. A maximum file size, record count and output-part count limit browser memory use.",
+    "faq": [
+      [
+        "Will each CSV output contain the original header?",
+        "Enable the header option when the first record contains column names. Each output then repeats that record, while the selected limit counts data rows only."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "IETF RFC 4180 — CSV format and quoted fields",
+      "url": "https://datatracker.ietf.org/doc/html/rfc4180",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "document",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1664575262619-b28fef7a40a4?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-241bwQl2uWE",
+          "credit": "Windows / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북에서 표 형식 업무 자료를 확인하는 사람",
+            "en": "Person working with tabular data on a laptop"
+          },
+          "caption": {
+            "ko": "노트북에서 표 형식 업무 자료를 확인하는 사람 — 주제와 관련된 예시 사진",
+            "en": "Person working with tabular data on a laptop — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/turned-on-black-and-grey-laptop-computer-mcSDtbWXUZU",
+          "credit": "Lukas Blazek / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북 화면에 표시된 데이터 표와 분석 그래프",
+            "en": "Laptop displaying tabular data and analysis charts"
+          },
+          "caption": {
+            "ko": "노트북 화면에 표시된 데이터 표와 분석 그래프 — 주제와 관련된 예시 사진",
+            "en": "Laptop displaying tabular data and analysis charts — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

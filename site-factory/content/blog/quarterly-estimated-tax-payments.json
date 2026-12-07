@@ -1,0 +1,79 @@
+{
+  "slug": "quarterly-estimated-tax-payments",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "money",
+  "sources": [
+    {
+      "name": "IRS — Estimated tax FAQ",
+      "url": "https://www.irs.gov/faqs/estimated-tax",
+      "locale": "en"
+    },
+    {
+      "name": "IRS — Publication 505 (2026), Tax Withholding and Estimated Tax",
+      "url": "https://www.irs.gov/publications/p505",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Check Whether You Need Quarterly Estimated Tax Payments",
+    "description": "Review the IRS estimated-tax tests, compare withholding with your prior-year return and record payments for the federal filing season.",
+    "problem": "Income from freelance work, contract jobs, investments or other sources without enough withholding can create a federal tax obligation before the annual filing deadline. Do not treat the amount received from a platform as a complete calculation of tax due. The IRS estimated-payment rules compare tax liability, withholding, refundable credits and prior-year tax.",
+    "steps": [
+      [
+        "Gather the records for both federal tax years",
+        "Find the prior year's federal return, year-to-date pay statements, records of self-employment receipts and eligible business expenses, and confirmations of payments already made. Use the applicable full-year return and filing status, rather than treating your account balance as a proxy for taxable income."
+      ],
+      [
+        "Check the IRS individual payment tests",
+        "The IRS FAQ identifies two conditions for the usual individual rule: an expected federal tax balance of at least $1,000 after withholding and refundable credits, and withholding plus refundable credits below the applicable current-year or prior-year tax threshold. Check the full IRS instructions because both conditions matter."
+      ],
+      [
+        "Use the appropriate prior-year threshold",
+        "The usual comparison uses the lower of 90 percent of current-year tax or 100 percent of prior-year tax. A 110 percent prior-year threshold applies under the specified higher adjusted-gross-income rule. Look at Publication 505 for the separate-filing threshold, full-year-return requirement and special circumstances before using those percentages."
+      ],
+      [
+        "Use the current worksheet and check the payment schedule",
+        "Follow the worksheet in Publication 505 or Form 1040-ES for the correct tax year. The IRS payment periods do not follow equal three-month intervals; verify the due date for each period. For the September through December period of 2026, the regular January payment deadline is January 15, 2027, subject to the exceptions in the official instructions."
+      ],
+      [
+        "Record the payment against the correct year and account",
+        "Use the IRS payment service from the official site. Verify the payment reason, tax year, identifying information and amount before submitting. Save the confirmation and check your account history when available. At filing time reconcile recorded estimated payments and any elected prior-year overpayment credit against the current return."
+      ]
+    ],
+    "alternative": "If you also earn wages, review whether changing payroll withholding is appropriate using the IRS guidance. Taxpayers with uneven income can review the annualized-income method in Publication 505 instead of dividing an annual amount into equal payments without checking timing.",
+    "toolIntro": "ABREDA does not accept federal tax payments, access IRS accounts or determine your personal tax liability. Use the official instructions and payment channels for your own records.",
+    "limits": "Federal individual guidance checked December 7, 2026. Exceptions apply to farmers and fishers, some household employers, nonresident aliens, short tax years and other special cases. State and local payments have separate rules. Meeting an annual threshold does not independently prove that every installment was timely.",
+    "faq": [
+      [
+        "Does filing my return next year remove all quarterly payment obligations?",
+        "No. Estimated tax may be required before filing, depending on the IRS tests and applicable exceptions. Review the official schedule and underpayment rules rather than waiting for the annual return."
+      ]
+    ]
+  },
+  "media": {
+    "category": "money",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627483-d036793569e8?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/tax-forms-and-calculator-on-a-desk-QDwagaLNco4",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 세금 신고 양식과 휴대전화 계산기",
+            "en": "US tax forms with a phone calculator and pen"
+          },
+          "caption": {
+            "ko": "미국 세금 신고 양식과 휴대전화 계산기 — 주제와 관련된 예시 사진",
+            "en": "US tax forms with a phone calculator and pen — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}
