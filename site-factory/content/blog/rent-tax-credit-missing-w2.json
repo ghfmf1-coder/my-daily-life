@@ -1,0 +1,162 @@
+{
+  "slug": "rent-tax-credit-missing-w2",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "independent_locales": true,
+  "category": "money",
+  "sources": [
+    {
+      "name": "국세청 월세액 세액공제 안내 (2026년 개정 반영)",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025",
+      "locale": "ko"
+    },
+    {
+      "name": "국가법령정보센터 조세특례제한법 제95조의2 (2026.9.18 시행)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1018865797",
+      "locale": "ko"
+    },
+    {
+      "name": "국가법령정보센터 조세특례제한법 시행령 제95조 (2026.12.3 시행)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=197589",
+      "locale": "ko"
+    },
+    {
+      "name": "IRS Tax Topic 154 — missing or incorrect W-2 or 1099-R",
+      "url": "https://www.irs.gov/taxtopics/tc154",
+      "locale": "en"
+    }
+  ],
+  "ko": {
+    "title": "연말정산 월세 세액공제 조건과 제출서류, 누락됐을 때 확인 방법",
+    "description": "2026년 귀속 월세 세액공제의 소득·주택·전입 요건과 회사에 제출할 증빙, 배우자 및 다자녀 예외를 확인합니다.",
+    "problem": "월세를 매달 계좌이체했더라도 회사에 제출할 자료가 부족하거나 전입 주소가 계약서와 다르면 공제 과정에서 문제가 생길 수 있습니다. 2026년 귀속분은 소득뿐 아니라 무주택 세대와 주택 규모, 계약 당사자, 납부 증빙을 함께 확인해야 합니다. 아래 순서로 계약서와 급여 자료를 직접 대조하세요.",
+    "steps": [
+      [
+        "먼저 본인의 소득과 무주택 여부를 확인합니다",
+        "과세기간 말 무주택 세대의 세대주인지 확인하고, 총급여가 8천만원 이하인지 급여 자료에서 확인합니다. 종합소득금액이 7천만원을 넘으면 적용할 수 없습니다. 세대원은 세대주의 주택 관련 공제 여부도 확인해야 합니다. 세대주와 배우자는 별거하더라도 무주택 세대 판단에서 동일 세대로 봅니다."
+      ],
+      [
+        "임대차계약서와 전입 주소를 한 줄씩 대조합니다",
+        "본인 또는 기본공제 대상자 명의 계약인지 확인합니다. 주민등록표 등본의 주소와 계약서 주소가 같은지 확인하고, 국민주택규모 또는 기준시가 4억원 이하 요건 및 부속 토지 제한도 살펴봅니다. 기본공제 대상 자녀·손자녀가 3명 이상인 경우에는 전용면적 100㎡ 또는 기준시가 4억원 이하 요건이 적용됩니다."
+      ],
+      [
+        "실제 월세 납부 기록과 제출 서류를 정리합니다",
+        "주민등록표 등본, 임대차계약서 사본, 계좌이체 영수증 등 지급 증빙을 준비합니다. 계약 기간과 실제 지급내역을 월별로 맞춰 보며 관리비나 보증금을 월세와 섞어 적지 않습니다. 계약이 연도를 걸치는 경우에는 해당 과세기간의 임차일수에 따른 시행령 산정 방식도 확인합니다."
+      ],
+      [
+        "세액공제율과 공제 대상 금액을 구분합니다",
+        "2026년 귀속분은 적격 월세액 중 연간 1천만원까지 공제 대상입니다. 총급여 5천500만원 이하이면서 종합소득금액 4천500만원 이하이면 17%, 그 밖의 공제 적격자는 15%를 적용합니다. 월세액에 공제율을 곱한 금액과 실제 돌려받는 세금은 같은 개념이 아닙니다."
+      ],
+      [
+        "배우자가 별도 주소에 거주할 때 추가 요건을 확인합니다",
+        "2026년 개정으로 일정 조건을 충족한 배우자도 공제할 수 있습니다. 세대주와 배우자의 주소지가 서로 다른 시·군·자치구인지, 배우자의 개별 소득 요건과 동거하는 해당 가족의 무주택 여부를 확인해야 합니다. 부부의 공제 대상 월세액 한도는 합산 1천만원입니다."
+      ],
+      [
+        "간소화에 빠진 자료는 회사에 직접 제출합니다",
+        "간소화에서 월세가 자동으로 조회되지 않으면 준비한 계약서와 등본, 월세 지급 증빙을 회사 연말정산 담당자에게 제출합니다. 회사의 제출 마감일과 서류 접수 여부를 확인하고, 정산 이후 근로소득 원천징수영수증에서 반영 내용을 확인합니다."
+      ]
+    ],
+    "alternative": "회사 정산이 끝난 뒤 공제가 빠졌다면 홈택스 또는 국세청 상담을 통해 해당 귀속연도에 가능한 추가 신고·경정청구 절차를 확인하세요. 공제 적격 여부와 제출 자료를 먼저 확보하는 것이 중요합니다.",
+    "toolIntro": "아브레다는 월세 납부 내역이나 국세청 자료를 조회하지 않습니다. 실제 자료는 은행, 임대차계약서, 주민등록표 등본에서 확보하여 회사에 제출해야 합니다.",
+    "limits": "2026년 12월 7일에 확인한 법령과 국세청 자료 기준입니다. 주택 소유 여부, 소득금액, 계약 및 주소 조건이 충족되지 않으면 공제를 받을 수 없으며 실제 환급액은 전체 세액 계산 결과에 따릅니다.",
+    "faq": [
+      [
+        "월세가 간소화 자료에 없으면 공제를 받을 수 없나요?",
+        "간소화에 조회되지 않는다는 이유만으로 제외되는 것은 아닙니다. 법정 요건을 충족한다면 계약서, 주소 확인 자료와 실제 지급 증빙을 제출하여 반영 여부를 확인할 수 있습니다."
+      ],
+      [
+        "계좌이체 영수증만 있으면 월세 공제가 가능한가요?",
+        "지급 증빙 외에도 무주택 여부, 소득 요건, 임차 주택의 요건, 계약서와 주소 일치 여부 등을 확인해야 합니다. 영수증 한 장만으로 공제 자격이 확정되지는 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "Missing or Incorrect W-2: How to Get a Replacement Before Filing Taxes",
+    "description": "Follow the IRS process for locating or correcting a missing W-2, requesting assistance and handling a corrected form after filing.",
+    "problem": "A missing wage statement can delay an accurate federal tax return. Do not assume that a bank deposit or the net amount on a paycheck represents taxable wages. For the 2026 federal tax year, the IRS has published a specific escalation timetable for missing or incorrect W-2 and 1099-R forms.",
+    "steps": [
+      [
+        "Identify the employer and missing statement",
+        "Make a list of employers that paid you during the tax year. Gather your last available pay statement from each employer and note the year-to-date wages and withholding. Check whether you have a second employer or a former payroll portal rather than treating all payments as one job."
+      ],
+      [
+        "Check your IRS account and contact payroll",
+        "If the form is not available by February 1, 2027, or contains an error, check your IRS individual online account. If a correct form is not there, contact the employer or payer directly. Request the missing or corrected form through a verified payroll contact and retain the request date."
+      ],
+      [
+        "Escalate through the IRS if the form remains missing",
+        "If your contact with payroll has not resolved the problem by the end of February, the IRS lists 800-829-1040 for assistance. Prepare your name, mailing address, date of birth and taxpayer identification number, along with the employer's name, address and EIN if known. Provide these details only through official channels."
+      ],
+      [
+        "Review the substitute form instructions before filing",
+        "The IRS may provide Form 4852 when a missing wage or retirement statement cannot be obtained before filing. Follow the current instructions and use reliable wage and withholding records. The substitute form has restrictions concerning the calculation of deductible qualified overtime and tips; consult the current IRS guidance rather than guessing those amounts."
+      ],
+      [
+        "Correct the return if a later statement changes your figures",
+        "When the correct W-2 or 1099-R arrives after filing, compare the reported amounts with the return you submitted. If they differ from the estimates used, follow IRS guidance for Form 1040-X. Keep the original return, corrected statement and relevant correspondence together."
+      ]
+    ],
+    "alternative": "If your situation is complex or your records cannot establish the relevant figures, consult the IRS or a qualified tax preparer. State income tax procedures may require a separate correction.",
+    "toolIntro": "Use the official IRS Topic 154 and verified employer payroll portal. ABREDA does not retrieve tax records, accept Social Security numbers or file a return on your behalf.",
+    "limits": "Checked December 7, 2026, for the 2026 tax year filed in 2027. The procedure does not guarantee when payroll will issue the form or whether a particular deduction is available. Check current IRS instructions for exceptions and deadlines.",
+    "faq": [
+      [
+        "Can I use the amount deposited in my bank account as my wages?",
+        "A net deposit may omit withheld taxes and payroll deductions. Use appropriate wage records and the IRS substitute-form instructions instead of treating the deposit as taxable wages."
+      ],
+      [
+        "What if the correct W-2 arrives after I have already filed?",
+        "Compare the corrected statement to the amounts you used. If the numbers differ from the estimates in your filed return, follow the IRS amended return procedure."
+      ]
+    ]
+  },
+  "media": {
+    "category": "money",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1735825764485-93a381fd5779?auto=format&fit=crop&w=1400&q=78",
+      "source": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-YDe0nOZyLHI",
+      "credit": "SumUp / Unsplash (Unsplash License)",
+      "alt": {
+        "ko": "노트북과 종이 서류를 함께 확인하는 사람",
+        "en": "Person reviewing paper documents beside a laptop"
+      },
+      "caption": {
+        "ko": "납부내역과 계약서를 대조하는 작업을 설명하기 위한 예시 사진",
+        "en": "Illustrative photograph of reviewing paperwork and digital records"
+      }
+    },
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1735825764485-93a381fd5779?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-YDe0nOZyLHI",
+          "credit": "SumUp / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북과 종이 서류를 함께 확인하는 사람",
+            "en": "Person reviewing paper documents beside a laptop"
+          },
+          "caption": {
+            "ko": "납부내역과 계약서를 대조하는 작업을 설명하기 위한 예시 사진",
+            "en": "Illustrative photograph of reviewing paperwork and digital records"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627354-ca3617853217?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/tax-forms-with-calculator-and-pen-on-desk-S0II1AQa9GI",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "세금 신고 양식과 계산기 및 펜이 놓인 책상",
+            "en": "Tax forms, a calculator and pen on a desk"
+          },
+          "caption": {
+            "ko": "미국 세금 신고 서류 준비를 설명하는 예시 사진",
+            "en": "Illustrative tax preparation paperwork; not an official form sample"
+          }
+        }
+      ]
+    }
+  }
+}

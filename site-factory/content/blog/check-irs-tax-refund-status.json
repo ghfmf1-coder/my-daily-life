@@ -1,0 +1,83 @@
+{
+  "slug": "check-irs-tax-refund-status",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "money",
+  "sources": [
+    {
+      "name": "IRS — About Where's My Refund?",
+      "url": "https://www.irs.gov/refunds/about-wheres-my-refund",
+      "locale": "en"
+    },
+    {
+      "name": "IRS — About refunds",
+      "url": "https://www.irs.gov/refunds/about-refunds",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Check Your IRS Tax Refund Status and What Each Stage Means",
+    "description": "Use the official federal refund tracker, identify the required tax return details and understand when to seek help for a missing or delayed refund.",
+    "problem": "Receiving confirmation that an e-filed return was accepted does not necessarily mean that a refund has been approved. The federal refund tracker distinguishes receipt, approval and payment. If you check too early, enter the wrong tax year or use a state refund amount, you may not find your record even though your return was submitted.",
+    "steps": [
+      [
+        "Prepare the exact details from your filed return",
+        "Open your saved copy of the federal individual income tax return. Have your Social Security number or ITIN, the filing status used on that return and the expected federal refund rounded to whole dollars as requested by the IRS. Do not use a combined federal and state refund total or a number from an earlier estimate."
+      ],
+      [
+        "Wait until the relevant tracking window opens",
+        "The IRS indicates that a current-year electronic return can be checked after 24 hours; a prior-year electronic return takes three or four days, and a mailed paper return takes four weeks. These are tracking availability windows, not a guarantee that the payment will be issued at those times."
+      ],
+      [
+        "Open the official refund tracker and select the year",
+        "Visit the IRS refund page using the official source link below and open its individual refund tracking service. Select the year of the return you filed, enter the required details privately and submit. Avoid entering a taxpayer ID on advertising pages or sharing it in chat messages."
+      ],
+      [
+        "Interpret the result before taking further action",
+        "The tracker progresses from receipt of your return to approval and then dispatch of your refund. Receipt alone does not establish the date of payment. When processing and approval are complete, look for the personalized refund date shown by the tracker and follow any instructions it displays."
+      ],
+      [
+        "Resolve missing payments and special return types",
+        "If the IRS reports a refund was mailed but you have not received it, follow the replacement claim instructions in the tracker; IRS guidance addresses mailed checks missing for more than 28 days. An amended individual return filed on Form 1040-X uses the separate amended-return status service. State refunds must be checked with the relevant state agency."
+      ]
+    ],
+    "alternative": "If you cannot use the online tracker, consult the IRS refund assistance instructions and use only the official telephone contact listed there. Keep any IRS notice available so you can follow the action requested in it.",
+    "toolIntro": "ABREDA does not access federal refund records or collect Social Security numbers. Use the official IRS service linked in the references, rather than entering tax identifiers into third-party calculators.",
+    "limits": "Official IRS guidance checked December 7, 2026. Additional review, corrections or payment issues can delay a refund. The tracker does not cover amended returns or all business tax returns, and federal refund information does not establish state refund status.",
+    "faq": [
+      [
+        "Does the return received stage mean my refund has been approved?",
+        "No. Receipt is an earlier stage. The tracker identifies approval and dispatch separately and supplies a personalized payment date when available."
+      ],
+      [
+        "Why is my refund amount not recognized by the IRS tracker?",
+        "Check that the year, filing status and whole-dollar federal refund amount match the actual filed return. Confirm that the tracking window has opened before trying again."
+      ]
+    ]
+  },
+  "media": {
+    "category": "money",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627342-5ec373e236d8?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/hands-holding-tax-forms-with-calculator-and-laptop-8XrYtOYQDRU",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "세금 신고 서류를 손에 들고 계산기와 노트북을 확인하는 모습",
+            "en": "Hands holding tax forms beside a calculator and laptop"
+          },
+          "caption": {
+            "ko": "세금 신고 서류를 손에 들고 계산기와 노트북을 확인하는 모습 — 서류 정리 예시 사진",
+            "en": "Hands holding tax forms beside a calculator and laptop — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

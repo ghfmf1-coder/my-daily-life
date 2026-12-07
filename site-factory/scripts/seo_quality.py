@@ -25,7 +25,7 @@ def improve_hub(out):
     revisions = {}
     for post in load():
         if post.get('updated'):
-            for lang in ('ko','en'):
+            for lang in post.get('locales',('ko','en')):
                 prefix='/en/blog/' if lang=='en' else '/blog/'
                 revisions[HOST+prefix+post['slug']+'/']=post['updated']
         if post.get('type') != 'tool':

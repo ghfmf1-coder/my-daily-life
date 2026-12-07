@@ -90,7 +90,7 @@ def head(lang,post=None):
     meta+='<meta name="robots" content="index,follow,max-image-preview:large"><title>'+E(title+' | ABREDA')+'</title>'
     meta+='<meta name="description" content="'+E(desc)+'"><meta name="theme-color" content="#0d2e47">'
     meta+='<link rel="canonical" href="'+E(url)+'">'
-    if not post or not post.get('independent_locales'):
+    if not post or (not post.get('independent_locales') and 'ko' in post and 'en' in post):
         meta+='<link rel="alternate" hreflang="ko" href="'+E(ko)+'">'
         meta+='<link rel="alternate" hreflang="en" href="'+E(en)+'"><link rel="alternate" hreflang="x-default" href="'+E(ko)+'">'
     meta+='<meta property="og:site_name" content="ABREDA"><meta property="og:type" content="'+('website' if info else 'article')+'">'
@@ -138,6 +138,8 @@ def tile(p,lang):
             '<h2><a href="'+E(link)+'">'+E(d['title'])+'</a></h2><p>'+E(d['description'])+'</p>'
             '<a class="read-more" href="'+E(link)+'">'+label(lang,'자세히 읽기 →','Read the guide →')+'</a></div></article>')
 def listing(posts,lang):
+    posts=[p for p in posts if lang in p]
+    if not posts:raise ValueError('No reviewed articles for '+lang)
     main=next((p for p in posts if p['slug']=='jpg-png-webp-which-format'),posts[0])
     other=[p for p in posts if p is not main]
     ko=lang=='ko'
@@ -175,7 +177,7 @@ def related(posts,current):
     same=[p for p in posts if p['slug']!=slug and p['media']['category']==current['media']['category'] and p['slug'] not in ranked]
     return ([by_slug[s] for s in ranked]+same)[:3]
 def article(post,lang,posts):
-    d=post[lang];ko=lang=='ko';found=related(posts,post)
+    d=post[lang];ko=lang=='ko';found=related([p for p in posts if lang in p],post)
     sources=[ref for ref in post.get('sources',[]) if ref.get('locale',lang)==lang]
     h=head(lang,post)+'<body>'+mast(lang)+'<main class="wrap">'
     h+='<div class="breadcrumb"><a href="'+('/' if ko else '/en/')+'">'+label(lang,'홈','Home')+'</a> / <a href="'+href(lang)+'">'+label(lang,'매거진','Magazine')+'</a> / '+E(cat_name(post,lang))+'</div>'
@@ -219,7 +221,7 @@ def article(post,lang,posts):
         h+='</ul></section>'
     h+='<div class="article-bottom"><a href="'+href(lang)+'">← '+label(lang,'블로그 전체 글','All magazine articles')+'</a>'
     other='en' if ko else 'ko'
-    if post.get('independent_locales'):
+    if post.get('independent_locales') or other not in post:
         h+='<a href="'+href(other)+'">'+label(lang,'English articles','한국어 글 목록')+' →</a></div>'
     else:
         h+='<a href="'+href(other,post['slug'])+'" hreflang="'+other+'">'+label(lang,'English version','한국어 버전')+' →</a></div>'
@@ -238,6 +240,7 @@ def build(out,posts):
         (target/'index.html').write_text(listing(posts,lang),encoding='utf-8')
         urls.append(canonical(lang))
         for p in posts:
+            if lang not in p:continue
             dest=target/p['slug'];dest.mkdir(parents=True,exist_ok=True)
             (dest/'index.html').write_text(article(p,lang,posts),encoding='utf-8')
             urls.append(canonical(lang,p['slug']))

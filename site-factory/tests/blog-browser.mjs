@@ -23,13 +23,15 @@ function articlePhotos(post,lang){
  return media.photos ? media.photos[lang] ?? [] : media.image ? [media.image] : [];
 }
 const infoSet=new Set(posts.filter(post=>post.type==='information').map(post=>post.slug));
-const independentSet=new Set(posts.filter(post=>post.independent_locales).map(post=>post.slug));
+const independentSet=new Set(posts.filter(post=>post.independent_locales || post.locales?.length===1).map(post=>post.slug));
 const hrefs=posts.map(post=>post.slug);
 assert.equal(new Set(hrefs).size,hrefs.length,'Duplicate article slugs');
+const hasLocale=(post,lang)=>(post.locales??['ko','en']).includes(lang);
 for(const [lang,prefix] of [['ko','/blog/'],['en','/en/blog/']]){
  await check(prefix,async p=>{
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
-  assert.ok(await p.locator('#articleGrid .tile').count()>=posts.length-1); // Tool-specific articles are also included in the grid
+  assert.ok(await p.locator('#articleGrid .tile').count()>=posts.filter(post=>hasLocale(post,lang)).length-1);
+  for(const post of posts.filter(post=>!hasLocale(post,lang)))assert.equal(await p.locator('a[href="'+prefix+post.slug+'/"]').count(),0); // Tool-specific articles are also included in the grid
   assert.equal(await p.locator('.featured').count(),1);
   const feature=posts.find(post=>post.slug==='jpg-png-webp-which-format');
   if(feature)assert.equal(await p.locator('.featured img').count(),articlePhotos(feature,lang).length?1:0);
@@ -45,7 +47,7 @@ for(const [lang,prefix] of [['ko','/blog/'],['en','/en/blog/']]){
   assert.ok(await p.locator('#articleGrid .tile:visible').count()>=2);
   await p.locator('button[data-filter=all]').click();
  });
- for(const slug of hrefs)await check(prefix+slug+'/',async p=>{
+ for(const slug of posts.filter(post=>hasLocale(post,lang)).map(post=>post.slug))await check(prefix+slug+'/',async p=>{
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
   assert.ok(await p.locator('article ol.steps li').count()>=3);
   assert.equal(await p.locator('.cta a').count(),infoSet.has(slug)?0:1);
@@ -135,7 +137,7 @@ for(const [lang,prefix] of [['ko','/'],['en','/en/']]){
   await p.waitForFunction(()=>/실패|failed/i.test(document.getElementById('status').textContent),{},{timeout:90000});
   assert.equal(await p.locator('#download').isVisible(),false);
  });
- for(const post of allNew)await check(prefix+'blog/'+post.slug+'/',async p=>{
+ for(const post of allNew.filter(post=>hasLocale(post,lang)))await check(prefix+'blog/'+post.slug+'/',async p=>{
    const photos=p.locator('article figure.hero img, article figure.article-photo img');
    assert.equal(await photos.count(),articlePhotos(post,lang).length);
    for(const img of await photos.all()){
@@ -146,7 +148,7 @@ for(const [lang,prefix] of [['ko','/'],['en','/en/']]){
     assert.ok((await img.getAttribute('alt')).trim().length>=15);
    }
    if(post.tool && fixtureTools.includes(post.tool))assert.equal(await p.locator('.cta a').getAttribute('href'),'https://abreda.com'+prefix+'tools/'+post.tool+'/');
-   if(post.independent_locales){assert.equal(await p.locator('head link[hreflang]').count(),0);assert.equal(await p.locator('.article-bottom a[hreflang]').count(),0);}
+   if(independentSet.has(post.slug)){assert.equal(await p.locator('head link[hreflang]').count(),0);assert.equal(await p.locator('.article-bottom a[hreflang]').count(),0);}
  });
 }
 await browser.close();
