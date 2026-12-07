@@ -451,6 +451,13 @@
       ]
     },
     {
+      "siteId": "tb-print-page-fit-calculator",
+      "url": "https://abreda.com/tools/print-page-fit-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-print-resolution-calculator",
       "url": "https://abreda.com/tools/print-resolution-calculator/",
       "origins": [
