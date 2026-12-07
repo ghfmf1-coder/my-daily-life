@@ -1,0 +1,75 @@
+{
+  "slug": "get-irs-identity-protection-pin",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "privacy",
+  "sources": [
+    {
+      "name": "IRS — Get an identity protection PIN",
+      "url": "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin",
+      "locale": "en"
+    },
+    {
+      "name": "IRS — Didn't receive or lost your IP PIN?",
+      "url": "https://www.irs.gov/identity-theft-fraud-scams/didnt-receive-or-lost-your-identity-protection-pin-ip-pin",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Get and Safely Use an IRS Identity Protection PIN",
+    "description": "Use the official IRS IP PIN process to help protect tax returns against identity theft.",
+    "problem": "Identity thieves may attempt to submit a tax return using another person's taxpayer identification number. An IRS identity protection PIN is a separate security code designed to help prevent that form of tax-related identity theft.",
+    "steps": [
+      [
+        "Review the IRS identity protection PIN eligibility and purpose",
+        "Visit the official IRS page to understand the six-digit code and how voluntary participation or assignment by the IRS works. It is not the same as an online account password or a credit report freeze."
+      ],
+      [
+        "Use the official IRS process to request or retrieve the code",
+        "Follow the online account and identity verification directions. If you cannot use the online process, consult the alternative options described by the IRS and use only the required official documentation."
+      ],
+      [
+        "Use the current code when preparing the applicable return",
+        "Keep the IP PIN private and provide it only through your legitimate tax preparation process when required. The IRS issues new codes over time, so verify the current one rather than reusing a previously saved code."
+      ],
+      [
+        "Retrieve a lost code through the IRS before filing",
+        "If you cannot locate an assigned IP PIN, follow the IRS lost-code instructions. Avoid entering the code, Social Security number or identity documents into unofficial retrieval websites or sending them by unsecured messages."
+      ]
+    ],
+    "alternative": "If online verification is unavailable, review the IRS alternative procedures and official contact information. Do not attempt to bypass the identity verification process.",
+    "toolIntro": "ABREDA links to the official IP PIN guidance and does not create, store, retrieve or validate your IRS security code.",
+    "limits": "IRS guidance checked December 7, 2026. An IP PIN protects a particular tax-filing process and does not prevent all identity theft, secure other accounts or replace password protection.",
+    "faq": [
+      [
+        "Can I use the same IP PIN for every future tax return?",
+        "Do not assume that an old code remains valid. The IRS issues a new code annually; obtain or retrieve the current IP PIN using the official guidance before filing."
+      ]
+    ]
+  },
+  "media": {
+    "category": "privacy",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627499-baefc8ab0ce7?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/calculator-and-pen-on-tax-forms-SdFE8A0T-X8",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 소득세 서류와 휴대전화 계산기 모습을 보여 주는 설명용 사진",
+            "en": "US income tax forms and a phone calculator in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "미국 소득세 서류와 휴대전화 계산기 — 설명용 사진",
+            "en": "US income tax forms and a phone calculator — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

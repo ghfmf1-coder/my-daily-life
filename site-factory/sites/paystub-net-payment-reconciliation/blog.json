@@ -1,0 +1,110 @@
+{
+  "slug": "reconcile-paystub-gross-deductions-net",
+  "type": "tool",
+  "tool": "paystub-net-payment-reconciliation",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "급여명세서 지급총액과 공제액으로 실수령액 검산하기",
+    "description": "회사에서 발급한 실제 급여명세서의 지급과 공제 항목을 입금 내역과 대조합니다.",
+    "problem": "급여명세서에 표시된 세전 금액과 실제 입금액은 세금, 사회보험 및 다른 공제로 달라질 수 있습니다. 고용노동부가 안내하는 임금명세서의 항목별 금액을 활용하면 차액을 검토할 수 있습니다.",
+    "steps": [
+      [
+        "공제 전 지급총액을 원본에서 확인하기",
+        "기본급과 수당, 상여금 등이 포함된 실제 지급총액을 확인합니다. 이미 지급총액에 포함된 별도 수당을 다시 더하지 않도록 명세서의 항목과 합계를 대조합니다."
+      ],
+      [
+        "공제액을 중복 없이 항목별 입력하기",
+        "소득세와 지방소득세, 사회보험, 기타 공제를 각각 입력합니다. 지급총액에 포함되지 않고 같은 급여 입금에 별도로 지급된 금액만 추가 지급액으로 기록합니다."
+      ],
+      [
+        "실제 계좌 입금액과 계산값 비교하기",
+        "계산된 실수령액과 같은 지급일의 실제 입금액을 비교합니다. 차이가 있는 경우 분할 입금, 다른 지급일, 누락된 공제나 조정 내역을 급여 담당자에게 확인합니다."
+      ]
+    ],
+    "alternative": "임금명세서의 총 지급액에서 공제총액을 직접 차감한 뒤 실제 계좌 거래내역과 대조할 수 있습니다.",
+    "toolIntro": "명세서에 기록된 실제 지급액과 공제액을 원 단위로 검산하고 실제 입금과의 차이를 표시합니다.",
+    "limits": "근로소득세율이나 사회보험료율, 연장수당, 최저임금 및 공제의 적법성을 계산하거나 판정하지 않습니다.",
+    "faq": [
+      [
+        "계산값이 입금액과 다르면 임금체불인가요?",
+        "차액만으로 임금체불을 확정할 수 없습니다. 분할 지급 및 명세서의 수정 내역을 먼저 확인하고 필요하면 고용노동부 상담을 이용하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Reconcile Gross Pay and Deductions With Your Net Pay",
+    "description": "Compare the actual amounts on your US pay stub with the recorded direct deposit.",
+    "problem": "Gross wages and take-home pay differ because payroll can include withholding, payroll taxes, benefit deductions and other adjustments. Reviewing the recorded amounts rather than estimating tax rates is a useful way to investigate a paycheck discrepancy.",
+    "steps": [
+      [
+        "Identify the gross earnings for the same pay period",
+        "Use the employer's actual payroll statement and confirm its pay period and pay date. Do not add earnings a second time if they are already included in the gross total shown on the statement."
+      ],
+      [
+        "Enter the deductions and separate reimbursements",
+        "Record actual income tax withholding and any other payroll taxes and benefit deductions once each. Add only reimbursements that are paid with the paycheck but are not already included in the gross earnings figure."
+      ],
+      [
+        "Compare the result against the recorded payments",
+        "Check the combined deposit or other payment amounts for the same paycheck. If the calculation does not reconcile, review split deposits, adjustments or missing items and contact payroll with the relevant statement."
+      ]
+    ],
+    "alternative": "Use a spreadsheet reconciliation with one row per earnings and deduction line, keeping the employer's payroll records for reference.",
+    "toolIntro": "The tool adds and subtracts the amounts you enter using cents and reports the difference against your actual payment.",
+    "limits": "It does not estimate federal, state or local withholding, decide whether deductions are legal, or calculate overtime or benefits. Negative or unusual pay adjustments need separate review.",
+    "faq": [
+      [
+        "Can this tell me how much federal tax should have been withheld?",
+        "No. It uses the withholding already stated on your paycheck. The appropriate withholding amount depends on separate tax and payroll rules."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "고용노동부 — 임금명세서 구성과 공제내역",
+      "url": "https://www.moel.go.kr/wageCal.do",
+      "locale": "ko"
+    },
+    {
+      "name": "US Department of Labor — Recordkeeping and Reporting",
+      "url": "https://www.dol.gov/general/topic/workhours/hoursrecordkeeping",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1625225233840-695456021cde?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/black-calculator-beside-black-pen-on-white-printer-paper-I3HPUolh5hA",
+          "credit": "Mediamodifier / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "흰 종이와 계산기 및 펜 모습을 보여 주는 설명용 사진",
+            "en": "Calculator and pen beside blank paper in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "흰 종이와 계산기 및 펜 — 설명용 사진",
+            "en": "Calculator and pen beside blank paper — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1710488350873-392a99d1da5d?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-next-to-a-calculator-fgNgbnMdgBM",
+          "credit": "Jakub Żerdzicki / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북과 계산기로 숫자를 확인하는 업무 환경 모습을 보여 주는 설명용 사진",
+            "en": "Laptop and calculator used for financial records in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "노트북과 계산기로 숫자를 확인하는 업무 환경 — 설명용 사진",
+            "en": "Laptop and calculator used for financial records — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

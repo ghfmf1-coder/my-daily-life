@@ -1,0 +1,75 @@
+{
+  "slug": "repeat-excel-header-rows-on-every-printed-page",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "document",
+  "sources": [
+    {
+      "name": "Microsoft Support — Print the top row on every page",
+      "url": "https://support.microsoft.com/en-us/excel/print-the-top-row-on-every-page",
+      "locale": "en"
+    },
+    {
+      "name": "Microsoft Support — Print headings or titles on every page in Excel for Mac",
+      "url": "https://support.microsoft.com/en-us/excel/print-headings-or-titles-on-every-page-in-excel-for-mac",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Repeat Excel Header Rows on Every Printed Page",
+    "description": "Keep column labels visible when printing long spreadsheet reports using the desktop Print Titles setting.",
+    "problem": "A multipage worksheet can become hard to read when only the first printed page contains column labels. Excel's Print Titles setting repeats the designated rows without manually inserting additional header rows into the underlying data.",
+    "steps": [
+      [
+        "Open the worksheet in a supported desktop Excel version",
+        "Select the worksheet that contains your report and identify the exact row or consecutive rows that contain the column labels. Save the original workbook before changing print settings if other people use it."
+      ],
+      [
+        "Set the rows to repeat through Print Titles",
+        "In desktop Excel, open the Page Layout tab and select Print Titles. In the Page Setup sheet settings, enter the row reference for the repeated top rows, such as $1:$1 for the first row or $1:$2 for the first two rows."
+      ],
+      [
+        "Check the next printed page in Print Preview",
+        "Review the first and later pages to confirm that the intended labels repeat and the data remains legible. Adjust paper orientation, margins and scaling as necessary rather than duplicating header rows inside the source data."
+      ],
+      [
+        "Save the worksheet and verify the final printed output",
+        "Keep the updated print settings in the workbook and preview again before printing or saving to PDF. If using Excel for Mac, follow Microsoft's corresponding desktop instructions; the web version has different printing capabilities."
+      ]
+    ],
+    "alternative": "For a short report, you can export selected ranges separately with a header, but that adds manual maintenance. Desktop Print Titles is designed for repeated labels across printed pages.",
+    "toolIntro": "This is a step-by-step Excel guide; ABREDA does not modify your workbook or control your printer. Follow the Microsoft instructions for your installed version.",
+    "limits": "Microsoft Support guidance checked December 7, 2026. Excel for the web cannot currently repeat column headers when printing in the documented manner. Actual output also depends on printer and PDF settings.",
+    "faq": [
+      [
+        "Should I duplicate the header row throughout my actual spreadsheet?",
+        "No. Print Titles repeats selected rows in printed output without inserting extra rows into the data. This avoids disrupting filters, formulas and record counts."
+      ]
+    ]
+  },
+  "media": {
+    "category": "document",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/white-printer-paper-beside-silver-laptop-computer-Q2J2qQsoYH8",
+          "credit": "Markus Winkler / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북 옆에 인쇄된 업무 목록 모습을 보여 주는 설명용 사진",
+            "en": "Printed project list beside a laptop in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "노트북 옆에 인쇄된 업무 목록 — 설명용 사진",
+            "en": "Printed project list beside a laptop — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}
