@@ -80,16 +80,16 @@
     "photos": {
       "ko": [
         {
-          "url": "https://images.unsplash.com/photo-1664575262619-b28fef7a40a4?auto=format&fit=crop&w=1400&q=78",
-          "source": "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-241bwQl2uWE",
-          "credit": "Windows / Unsplash (Unsplash License)",
+          "url": "https://images.unsplash.com/photo-1631557777232-a2632ae3c67d?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-3q4V539j_bw",
+          "credit": "2H Media / Unsplash (Unsplash License)",
           "alt": {
-            "ko": "노트북에서 표 형식 업무 자료를 확인하는 사람",
-            "en": "Person working with tabular data on a laptop"
+            "ko": "나무 책상 위의 노트북과 업무용 서류",
+            "en": "Laptop and work papers on a wooden desk"
           },
           "caption": {
-            "ko": "노트북에서 표 형식 업무 자료를 확인하는 사람 — 주제와 관련된 예시 사진",
-            "en": "Person working with tabular data on a laptop — illustrative photograph"
+            "ko": "나무 책상 위의 노트북과 업무용 서류 — 주제 관련 예시 사진",
+            "en": "Laptop and work papers on a wooden desk — illustrative photograph"
           }
         }
       ],

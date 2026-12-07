@@ -56,16 +56,16 @@
     "photos": {
       "en": [
         {
-          "url": "https://images.unsplash.com/photo-1759752393975-7ca7b302fcc6?auto=format&fit=crop&w=1400&q=78",
-          "source": "https://unsplash.com/photos/hands-typing-on-a-laptop-with-a-spreadsheet-on-screen-iDqNlr1Y1_w",
-          "credit": "Bluestonex / Unsplash (Unsplash License)",
+          "url": "https://images.unsplash.com/photo-1779729686198-117c1307894d?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-desk-with-a-calculator-papers-eyeglasses-and-office-supplies-QV5VoI18Ld8",
+          "credit": "Berke Citak / Unsplash (Unsplash License)",
           "alt": {
-            "ko": "표 형태의 데이터를 노트북으로 확인하는 모습",
-            "en": "Hands reviewing tabular data on a laptop"
+            "ko": "계산기와 분석용 그래프 문서 및 안경",
+            "en": "Calculator, printed analytical charts and glasses"
           },
           "caption": {
-            "ko": "표 형태의 데이터를 노트북으로 확인하는 모습 — 주제와 관련된 예시 사진",
-            "en": "Hands reviewing tabular data on a laptop — illustrative photograph"
+            "ko": "계산기와 분석용 그래프 문서 및 안경 — 주제 관련 예시 사진",
+            "en": "Calculator, printed analytical charts and glasses — illustrative photograph"
           }
         }
       ]
