@@ -1,0 +1,18 @@
+{
+  "slug": "meeting-time-zone-planner",
+  "project": "tb-meeting-time-zone-planner",
+  "title": "해외 회의 시간대 변환기",
+  "title_en": "US and Global Meeting Time Zone Planner",
+  "description": "UTC 회의 시각을 입력해 서울과 미국·유럽·아시아 주요 도시의 날짜 및 시간을 비교합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

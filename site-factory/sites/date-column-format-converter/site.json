@@ -1,0 +1,18 @@
+{
+  "slug": "date-column-format-converter",
+  "project": "tb-date-column-format-converter",
+  "title": "날짜 형식 일괄 변환기",
+  "title_en": "Bulk Date Format Converter",
+  "description": "엑셀에서 복사한 날짜 열의 연·월·일 순서를 지정해 일괄 변환합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

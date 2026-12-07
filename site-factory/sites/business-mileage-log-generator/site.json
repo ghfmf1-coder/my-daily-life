@@ -1,0 +1,18 @@
+{
+  "slug": "business-mileage-log-generator",
+  "project": "tb-business-mileage-log-generator",
+  "title": "업무용 차량 주행기록 CSV 작성기",
+  "title_en": "Business Mileage Log Generator",
+  "description": "차량 한 대의 날짜별 주행거리와 운행 목적을 기록하고 CSV로 정리합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
