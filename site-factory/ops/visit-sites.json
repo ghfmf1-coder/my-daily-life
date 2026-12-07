@@ -598,6 +598,13 @@
       ]
     },
     {
+      "siteId": "tb-rental-deposit-rent-cost-comparison",
+      "url": "https://abreda.com/tools/rental-deposit-rent-cost-comparison/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-room-layout-planner",
       "url": "https://abreda.com/tools/room-layout-planner/",
       "origins": [
@@ -732,6 +739,20 @@
       "url": "https://abreda.com/tools/svg-laser-check/",
       "origins": [
         "https://tb-svg-laser-check.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-tax-filing-document-checklist",
+      "url": "https://abreda.com/tools/tax-filing-document-checklist/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-tax-settlement-balance-calculator",
+      "url": "https://abreda.com/tools/tax-settlement-balance-calculator/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {

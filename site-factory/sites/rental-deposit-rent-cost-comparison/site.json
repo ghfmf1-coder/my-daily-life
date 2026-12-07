@@ -1,0 +1,18 @@
+{
+  "slug": "rental-deposit-rent-cost-comparison",
+  "project": "tb-rental-deposit-rent-cost-comparison",
+  "title": "전세·월세 보증금 비용 비교 계산기",
+  "title_en": "Rent and Security Deposit Cost Comparison",
+  "description": "보증금과 월세, 관리비 및 직접 입력한 자금비용률을 비교해 계약별 지출을 구분합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
