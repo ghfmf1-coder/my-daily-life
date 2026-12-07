@@ -77,16 +77,16 @@
     "photos": {
       "ko": [
         {
-          "url": "https://images.unsplash.com/photo-1625225233840-695456021cde?auto=format&fit=crop&w=1400&q=78",
-          "source": "https://unsplash.com/photos/black-calculator-beside-black-pen-on-white-printer-paper-I3HPUolh5hA",
-          "credit": "Mediamodifier / Unsplash (Unsplash License)",
+          "url": "https://images.unsplash.com/photo-1779729686198-117c1307894d?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-desk-with-a-calculator-papers-eyeglasses-and-office-supplies-QV5VoI18Ld8",
+          "credit": "Berke Citak / Unsplash (Unsplash License)",
           "alt": {
-            "ko": "흰 종이와 계산기 및 펜 모습을 보여 주는 설명용 사진",
-            "en": "Calculator and pen beside blank paper in an illustrative photograph"
+            "ko": "계산기와 안경 및 수치가 적힌 서류를 보여 주는 사진",
+            "en": "Calculator, eyeglasses and numerical records on a desk"
           },
           "caption": {
-            "ko": "흰 종이와 계산기 및 펜 — 설명용 사진",
-            "en": "Calculator and pen beside blank paper — illustrative photograph"
+            "ko": "계산기와 서류 — 설명용 사진",
+            "en": "Calculator and documents — illustrative photograph"
           }
         }
       ],
