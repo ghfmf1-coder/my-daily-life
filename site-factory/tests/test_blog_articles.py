@@ -18,7 +18,7 @@ class BlogTests(TestCase):
         self.assertGreaterEqual(len(info),4)
         for post in articles:
             with self.subTest(slug=post['slug']):
-                for lang in ('ko','en'):
+                for lang in post['locales']:
                     d=post[lang]
                     self.assertGreaterEqual(len(d['steps']),3)
                     self.assertGreater(len(d['problem']),60)
@@ -54,6 +54,10 @@ class BlogTests(TestCase):
                 self.assertIn('grid-template-columns:repeat(2,minmax(0,1fr))!important',index,"Mobile blog list must remain two columns")
                 for post in posts:
                     page=directory/post['slug']/'index.html'
+                    if locale not in post['locales']:
+                        self.assertFalse(page.exists(),str(page))
+                        self.assertNotIn('href="/'+prefix+'/'+post['slug']+'/"',index)
+                        continue
                     self.assertTrue(page.is_file(),str(page))
                     text=page.read_text(encoding='utf8')
                     self.assertIn(html.escape(post[locale]['title']),text)
@@ -80,7 +84,8 @@ class BlogTests(TestCase):
                 self.assertEqual(sitemap.count('<loc>'+url+'</loc>'),1,url)
             for post in posts:
                 if post.get('updated'):
-                    for prefix in ('blog','en/blog'):
+                    for lang in post['locales']:
+                        prefix='blog' if lang=='ko' else 'en/blog'
                         u='https://abreda.com/'+prefix+'/'+post['slug']+'/'
                         self.assertIn('<loc>'+u+'</loc><lastmod>'+post['updated']+'</lastmod>',sitemap)
             source=(out/'index.html').read_text(encoding='utf8')
@@ -90,7 +95,7 @@ class BlogTests(TestCase):
             self.assertIn('href="/en/blog/"',english)
             self.assertTrue((out/'tools'/'pdf-page-workshop'/'index.html').is_file())
     def test_optional_photos_and_duplicate_rejection(self):
-        original=next(p for p in blog_articles.load() if p['type']=='information' and photo_set(p,'en'))
+        original=next(p for p in blog_articles.load() if p['type']=='information' and set(p['locales'])=={'ko','en'} and photo_set(p,'en'))
         photo=photo_set(original,'en')[0]
         post={**original,'slug':'text-only-test-fixture','published':'2026-11-29','category':'knowledge'}
         post.pop('media')
@@ -110,6 +115,32 @@ class BlogTests(TestCase):
             post['media']['photos']['en'].append({**photo,'url':photo['url'].split('?')[0]+'?w=400'})
             path.write_text(json.dumps(post),encoding='utf-8')
             with self.assertRaisesRegex(ValueError,'Duplicate published photo'):
+                blog_articles.load()
+    def test_single_locale_information_has_no_phantom_page_or_cross_language_link(self):
+        from blog_magazine import build
+        originals=blog_articles.load()
+        original=next(p for p in originals if p['type']=='information' and photo_set(p,'en') and set(p['locales'])=={'ko','en'})
+        photo=photo_set(original,'en')[0]
+        post={**original,'slug':'en-only-test-fixture','locales':['en'],
+              'sources':[{'name':'Test source','url':'https://www.irs.gov/','locale':'en'}],
+              'media':{'category':'money','photos':{'en':[photo]}}}
+        post.pop('ko')
+        with TemporaryDirectory() as tmp, mock.patch.object(blog_articles,'CONTENT',Path(tmp)):
+            path=Path(tmp)/'test.json'
+            path.write_text(json.dumps(post),encoding='utf-8')
+            loaded=next(p for p in blog_articles.load() if p['slug']==post['slug'])
+            self.assertEqual(loaded['locales'],['en'])
+            self.assertTrue(loaded['independent_locales'])
+            self.assertNotIn('hreflang=',article(loaded,'en',[loaded]).split('</head>')[0])
+            out=Path(tmp)/'out'
+            urls=build(out,[original,loaded])
+            self.assertIn('https://abreda.com/en/blog/en-only-test-fixture/',urls)
+            self.assertNotIn('https://abreda.com/blog/en-only-test-fixture/',urls)
+            self.assertFalse((out/'blog/en-only-test-fixture').exists())
+            self.assertNotIn('/blog/en-only-test-fixture/',(out/'blog/index.html').read_text())
+            post['media']={'category':'money'}
+            path.write_text(json.dumps(post),encoding='utf-8')
+            with self.assertRaisesRegex(ValueError,'require a distinct attributed photo'):
                 blog_articles.load()
     def test_draft_not_indexed_and_future_approved_tool_requires_review(self):
         with TemporaryDirectory() as td:

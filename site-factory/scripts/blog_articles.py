@@ -108,19 +108,29 @@ def load():
             if not en:raise ValueError('English article lacks an actual matching English tool: '+tool)
             links={'ko':ko,'en':en}
             tools.add(tool)
+        # Legacy records publish both languages. Explicit single-locale editorial
+        # records are not translations and must not generate phantom URLs.
+        locales=p.get('locales',['ko','en'])
+        if (not isinstance(locales,list) or not locales or
+            any(lang not in ('ko','en') for lang in locales) or len(set(locales))!=len(locales)):
+            raise ValueError('Invalid article locales: '+slug)
+        if len(locales)==1:
+            if kind!='information' or any(lang in p for lang in ('ko','en') if lang not in locales):
+                raise ValueError('Single-locale articles must be standalone information: '+slug)
+            p['independent_locales']=True
         if p.get('independent_locales'):
             if kind!='information':
                 raise ValueError('Independent locale content must be informational: '+slug)
-            if not all(any(r.get('locale')==lang for r in p['sources']) for lang in ('ko','en')):
+            if not all(any(r.get('locale')==lang for r in p['sources']) for lang in locales):
                 raise ValueError('Independent locale content requires primary sources for each language: '+slug)
-            if any(r.get('locale') not in ('ko','en') for r in p['sources']):
+            if any(r.get('locale') not in locales for r in p['sources']):
                 raise ValueError('Independent locale source must specify language: '+slug)
         date=p.get('published')
         if not isinstance(date,str):raise ValueError('Publication date required for '+slug)
         published_date=dt.date.fromisoformat(date)
         if p.get('updated') and dt.date.fromisoformat(p['updated']) < published_date:
             raise ValueError('Revision date precedes publication: '+slug)
-        for lang in ('ko','en'):
+        for lang in locales:
             check_language(lang,p.get(lang))
             title=' '.join(p[lang]['title'].split()).casefold()
             if title in titles[lang]:
@@ -142,6 +152,9 @@ def load():
             images=localized.get('ko',[])+localized.get('en',[])
         else:
             images=[cover] if 'image' in visual else []
+        if len(locales)==1:
+            if not isinstance(localized,dict) or set(localized)!=set(locales) or not localized[locales[0]]:
+                raise ValueError('Single-locale articles require a distinct attributed photo for their language: '+slug)
         for img in images:
             if not isinstance(img,dict) or not re.fullmatch(r'https://images[.]unsplash[.]com/photo-[\w-]+(?:\?[^<>\s]*)?', str(img.get('url',''))):
                 raise ValueError('Unknown or unapproved image source: '+slug)
@@ -160,7 +173,7 @@ def load():
                 raise ValueError('Duplicate published photo: '+photo_id+' in '+slug)
             photo_ids.add(photo_id)
         seen.add(slug)
-        posts.append({**p,'type':kind,'toolURLs':links,'media':visual})
+        posts.append({**p,'locales':locales,'type':kind,'toolURLs':links,'media':visual})
     # Editorial policy effective 2026-11-25. Reject copied substantive prose
     # on newly published articles; legacy articles can be repaired incrementally.
     def editorial_paragraphs(d):
@@ -169,12 +182,13 @@ def load():
     for lang in ('ko','en'):
         owners={}
         for post in posts:
+            if lang not in post['locales']:continue
             for paragraph in editorial_paragraphs(post[lang]):
                 normalized=re.sub(r'\s+',' ',paragraph.strip()).casefold()
                 if len(normalized)>=45:
                     owners.setdefault(normalized,set()).add(post['slug'])
         for post in posts:
-            if post['published']<'2026-11-25':
+            if lang not in post['locales'] or post['published']<'2026-11-25':
                 continue
             data=post[lang]
             for paragraph in editorial_paragraphs(data):

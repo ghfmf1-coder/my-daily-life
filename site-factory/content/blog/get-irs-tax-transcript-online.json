@@ -1,0 +1,88 @@
+{
+  "slug": "get-irs-tax-transcript-online",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "money",
+  "sources": [
+    {
+      "name": "IRS — Get your tax records and transcripts",
+      "url": "https://www.irs.gov/individuals/get-transcript",
+      "locale": "en"
+    },
+    {
+      "name": "IRS — Transcript types for individuals and ways to order them",
+      "url": "https://www.irs.gov/individuals/transcript-types-for-individuals-and-ways-to-order-them",
+      "locale": "en"
+    },
+    {
+      "name": "IRS Tax Topic 156 — transcript or copy of a tax return",
+      "url": "https://www.irs.gov/taxtopics/tc156",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Get an IRS Tax Transcript Online or by Mail",
+    "description": "Choose the correct IRS transcript, download it securely or request it by mail, and check what to do if your tax record is unavailable.",
+    "problem": "A lender, tax preparer or financial aid application may ask for a tax record, but sending the wrong transcript may delay processing. A transcript is a summary of IRS records, not necessarily a copy of the document you originally filed. Start with the exact record type and tax year requested by the recipient.",
+    "steps": [
+      [
+        "Choose the record that matches your purpose",
+        "For original return figures, select a tax return transcript. For changes or payments after filing, select a tax account transcript; a record of account combines these two. If you need employer or payer reporting, choose a wage and income transcript. A non-filing letter concerns whether a return has been processed, not whether you were legally required to file."
+      ],
+      [
+        "Sign in using the official IRS website",
+        "Open the IRS Get Your Tax Records and Transcripts page in the sources below. Follow the Individual Online Account sign-in link rather than a link received in an unsolicited email. Once signed in, locate the transcript options, select the requested type and tax year, then download or print the available record."
+      ],
+      [
+        "Verify the downloaded transcript before sharing",
+        "Check the tax year and transcript type against the original request. The IRS masks some identity details while leaving financial amounts visible. Keep the file in a restricted folder and use the recipient's secure submission channel; never post the transcript publicly or upload it to an unknown PDF tool."
+      ],
+      [
+        "Use the mail option if online access fails",
+        "For return and account transcripts, the IRS provides a mail request and automated phone service at 800-908-9946. Have the address from your latest return ready; the IRS sends records to its address on file. For other transcript types, use the current Form 4506-T instructions instead of selecting an unrelated record."
+      ],
+      [
+        "Handle missing records without inventing figures",
+        "A recently filed return may not yet be reflected, and a wage and income transcript may omit information not received by the IRS. Check the agency's availability guidance and contact the payer for missing documents. If you need the actual filed return rather than a transcript, use the separate Form 4506 process and check its fee and processing instructions."
+      ]
+    ],
+    "alternative": "If the requester will accept a different form of verification, confirm that directly before sending anything. Tax transcript access is free; a full return copy uses a separate procedure and may incur a fee.",
+    "toolIntro": "This guide directs you to the official IRS record service. ABREDA does not handle taxpayer sign-in, store tax transcripts, or request documents for visitors.",
+    "limits": "Official IRS instructions checked December 7, 2026. Availability depends on tax year, processing and the type of record. A wage transcript is not proof that every payer has reported income, and a non-filing letter is not a determination of filing obligations.",
+    "faq": [
+      [
+        "Is an IRS tax transcript the same as a copy of my tax return?",
+        "No. A transcript contains selected data from IRS records. If a recipient requires the original return copy rather than a transcript, review the IRS Form 4506 procedure."
+      ],
+      [
+        "Can I request a transcript if I cannot sign in online?",
+        "Yes. Use the IRS mail or automated telephone option for eligible return and account transcripts, or Form 4506-T for the other listed transcript types. Verify your mailing address and the requested record type first."
+      ]
+    ]
+  },
+  "media": {
+    "category": "money",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627474-ae6acc69ac42?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/calculator-and-papers-in-a-folder-on-a-dark-surface-_1QHMYHNeN0",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "어두운 책상 위 서류 폴더와 계산기",
+            "en": "Calculator and paper records in a folder on a dark desk"
+          },
+          "caption": {
+            "ko": "세금 기록을 정리하는 상황을 보여주는 예시 사진",
+            "en": "Illustrative photograph of organized paperwork, not an IRS transcript."
+          }
+        }
+      ]
+    }
+  }
+}
