@@ -1,0 +1,80 @@
+{
+  "slug": "rental-loan-repayment-tax-deduction-documents",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "ko"
+  ],
+  "independent_locales": true,
+  "category": "money",
+  "ko": {
+    "title": "전세대출 원리금 상환액 연말정산 소득공제와 제출서류",
+    "description": "2026년 귀속 소득세법을 기준으로 주택임차차입금 소득공제 요건과 금융기관 증빙을 확인합니다.",
+    "problem": "전세보증금을 마련하기 위해 받은 대출의 원금과 이자를 갚았다고 해서 모든 대출이 공제되는 것은 아닙니다. 무주택 세대 여부, 임차 주택의 규모, 차입처와 대출 실행 시점 등이 법에서 정한 요건에 맞는지 구분해야 합니다.",
+    "steps": [
+      [
+        "연말 기준 무주택 여부와 임차 조건 확인",
+        "2026년 12월 31일 현재의 세대 주택 보유 여부를 확인합니다. 세대주가 아닌 근로자는 세대주의 관련 주택 공제 신청 여부 등 추가 조건을 확인해야 하며 임차 주택은 시행령상 규모와 부속 토지 조건을 충족해야 합니다."
+      ],
+      [
+        "차입 계약과 실행 날짜를 서류로 대조",
+        "임대차계약서의 입주일, 주민등록 전입일 및 금융기관 대출 실행일을 비교합니다. 금융기관 차입인지 개인 차입인지에 따라 적용 요건이 달라지므로 소득세법 시행령 제112조에서 해당 유형의 조건을 확인하세요."
+      ],
+      [
+        "올해 실제 상환액과 공동 공제 한도 점검",
+        "해당 연도에 지급한 적격 원리금 상환액을 금융기관 증명서에서 확인합니다. 소득세법 제52조 제4항에 따른 공제율은 40%이며 주택마련저축 소득공제와 합한 연간 공제 한도는 400만원입니다. 이 금액은 과세대상 소득에서 공제하는 금액으로 환급액과 동일하지 않습니다."
+      ],
+      [
+        "간소화 자료 누락 여부와 증빙 제출",
+        "홈택스 연말정산 간소화에서 해당 항목의 자료를 조회합니다. 금융회사 발급 상환 증명서, 주민등록표등본, 임대차계약서 사본 및 상환 증빙을 대조하고 회사 담당자가 요구하는 방법으로 제출하세요."
+      ]
+    ],
+    "alternative": "간소화 서비스에 자료가 없더라도 금융기관이 발급하는 적격 상환 증명서를 확인할 수 있습니다. 차입 유형이나 세대 요건이 불분명하면 국세청 126 상담 또는 회사 연말정산 담당자에게 계약서와 대출 증빙을 제시하세요.",
+    "toolIntro": "연말정산 간소화 자료와 금융기관 상환 증명서를 비교하는 안내입니다. 대출의 공제 적격 여부를 자동 승인하거나 예상 환급액을 계산하지 않습니다.",
+    "limits": "2026년 11월 19일 시행 소득세법 제52조와 2026년 시행 소득세법 시행령 제112조를 확인했습니다. 국세청 맞춤 안내는 2025년 등기현황을 바탕으로 작성된 자료이므로 실제 2026년 말 세대 현황과 대출 조건을 따로 확인해야 합니다. 일반 신용대출이나 적격 요건을 충족하지 않은 차입금은 제외될 수 있습니다.",
+    "faq": [
+      [
+        "원리금 상환액의 40%가 그대로 환급되나요?",
+        "아닙니다. 적격 상환액의 일정 비율을 한도 내에서 근로소득금액에서 차감하는 소득공제입니다. 실제 세액 차이는 다른 공제와 과세표준 및 기납부 세액에 따라 결정됩니다."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청 — 주택임차차입금 원리금 상환액 소득공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239021",
+      "locale": "ko"
+    },
+    {
+      "name": "국가법령정보센터 — 소득세법 제52조 (2026.11.19 시행)",
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20261119&joNo=005200&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=11",
+      "locale": "ko"
+    },
+    {
+      "name": "국가법령정보센터 — 소득세법 시행령 제112조",
+      "url": "https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000316945",
+      "locale": "ko"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1759429255330-51145b170dad?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/folder-with-house-drawings-and-keys-miniature-houses-sCV3336RlIw",
+          "credit": "Jakub Żerdzicki / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "주택 도면이 담긴 서류와 열쇠 및 작은 집 모형",
+            "en": "House drawings, keys and miniature house models"
+          },
+          "caption": {
+            "ko": "주택 도면이 담긴 서류와 열쇠 및 작은 집 모형 — 주제 관련 예시 사진",
+            "en": "House drawings, keys and miniature house models — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

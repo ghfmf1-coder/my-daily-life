@@ -1,0 +1,18 @@
+{
+  "slug": "print-page-fit-calculator",
+  "project": "tb-print-page-fit-calculator",
+  "title": "용지 맞춤 인쇄 배율 계산기",
+  "title_en": "Print Page Fit and Scale Calculator",
+  "description": "원본 문서 크기와 용지 규격, 여백을 입력해 잘림 없는 인쇄 배율을 계산합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
