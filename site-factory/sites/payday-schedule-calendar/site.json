@@ -1,0 +1,18 @@
+{
+  "slug": "payday-schedule-calendar",
+  "project": "tb-payday-schedule-calendar",
+  "title": "급여 지급일 일정 계산기",
+  "title_en": "Payday Schedule Calendar",
+  "description": "확인된 급여 지급일과 주기를 입력해 이후 지급 예정일을 정리합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

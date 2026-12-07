@@ -1,0 +1,18 @@
+{
+  "slug": "sha256-file-checksum-verifier",
+  "project": "tb-sha256-file-checksum-verifier",
+  "title": "파일 SHA-256 무결성 확인기",
+  "title_en": "SHA-256 File Checksum Verifier",
+  "description": "파일을 서버에 올리지 않고 SHA-256 해시를 계산해 공식 체크섬과 비교합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

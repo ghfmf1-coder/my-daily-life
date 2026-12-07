@@ -1,0 +1,110 @@
+{
+  "slug": "compare-spreadsheet-rows-by-unique-id",
+  "type": "tool",
+  "tool": "spreadsheet-keyed-row-compare",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "엑셀 표에서 고유번호 기준으로 변경된 행을 찾는 방법",
+    "description": "행의 순서가 바뀐 두 표에서 추가·삭제 및 값 변경을 고유번호로 구분합니다.",
+    "problem": "제품 목록이나 거래 내역을 갱신하면서 중간에 행이 삽입되면 같은 행 번호를 직접 비교하는 방식은 잘못된 변경 표시를 만들 수 있습니다. 각 레코드를 식별하는 고유번호가 필요합니다.",
+    "steps": [
+      [
+        "두 표의 첫 열에 동일한 고유번호 배치하기",
+        "상품코드나 주문번호처럼 각 행을 식별하는 값을 첫 열에 배치합니다. 중복 번호나 빈 번호가 있으면 해당 값을 원본에서 먼저 정리하고 열 이름 및 열 순서를 맞춥니다."
+      ],
+      [
+        "머리글을 포함해 두 표를 복사하기",
+        "엑셀에서 이전 표와 새 표를 각각 선택하고 붙여넣습니다. 셀 안에 탭이나 줄바꿈이 들어간 복잡한 표는 이 입력 방식에서 정확히 분리되지 않을 수 있으므로 단순한 자료만 사용합니다."
+      ],
+      [
+        "추가 삭제 변경 결과를 원본에서 확인하기",
+        "비교 결과는 고유번호가 새로 생겼는지, 사라졌는지, 같은 번호의 다른 열 값이 변경되었는지 구분합니다. 결과를 바탕으로 실제 원본 문서를 확인하고 필요한 행만 검토합니다."
+      ]
+    ],
+    "alternative": "지원되는 엑셀 버전에서 XLOOKUP으로 고유번호의 값들을 조회하고 추가 또는 누락된 번호를 별도로 확인할 수 있습니다.",
+    "toolIntro": "붙여넣은 탭 구분 표를 첫 열의 문자열 기준으로 비교합니다. 행 순서는 결과에 영향을 주지 않습니다.",
+    "limits": "수식 자체나 표시 형식, 여러 시트, 병합 셀 및 셀 내부 탭·줄바꿈을 비교하지 않습니다. 단순 표의 복사된 값만 검사합니다.",
+    "faq": [
+      [
+        "행의 위치가 달라져도 변경으로 표시되나요?",
+        "고유번호가 같고 나머지 열의 복사된 값이 동일하면 변경으로 표시하지 않습니다. 열 순서 자체는 같아야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Compare Spreadsheet Rows by a Unique Identifier",
+    "description": "Find added, removed and changed records in two copied tables even when rows have been reordered.",
+    "problem": "Reconciling two spreadsheets by row position can produce false differences when a product or customer record moves. A stable unique identifier gives each record an independent comparison key.",
+    "steps": [
+      [
+        "Choose a stable unique identifier for each row",
+        "Move an order number, product SKU or other unique record identifier into the first column of both tables. Check that no identifier is blank or repeated and that column headers appear in the same order."
+      ],
+      [
+        "Paste the values including the header row",
+        "Copy both rectangular ranges into their corresponding fields. Pasted table data should use tabs between cells and line breaks between records; avoid cells containing embedded tabs or line breaks."
+      ],
+      [
+        "Inspect added removed and modified records",
+        "Review each reported identifier and changed column against the original spreadsheet. If an apparent difference is caused by formatting rather than a changed underlying value, verify the source workbook before updating records."
+      ]
+    ],
+    "alternative": "Use an exact-match spreadsheet lookup such as MATCH with match type zero or XLOOKUP where supported, and compare the returned fields individually.",
+    "toolIntro": "ABREDA matches copied rows by their first column and reports changes in the remaining displayed cell values, independently of row position.",
+    "limits": "The comparison does not read workbook files, inspect formulas, preserve formatting or parse multiline quoted cells. Duplicate identifiers and mismatched headers are rejected.",
+    "faq": [
+      [
+        "Can I use names as the record identifier?",
+        "Only if every name is unique and stable in both tables. A dedicated record ID is more reliable when different people or products can share a name."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft 지원 — XLOOKUP 함수",
+      "url": "https://support.microsoft.com/ko-kr/excel/functions/xlookup-function",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support — MATCH function",
+      "url": "https://support.microsoft.com/en-us/excel/functions/match-function",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "document",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1653933606308-26e3aade9bb8?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-pair-of-glasses-sitting-on-top-of-a-table-i9f7AslcTqU",
+          "credit": "Wouter De Praetere / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "스프레드시트 위에 놓인 안경 모습을 보여 주는 설명용 사진",
+            "en": "Eyeglasses resting on a spreadsheet in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "스프레드시트 위에 놓인 안경 — 설명용 사진",
+            "en": "Eyeglasses resting on a spreadsheet — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1768483538267-fce52de424d5?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/person-working-on-a-laptop-at-a-desk-pPpUCaudT5Q",
+          "credit": "Gabriel Weyand / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "노트북에서 업무 데이터를 확인하는 모습 모습을 보여 주는 설명용 사진",
+            "en": "Person reviewing data on a laptop in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "노트북에서 업무 데이터를 확인하는 모습 — 설명용 사진",
+            "en": "Person reviewing data on a laptop — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

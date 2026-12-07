@@ -243,6 +243,13 @@
       ]
     },
     {
+      "siteId": "tb-expense-receipt-category-ledger",
+      "url": "https://abreda.com/tools/expense-receipt-category-ledger/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-fabric-length-calculator",
       "url": "https://abreda.com/tools/fabric-length-calculator/",
       "origins": [
@@ -465,6 +472,20 @@
       ]
     },
     {
+      "siteId": "tb-payday-schedule-calendar",
+      "url": "https://abreda.com/tools/payday-schedule-calendar/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-paystub-net-payment-reconciliation",
+      "url": "https://abreda.com/tools/paystub-net-payment-reconciliation/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-pdf-compressor",
       "url": "https://abreda.com/tools/pdf-compressor/",
       "origins": [
@@ -630,6 +651,13 @@
       ]
     },
     {
+      "siteId": "tb-sha256-file-checksum-verifier",
+      "url": "https://abreda.com/tools/sha256-file-checksum-verifier/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-share-qr-card",
       "url": "https://abreda.com/tools/share-qr-card/",
       "origins": [
@@ -681,6 +709,13 @@
     {
       "siteId": "tb-soil-volume-calculator",
       "url": "https://abreda.com/tools/soil-volume-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-spreadsheet-keyed-row-compare",
+      "url": "https://abreda.com/tools/spreadsheet-keyed-row-compare/",
       "origins": [
         "https://abreda.com"
       ]

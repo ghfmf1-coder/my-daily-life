@@ -1,0 +1,75 @@
+{
+  "slug": "request-federal-tax-filing-extension",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "money",
+  "sources": [
+    {
+      "name": "IRS — Topic 304, Extensions of time to file your tax return",
+      "url": "https://www.irs.gov/taxtopics/tc304",
+      "locale": "en"
+    },
+    {
+      "name": "Taxpayer Advocate Service — Extensions of Time to File",
+      "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/extensions/",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Request a Federal Individual Tax Filing Extension",
+    "description": "Understand the filing-extension process, the original payment deadline and how to retain confirmation.",
+    "problem": "An incomplete return or a missing tax document may require additional time to file. The IRS distinguishes additional filing time from additional time to pay; confusing the two can result in interest or penalties.",
+    "steps": [
+      [
+        "Confirm the original due date for your circumstances",
+        "Open IRS Topic 304 and the current filing instructions for the relevant tax year. Check whether you have a standard due date or a special deadline because of disaster relief, overseas residence or another applicable provision."
+      ],
+      [
+        "Determine the amount that needs to be paid",
+        "Use the official instructions or a qualified preparer to calculate the tax expected to be owed. A filing extension does not automatically postpone the original payment deadline, so review payment options even if the return is incomplete."
+      ],
+      [
+        "Submit the extension using an official method",
+        "Use the IRS extension instructions, which include designated electronic payment methods or filing the applicable extension form. Make sure the payment or request is identified as an extension for the correct tax year."
+      ],
+      [
+        "Retain confirmation and complete the return by its new due date",
+        "Save the submission or payment acknowledgement and continue collecting the missing documents. Verify the extended filing deadline for your circumstances and include appropriate payments when preparing the completed return."
+      ]
+    ],
+    "alternative": "If paying the entire balance is difficult, review the IRS payment options separately. Do not assume that submitting an extension establishes a payment plan.",
+    "toolIntro": "This guide provides procedural instructions and official links. ABREDA cannot file an extension or determine the tax you owe.",
+    "limits": "IRS guidance checked December 7, 2026. Individual federal extensions, special deadlines and state returns can differ. The process does not guarantee waiver of penalties or interest.",
+    "faq": [
+      [
+        "Does an extension let me pay my federal taxes at the extended filing deadline?",
+        "No. The IRS distinguishes the time to file from the time to pay. Review the original payment deadline and any applicable exceptions in the official instructions."
+      ]
+    ]
+  },
+  "media": {
+    "category": "money",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1772588627373-729b0f47e5bb?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/person-reviewing-documents-with-calculator-and-laptop-tLqtcDZltPs",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 소득세 서류를 계산기와 함께 검토하는 모습 모습을 보여 주는 설명용 사진",
+            "en": "Person reviewing US tax paperwork with a calculator in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "미국 소득세 서류를 계산기와 함께 검토하는 모습 — 설명용 사진",
+            "en": "Person reviewing US tax paperwork with a calculator — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

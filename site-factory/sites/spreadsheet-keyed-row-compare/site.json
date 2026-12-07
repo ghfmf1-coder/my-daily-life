@@ -1,0 +1,18 @@
+{
+  "slug": "spreadsheet-keyed-row-compare",
+  "project": "tb-spreadsheet-keyed-row-compare",
+  "title": "스프레드시트 고유번호 행 비교기",
+  "title_en": "Spreadsheet Row Comparison by Unique ID",
+  "description": "엑셀에서 복사한 두 표를 첫 열의 고유번호로 연결해 추가·삭제·변경 행을 찾습니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "plan-paydays-from-confirmed-payroll-cycle",
+  "type": "tool",
+  "tool": "payday-schedule-calendar",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "급여 지급일을 월별 일정표로 정리하는 방법",
+    "description": "근로계약서에서 확인한 지급일을 기준으로 향후 일정과 월말 예외를 검토합니다.",
+    "problem": "급여일과 카드대금 납부일이 가까울 때 실제 입금일을 확인하지 않으면 자금 일정이 어긋날 수 있습니다. 고용노동부는 임금의 정기 지급일을 안내하지만 개별 회사의 휴일 조정 방식은 별도로 확인해야 합니다.",
+    "steps": [
+      [
+        "근로계약서에 정해진 지급일 확인하기",
+        "근로계약서나 급여 담당자에게 정기 지급일을 확인합니다. 입금 내역에서 확인된 첫 지급일을 달력에 입력하고 급여 산정 기간과 지급일을 혼동하지 않습니다."
+      ],
+      [
+        "월별 지급 방식과 예외 구분하기",
+        "매월 같은 날짜인 경우 monthly, 매월 말일로 약정된 경우 last를 선택합니다. 해당 날짜가 존재하지 않는 달에는 월말로 제한되므로 회사의 실제 규정과 비교합니다."
+      ],
+      [
+        "출력된 일정과 휴일 규정 대조하기",
+        "표시된 지급일은 주기 계산 결과입니다. 토요일, 일요일, 공휴일에 급여 지급일을 앞당기거나 늦추는 회사는 해당 월의 공지를 확인한 뒤 개인 일정표에 반영합니다."
+      ]
+    ],
+    "alternative": "스프레드시트의 날짜 함수나 스마트폰 달력 반복 일정으로 관리할 수 있으며 회사의 확정된 급여 지급 공지가 우선합니다.",
+    "toolIntro": "확인된 첫 지급일을 기준으로 선택한 주기의 이후 날짜를 표로 출력합니다. 휴일을 자동 적용하지 않습니다.",
+    "limits": "정기 지급 일정만 산술적으로 계산하며 실제 입금을 보장하지 않습니다. 상여금, 퇴직금, 휴일 조정과 변경된 계약은 반영하지 않습니다.",
+    "faq": [
+      [
+        "매월 31일 지급하는 회사의 2월은 어떻게 표시되나요?",
+        "monthly 방식에서는 해당 월에 31일이 없으면 그 달의 마지막 날을 표시합니다. 실제 회사의 지급 규정은 별도로 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Build a Payday Calendar From Your Payroll Cycle",
+    "description": "Use a confirmed paycheck date to organize recurring weekly, biweekly or monthly paydays.",
+    "problem": "Payday frequency differs across US employers and state requirements. A biweekly cycle is not the same as twice-monthly payroll, and assuming every month has the same number of paychecks can create budgeting errors.",
+    "steps": [
+      [
+        "Verify the first payday and payroll frequency",
+        "Check your employer's payroll schedule or a recent pay stub. Determine whether paydays recur every seven days, every fourteen days or on a specified monthly date, rather than inferring the cycle from a single month."
+      ],
+      [
+        "Generate the recurring dates using the confirmed cycle",
+        "Enter the confirmed first date, select the matching interval and choose the number of dates. Monthly mode preserves the original day where possible; month-end mode uses the last day of each following month."
+      ],
+      [
+        "Check weekends, holidays and payroll exceptions",
+        "Compare the generated dates with the employer's official calendar. Banks and employers may process holidays differently, so do not schedule irreversible payments based solely on a computed date."
+      ]
+    ],
+    "alternative": "Use the employer's payroll portal or a spreadsheet calendar as the authoritative schedule for irregular payroll and semi-monthly arrangements.",
+    "toolIntro": "The tool generates recurring dates from a real starting payday using calendar arithmetic, without predicting deposit availability.",
+    "limits": "State payroll law, semi-monthly arrangements, bank holidays, payroll delays and employer exceptions are not automatically handled. Confirm the actual schedule with payroll.",
+    "faq": [
+      [
+        "Does biweekly mean two paychecks in every month?",
+        "No. A fourteen-day cycle is distinct from a twice-monthly schedule, so the number of paydays falling in an individual calendar month can vary."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "고용노동부 — 임금명세서 교부 시기",
+      "url": "https://1350.moel.go.kr/home/hp/data/faqView.do?faq_idx=1000000949",
+      "locale": "ko"
+    },
+    {
+      "name": "US Department of Labor — State Payday Requirements",
+      "url": "https://www.dol.gov/agencies/whd/state/payday",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "daily",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1761058556617-ddd0f3b9795e?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-small-desk-calendar-sits-beside-a-stack-of-books-211NmLyOzYU",
+          "credit": "Yaqing Wei / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "책 옆에 놓인 작은 탁상 달력 모습을 보여 주는 설명용 사진",
+            "en": "Small desk calendar beside books in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "책 옆에 놓인 작은 탁상 달력 — 설명용 사진",
+            "en": "Small desk calendar beside books — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1676287571982-611b20c9752f?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-notepad-with-a-spiral-notebook-on-top-of-it-_g01VrS5Hmw",
+          "credit": "Walls.io / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "날짜가 표시된 업무 계획 수첩 모습을 보여 주는 설명용 사진",
+            "en": "Dated planning notebook in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "날짜가 표시된 업무 계획 수첩 — 설명용 사진",
+            "en": "Dated planning notebook — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "update-irs-address-after-moving",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "daily",
+  "sources": [
+    {
+      "name": "IRS — Address changes",
+      "url": "https://www.irs.gov/faqs/irs-procedures/address-changes/address-changes",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Update Your Address With the IRS After Moving",
+    "description": "Choose an official address-change method and verify whether a personal or business form applies.",
+    "problem": "Moving to a new home can interrupt delivery of IRS notices, refund correspondence and identity verification letters. Forwarding mail alone may not update the address maintained by the IRS for every purpose.",
+    "steps": [
+      [
+        "Check whether the change concerns an individual or business",
+        "Review the IRS address-change instructions and identify the record that needs updating. Form 8822 applies to a personal address change, while Form 8822-B addresses certain business changes."
+      ],
+      [
+        "Choose one of the official notification methods",
+        "The IRS lists methods including updating the address on a tax return, sending the appropriate address-change form, a signed written statement or direct notification after identity verification. Follow the specific instructions for your circumstances."
+      ],
+      [
+        "Use the current form and its mailing instructions",
+        "If mailing a form, download it from the IRS website and use its current directions rather than an old saved form or an address from an unofficial article. Keep a copy of the completed form and relevant mailing records securely."
+      ],
+      [
+        "Monitor important correspondence while the change is processed",
+        "Arrange appropriate mail forwarding and update other agencies separately when necessary. If you have an outstanding IRS notice, follow its instructions and use an official IRS contact method to resolve address-related delivery issues."
+      ]
+    ],
+    "alternative": "If you are filing an upcoming return, review the IRS instructions for notifying it of a new address on that return instead of automatically sending a duplicate form.",
+    "toolIntro": "The guide links to the IRS address-change procedures; ABREDA cannot update IRS records and does not request your old address, new address or taxpayer ID.",
+    "limits": "IRS guidance checked December 7, 2026. Different rules apply to businesses, jointly filed returns and specific circumstances. Processing is not instantaneous and other agencies maintain separate records.",
+    "faq": [
+      [
+        "Does changing my address with the Postal Service automatically update all IRS records?",
+        "Do not assume that mail forwarding updates every IRS record. Follow the IRS address-change guidance and choose the official notification method appropriate to your situation."
+      ]
+    ]
+  },
+  "media": {
+    "category": "daily",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1677515693913-18923e8f2257?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-mailbox-on-a-sidewalk-in-front-of-a-house-e7oD79wBhtA",
+          "credit": "Coleman Glover / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 주택 앞 도로변 우편함 모습을 보여 주는 설명용 사진",
+            "en": "Residential mailbox beside a sidewalk in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "미국 주택 앞 도로변 우편함 — 설명용 사진",
+            "en": "Residential mailbox beside a sidewalk — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

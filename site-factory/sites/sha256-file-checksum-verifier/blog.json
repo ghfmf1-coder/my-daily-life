@@ -1,0 +1,115 @@
+{
+  "slug": "verify-downloaded-file-sha256-checksum",
+  "type": "tool",
+  "tool": "sha256-file-checksum-verifier",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "다운로드한 파일의 SHA-256 체크섬을 검증하는 방법",
+    "description": "공식 배포자가 제공한 SHA-256 값과 실제 파일의 해시를 직접 비교합니다.",
+    "problem": "같은 파일명이나 파일 크기만으로 다운로드한 파일이 원본과 같은지 확인할 수 없습니다. 배포자가 신뢰할 수 있는 경로에서 공개한 해시값과 실제 파일의 해시값을 대조하면 파일 변경 여부를 확인하는 데 도움이 됩니다.",
+    "steps": [
+      [
+        "공식 배포 페이지의 해시값 확보하기",
+        "다운로드 제공자의 공식 사이트나 서명된 릴리스 정보에서 SHA-256 체크섬을 찾습니다. 파일과 해시값을 모두 출처가 불분명한 동일 사이트에서 받으면 검증의 신뢰가 낮아집니다."
+      ],
+      [
+        "검증할 파일과 해시값 입력하기",
+        "파일을 선택하고 공식 값이 있다면 육십사 자리의 십육진수 해시를 입력합니다. 브라우저는 파일의 실제 바이트를 읽어서 SHA-256을 계산하며 파일 내용을 서버로 전송하지 않습니다."
+      ],
+      [
+        "일치 여부와 배포자 신뢰를 확인하기",
+        "두 해시가 일치하지 않으면 파일 버전과 해시 알고리즘을 다시 확인하고 공식 경로에서 재다운로드합니다. 일치하더라도 악성 파일이 아닌지 또는 배포자 자체가 신뢰할 만한지는 별도 확인이 필요합니다."
+      ]
+    ],
+    "alternative": "Windows PowerShell에서 Get-FileHash를 사용해 SHA-256을 계산한 뒤 공식 체크섬과 비교할 수 있습니다.",
+    "toolIntro": "파일 한 개의 SHA-256을 로컬에서 계산하며 입력한 예상값과 대소문자를 구분하지 않고 비교합니다.",
+    "limits": "파일의 안전성이나 디지털 서명 및 배포자의 신원은 검증하지 않습니다. 메모리 사용을 제한하기 위해 32 MiB 이하 파일만 처리합니다.",
+    "faq": [
+      [
+        "해시가 일치하면 바이러스가 없다고 봐도 되나요?",
+        "아닙니다. 신뢰할 수 있는 원본과 바이트가 일치한다는 검증에 도움이 될 뿐이며 파일의 안전성이나 배포자 신뢰까지 보장하지 않습니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Verify a Downloaded File With a SHA-256 Checksum",
+    "description": "Compare a file's local cryptographic digest against a checksum published by a trusted software provider.",
+    "problem": "A matching filename is not evidence that a download matches the intended release. A SHA-256 checksum can help detect changes or corruption when the expected digest comes from a trustworthy independent source.",
+    "steps": [
+      [
+        "Locate the publisher's trusted SHA-256 value",
+        "Find the official download or signed release information for the exact file and version. Confirm the algorithm is SHA-256 rather than MD5 or SHA-1, and avoid relying on a checksum from an unknown mirror."
+      ],
+      [
+        "Calculate the digest from the actual local file",
+        "Choose the downloaded file and paste the expected hexadecimal checksum if available. The browser computes the digest from the bytes of the selected file; it does not require a file upload to a remote service."
+      ],
+      [
+        "Investigate mismatches before opening the download",
+        "If the values differ, check whether the filename, version or selected algorithm is wrong, then obtain a fresh copy from the publisher. A matching hash is not a substitute for verifying signatures or evaluating the publisher."
+      ]
+    ],
+    "alternative": "Use Get-FileHash in Windows PowerShell to calculate SHA-256 on the original local file, and compare the displayed value to the trusted reference.",
+    "toolIntro": "The verifier computes SHA-256 locally and optionally reports whether it matches the expected sixty-four-character hexadecimal value.",
+    "limits": "It checks byte-level consistency only, not malware or publisher authenticity. Files above 32 MiB require a separate local utility because the browser digest API reads the complete input.",
+    "faq": [
+      [
+        "Is a checksum from the same untrusted download mirror enough?",
+        "No. If an attacker can replace both the file and the displayed checksum, the comparison may succeed even for an altered file. Obtain the expected value from a trusted channel."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "Microsoft Learn — Get-FileHash 한국어",
+      "url": "https://learn.microsoft.com/ko-kr/powershell/module/microsoft.powershell.utility/get-filehash",
+      "locale": "ko"
+    },
+    {
+      "name": "MDN — SubtleCrypto.digest",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/digest",
+      "locale": "en"
+    },
+    {
+      "name": "Microsoft Learn — Get-FileHash",
+      "url": "https://learn.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Utility/Get-FileHash",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "privacy",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1676407591026-824246b4a102?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-white-desk-EVG1imkuIWw",
+          "credit": "Victor Carvalho / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "흰색 책상 위의 노트북 컴퓨터 모습을 보여 주는 설명용 사진",
+            "en": "Laptop on a white desk in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "흰색 책상 위의 노트북 컴퓨터 — 설명용 사진",
+            "en": "Laptop on a white desk — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1660891149845-164ef230d724?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-2FOAQ1TRpgQ",
+          "credit": "Tai Bui / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "책상 위에서 사용하는 노트북 모습을 보여 주는 설명용 사진",
+            "en": "Laptop computer on a desk in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "책상 위에서 사용하는 노트북 — 설명용 사진",
+            "en": "Laptop computer on a desk — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

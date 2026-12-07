@@ -1,0 +1,110 @@
+{
+  "slug": "organize-expense-receipts-by-category",
+  "type": "tool",
+  "tool": "expense-receipt-category-ledger",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "사업 지출 영수증을 거래처와 분류별로 정리하는 방법",
+    "description": "실제 지출 증빙과 환불 내역을 연결해 항목별 순지출을 확인합니다.",
+    "problem": "카드명세서만 보관하고 거래 목적이나 실제 공급받은 내용을 기록하지 않으면 사업 관련 지출을 검토하기 어려울 수 있습니다. 국세청 안내에 따라 장부와 증빙 자료를 함께 보관할 필요가 있습니다.",
+    "steps": [
+      [
+        "실제 영수증과 거래 증빙을 모으기",
+        "거래 날짜, 거래처, 지출 목적과 금액을 원본 영수증 및 카드전표에서 확인합니다. 사업 관련 여부와 법정 증빙 요건은 본인의 거래 형태와 신고 기준에 맞춰 별도로 검토합니다."
+      ],
+      [
+        "분류명과 환불액을 별도 열에 기록하기",
+        "날짜는 연월일 순서의 숫자 형식으로 작성하고 같은 지출 분류에 일관된 이름을 사용합니다. 원본 지출에 연결되는 실제 환불이 있다면 환불액 열에 입력하되 원본보다 큰 금액은 따로 검토합니다."
+      ],
+      [
+        "순지출 합계를 원본 장부와 대조하기",
+        "분류별 지출액에서 연결된 환불액을 차감한 합계를 확인합니다. 중복 영수증은 원본에서 먼저 제거하고 출력된 합계가 세무상 필요경비로 자동 인정되는 것은 아니라는 점을 확인합니다."
+      ]
+    ],
+    "alternative": "국세청 간편장부 서식 또는 본인의 기장 의무에 맞는 회계 프로그램으로 거래와 증빙을 함께 관리할 수 있습니다.",
+    "toolIntro": "사용자가 입력한 지출과 환불을 원 단위로 합산하고 분류별 순지출을 표시합니다.",
+    "limits": "법정 장부의 완성, 매입세액 공제, 필요경비 자격, 감가상각 및 중복 증빙 판단을 자동 수행하지 않습니다.",
+    "faq": [
+      [
+        "분류 합계가 곧 세금 신고에 들어가는 필요경비인가요?",
+        "아닙니다. 실제 사업 관련성, 증빙 요건과 신고 유형을 따로 확인해야 하며 이 도구는 입력된 금액의 산술 합계를 제공합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Organize Small Business Expense Receipts by Category",
+    "description": "Track actual amounts paid and refunds while retaining the supporting record for each transaction.",
+    "problem": "A bank statement may show payment activity without explaining the business purpose of a purchase. IRS recordkeeping guidance calls for records that support income and expenses, including details such as dates, payees and amounts.",
+    "steps": [
+      [
+        "Gather the records for each actual transaction",
+        "Use receipts, invoices and payment confirmations to verify the transaction date, payee, amount and description. Keep the source documents and record the business purpose in your underlying ledger."
+      ],
+      [
+        "Assign consistent categories and connect refunds",
+        "Prepare five tab-separated fields for each transaction: date, category, payee, paid amount and refund amount. Use one currency and link a refund to the original payment before including it in the same record."
+      ],
+      [
+        "Reconcile the category totals with your accounting records",
+        "Review gross spending, refunds and net spending by category. Investigate duplicate receipts and differences with bank or card statements, and consult applicable tax rules before treating an amount as deductible."
+      ]
+    ],
+    "alternative": "Use an accounting ledger with attached supporting records and follow the IRS recordkeeping guidance for your business type and tax year.",
+    "toolIntro": "The browser tool adds user-entered receipt amounts and subtracts associated refunds by category, without transmitting the pasted records to a server.",
+    "limits": "It is not a bookkeeping system or tax return, and does not establish deductibility, sales tax treatment, mixed personal use or a particular tax accounting method.",
+    "faq": [
+      [
+        "Can I discard the original receipts after calculating the totals?",
+        "No. The category totals are only a working reconciliation. Keep supporting records according to the applicable IRS requirements for the transactions and returns involved."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청 — 간편장부 및 증빙서류 안내",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7670&mi=2231",
+      "locale": "ko"
+    },
+    {
+      "name": "IRS — What kind of records should I keep?",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1762427354051-a9bdb181ae3b?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/desk-with-calculator-charts-and-binders-FVwy7PBiSUo",
+          "credit": "Cht Gsml / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "계산기와 지출 자료 및 서류철 모습을 보여 주는 설명용 사진",
+            "en": "Calculator, charts and document binders in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "계산기와 지출 자료 및 서류철 — 설명용 사진",
+            "en": "Calculator, charts and document binders — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1758708536050-e911f468ea83?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs",
+          "credit": "Jonathan Cosens Photography / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "책과 종이 서류 및 계산기가 놓인 책상의 설명용 사진",
+            "en": "Desk with books, papers and a calculator"
+          },
+          "caption": {
+            "ko": "서류와 계산기 — 설명용 사진",
+            "en": "Papers and calculator — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

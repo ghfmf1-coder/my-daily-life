@@ -1,0 +1,18 @@
+{
+  "slug": "expense-receipt-category-ledger",
+  "project": "tb-expense-receipt-category-ledger",
+  "title": "사업 지출 증빙 분류 합계 도구",
+  "title_en": "Business Expense Receipt Category Ledger",
+  "description": "영수증의 날짜·분류·거래처·지출액을 붙여넣어 분류별 지출을 정리합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

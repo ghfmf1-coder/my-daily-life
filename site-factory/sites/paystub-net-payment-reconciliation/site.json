@@ -1,0 +1,18 @@
+{
+  "slug": "paystub-net-payment-reconciliation",
+  "project": "tb-paystub-net-payment-reconciliation",
+  "title": "급여명세서 실수령액 검산기",
+  "title_en": "Pay Stub Net Payment Reconciliation",
+  "description": "확정된 지급총액과 실제 공제액·별도 지급액을 입력해 입금액과의 차이를 확인합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

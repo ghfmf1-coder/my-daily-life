@@ -1,0 +1,75 @@
+{
+  "slug": "freeze-us-credit-reports-three-bureaus",
+  "type": "information",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "locales": [
+    "en"
+  ],
+  "independent_locales": true,
+  "category": "privacy",
+  "sources": [
+    {
+      "name": "Federal Trade Commission — Credit Freezes and Fraud Alerts",
+      "url": "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts",
+      "locale": "en"
+    },
+    {
+      "name": "FTC — Get a credit freeze to stop identity thieves (2025)",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/09/get-credit-freeze-stop-identity-thieves",
+      "locale": "en"
+    }
+  ],
+  "en": {
+    "title": "How to Freeze Your Credit Reports at All Three US Bureaus",
+    "description": "Use official credit bureau channels to restrict access to your credit report and understand what a freeze does not protect.",
+    "problem": "A stolen Social Security number or exposed identity information can be used to apply for new credit. The FTC explains that a credit freeze makes it harder to open new accounts by restricting access to your credit report, but does not prevent all forms of identity theft.",
+    "steps": [
+      [
+        "Open the FTC guidance and identify all three bureaus",
+        "Use the official FTC article to locate Equifax, Experian and TransUnion. Do not follow unsolicited links claiming to freeze your credit; navigate to each bureau's legitimate security-freeze page independently."
+      ],
+      [
+        "Request a free freeze separately at each bureau",
+        "Complete each bureau's identity verification using its official process. A freeze at one bureau does not automatically freeze your reports at the other two. Keep each confirmation securely and do not send your identifying details to an unrelated service."
+      ],
+      [
+        "Lift the freeze when you actually need credit access",
+        "If you apply for credit, ask the lender which bureau it needs and use that bureau's official process to lift the freeze temporarily when appropriate. Restore the freeze once the required access is finished."
+      ],
+      [
+        "Continue monitoring existing accounts and signs of fraud",
+        "A freeze does not stop unauthorized use of accounts that already exist. Review account statements, report suspicious transactions to the financial institution and use IdentityTheft.gov if you discover identity theft."
+      ]
+    ],
+    "alternative": "A fraud alert is a different free measure that asks businesses to verify identity before opening credit. Contact one bureau for an initial fraud alert; it must notify the other two. Review the FTC comparison before choosing.",
+    "toolIntro": "ABREDA provides the official references and instructions only. It does not collect SSNs, contact credit bureaus or place a freeze for you.",
+    "limits": "FTC guidance checked December 7, 2026. A freeze does not prevent every type of identity theft, close existing accounts, or substitute for monitoring and reporting suspicious transactions.",
+    "faq": [
+      [
+        "Do I need to pay a subscription to freeze my credit?",
+        "No. The FTC explains that placing and lifting a credit freeze is free. Optional paid credit monitoring products are separate from a security freeze."
+      ]
+    ]
+  },
+  "media": {
+    "category": "privacy",
+    "photos": {
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1776161560127-a8623e0fa820?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/combination-lock-on-credit-cards-and-keyboard-IvpW78GK6iE",
+          "credit": "Sasun Bughdaryan / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "신용카드와 컴퓨터 키보드 위의 자물쇠 모습을 보여 주는 설명용 사진",
+            "en": "Padlock on credit cards and a keyboard in an illustrative photograph"
+          },
+          "caption": {
+            "ko": "신용카드와 컴퓨터 키보드 위의 자물쇠 — 설명용 사진",
+            "en": "Padlock on credit cards and a keyboard — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}
