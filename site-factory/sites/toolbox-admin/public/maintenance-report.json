@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T05:26:44+00:00",
+  "checkedAt": "2026-12-07T05:38:43+00:00",
   "status": "fail",
   "summary": {
-    "sites": 107,
-    "sitePassed": 89,
+    "sites": 110,
+    "sitePassed": 90,
     "siteWarnings": 0,
-    "siteFailed": 18,
+    "siteFailed": 20,
     "browserPassed": 10,
     "browserFailed": 0,
     "sourceTestsPassed": true,
-    "issues": 18
+    "issues": 20
   },
   "sites": [
     {
@@ -23,7 +23,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -63,7 +63,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 97ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -123,12 +123,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -174,7 +174,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 229ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -214,7 +214,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 104ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -305,7 +305,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -345,7 +345,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -405,12 +405,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -448,7 +448,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -488,7 +488,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -548,12 +548,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -599,7 +599,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -639,7 +639,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -699,12 +699,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -740,7 +740,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -780,7 +780,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -840,12 +840,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -881,7 +881,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -921,7 +921,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -981,12 +981,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1047,7 +1047,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1087,7 +1087,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1147,12 +1147,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1198,7 +1198,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1238,7 +1238,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 97ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1298,12 +1298,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1351,7 +1351,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 189ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1391,7 +1391,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1482,7 +1482,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 159ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 201ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1522,7 +1522,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 127ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1613,7 +1613,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1653,7 +1653,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1713,12 +1713,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -1769,7 +1769,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 158ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1809,7 +1809,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1900,7 +1900,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1940,7 +1940,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2000,12 +2000,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2041,7 +2041,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2081,7 +2081,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2141,12 +2141,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2184,7 +2184,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2224,7 +2224,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2284,12 +2284,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2325,7 +2325,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 127ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 140ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2365,7 +2365,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 146ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2456,7 +2456,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 124ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 243ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2496,7 +2496,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 128ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2587,7 +2587,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2627,7 +2627,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2687,12 +2687,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -2738,7 +2738,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 96ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 115ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2778,7 +2778,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2899,7 +2899,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 117ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2939,7 +2939,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 110ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2999,12 +2999,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3050,7 +3050,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3090,7 +3090,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3150,12 +3150,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3206,7 +3206,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3246,7 +3246,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 106ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3306,12 +3306,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3359,7 +3359,7 @@
         {
           "check": "page_internal",
           "status": "pass",
-          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3430,7 +3430,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3470,7 +3470,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3530,12 +3530,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3581,7 +3581,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3621,7 +3621,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3681,12 +3681,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3732,7 +3732,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3772,7 +3772,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3832,12 +3832,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -3888,7 +3888,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3928,7 +3928,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3988,12 +3988,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4031,7 +4031,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4071,7 +4071,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4131,12 +4131,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4172,7 +4172,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4212,7 +4212,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4272,12 +4272,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4315,7 +4315,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4355,7 +4355,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4415,12 +4415,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4466,7 +4466,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4506,7 +4506,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 107ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4566,12 +4566,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4617,7 +4617,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 140ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4657,7 +4657,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4748,7 +4748,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4788,7 +4788,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4848,12 +4848,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -4889,7 +4889,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4929,7 +4929,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4989,12 +4989,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5032,7 +5032,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5072,7 +5072,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5132,12 +5132,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5188,7 +5188,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5228,7 +5228,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5288,12 +5288,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5329,7 +5329,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5369,7 +5369,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5429,12 +5429,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5485,7 +5485,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5525,7 +5525,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5585,12 +5585,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5651,7 +5651,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 117ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5691,7 +5691,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5751,12 +5751,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5802,7 +5802,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5842,7 +5842,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5902,12 +5902,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -5943,7 +5943,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 102ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5983,7 +5983,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 102ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6043,12 +6043,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6096,7 +6096,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6136,7 +6136,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6196,12 +6196,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6247,7 +6247,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 124ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6287,7 +6287,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 113ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6378,7 +6378,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 203ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6418,7 +6418,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 164ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6509,7 +6509,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6549,7 +6549,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6609,12 +6609,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6665,7 +6665,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6705,7 +6705,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6765,12 +6765,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -6816,7 +6816,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 108ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6856,7 +6856,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 98ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6967,7 +6967,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7007,7 +7007,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7067,12 +7067,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7118,7 +7118,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7158,7 +7158,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7218,12 +7218,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7274,7 +7274,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7314,7 +7314,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7374,12 +7374,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7417,7 +7417,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 108ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7457,7 +7457,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 108ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7517,12 +7517,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7608,7 +7608,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7668,12 +7668,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7709,7 +7709,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7749,7 +7749,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7809,12 +7809,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -7852,7 +7852,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 115ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7892,7 +7892,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 122ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8003,7 +8003,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8043,7 +8043,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8103,12 +8103,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8144,7 +8144,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8184,7 +8184,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8244,12 +8244,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8287,7 +8287,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 165ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8327,7 +8327,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 110ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 93ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8387,12 +8387,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8438,7 +8438,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8478,7 +8478,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8538,12 +8538,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8589,7 +8589,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8629,7 +8629,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8689,12 +8689,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8745,7 +8745,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8785,7 +8785,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8845,12 +8845,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -8898,7 +8898,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 72ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8938,7 +8938,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8998,12 +8998,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9041,7 +9041,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9081,7 +9081,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9141,12 +9141,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9197,7 +9197,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 81ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9237,7 +9237,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 73ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 110ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9297,12 +9297,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9348,7 +9348,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9388,7 +9388,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 76ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9448,12 +9448,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9499,7 +9499,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 37ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9539,7 +9539,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9599,12 +9599,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9655,7 +9655,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9695,7 +9695,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 77ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9755,12 +9755,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9796,7 +9796,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 98ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9836,7 +9836,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9896,12 +9896,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -9977,7 +9977,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 66ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10037,12 +10037,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10078,7 +10078,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10118,7 +10118,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10178,12 +10178,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10231,7 +10231,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10271,7 +10271,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 94ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10331,12 +10331,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10387,7 +10387,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10427,7 +10427,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10487,12 +10487,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10519,6 +10519,157 @@
       "failures": []
     },
     {
+      "slug": "rental-deposit-rent-cost-comparison",
+      "name": "전세·월세 보증금 비용 비교 계산기",
+      "url": "https://abreda.com/tools/rental-deposit-rent-cost-comparison/",
+      "type": "public",
+      "status": "pass",
+      "checks": [
+        {
+          "check": "page_ko",
+          "status": "pass",
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_ko",
+          "status": "pass",
+          "detail": "전세·월세 보증금 비용 비교 계산기 | ABREDA"
+        },
+        {
+          "check": "meta_description_ko",
+          "status": "pass",
+          "detail": "보증금과 월세, 관리비 및 직접 입력한 자금비용률을 비교해 계약별 지출을 구분합니다."
+        },
+        {
+          "check": "html_lang_ko",
+          "status": "pass",
+          "detail": "expected ko; got ko"
+        },
+        {
+          "check": "index_directive_ko",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "hreflang_ko_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "hreflang_ko_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "page_en",
+          "status": "pass",
+          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_en",
+          "status": "pass",
+          "detail": "Rent and Security Deposit Cost Comparison | ABREDA"
+        },
+        {
+          "check": "meta_description_en",
+          "status": "pass",
+          "detail": "Compare two rental offers using monthly rent, recurring fees, refundable deposits and your own annual cost of "
+        },
+        {
+          "check": "html_lang_en",
+          "status": "pass",
+          "detail": "expected en; got en"
+        },
+        {
+          "check": "index_directive_en",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "hreflang_en_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "hreflang_en_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/rental-deposit-rent-cost-comparison/"
+        },
+        {
+          "check": "icon_favicon.ico",
+          "status": "pass",
+          "detail": "HTTP 200, 16958 bytes"
+        },
+        {
+          "check": "svg_favicon.svg",
+          "status": "pass",
+          "detail": "HTTP 200, 533 bytes"
+        },
+        {
+          "check": "text_robots.txt",
+          "status": "pass",
+          "detail": "HTTP 200, 145 bytes"
+        },
+        {
+          "check": "robots_publicity",
+          "status": "pass",
+          "detail": "crawlable public"
+        },
+        {
+          "check": "sitemap_sitemap.xml",
+          "status": "pass",
+          "detail": "HTTP 200, 43970 bytes"
+        },
+        {
+          "check": "sitemap_content",
+          "status": "pass",
+          "detail": "entries: 537"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_rental-deposit-rent-cost-comparison_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1694 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_rental-deposit-rent-cost-comparison_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1694 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        }
+      ],
+      "warnings": [],
+      "failures": []
+    },
+    {
       "slug": "room-layout-planner",
       "name": "방 평면도·가구 배치 만들기",
       "url": "https://abreda.com/tools/room-layout-planner/",
@@ -10528,7 +10679,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10568,7 +10719,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10628,12 +10779,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10684,7 +10835,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10724,7 +10875,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10784,12 +10935,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10827,7 +10978,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10867,7 +11018,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10927,12 +11078,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -10978,7 +11129,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11018,7 +11169,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11078,12 +11229,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11134,7 +11285,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 96ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11174,7 +11325,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11234,12 +11385,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11290,7 +11441,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 65ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11330,7 +11481,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11390,12 +11541,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11446,7 +11597,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 135ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11486,7 +11637,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 107ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 179ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11577,7 +11728,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11617,7 +11768,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11677,12 +11828,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -11720,7 +11871,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11760,7 +11911,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 171ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11851,7 +12002,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 232ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11891,7 +12042,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11982,7 +12133,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12022,7 +12173,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 78ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12082,12 +12233,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12138,7 +12289,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 172ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12178,7 +12329,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12269,7 +12420,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12369,12 +12520,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12401,6 +12552,312 @@
       "failures": []
     },
     {
+      "slug": "tax-filing-document-checklist",
+      "name": "연말정산 서류 체크리스트",
+      "url": "https://abreda.com/tools/tax-filing-document-checklist/",
+      "type": "public",
+      "status": "fail",
+      "checks": [
+        {
+          "check": "page_ko",
+          "status": "pass",
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_ko",
+          "status": "pass",
+          "detail": "연말정산 서류 체크리스트 | ABREDA"
+        },
+        {
+          "check": "meta_description_ko",
+          "status": "fail",
+          "detail": "필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
+        },
+        {
+          "check": "html_lang_ko",
+          "status": "pass",
+          "detail": "expected ko; got ko"
+        },
+        {
+          "check": "index_directive_ko",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "hreflang_ko_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "hreflang_ko_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "page_en",
+          "status": "pass",
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_en",
+          "status": "pass",
+          "detail": "Tax Filing Document Checklist | ABREDA"
+        },
+        {
+          "check": "meta_description_en",
+          "status": "pass",
+          "detail": "Track applicable US federal income tax documents and identify outstanding records without entering sensitive i"
+        },
+        {
+          "check": "html_lang_en",
+          "status": "pass",
+          "detail": "expected en; got en"
+        },
+        {
+          "check": "index_directive_en",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "hreflang_en_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "hreflang_en_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-filing-document-checklist/"
+        },
+        {
+          "check": "icon_favicon.ico",
+          "status": "pass",
+          "detail": "HTTP 200, 16958 bytes"
+        },
+        {
+          "check": "svg_favicon.svg",
+          "status": "pass",
+          "detail": "HTTP 200, 533 bytes"
+        },
+        {
+          "check": "text_robots.txt",
+          "status": "pass",
+          "detail": "HTTP 200, 145 bytes"
+        },
+        {
+          "check": "robots_publicity",
+          "status": "pass",
+          "detail": "crawlable public"
+        },
+        {
+          "check": "sitemap_sitemap.xml",
+          "status": "pass",
+          "detail": "HTTP 200, 43970 bytes"
+        },
+        {
+          "check": "sitemap_content",
+          "status": "pass",
+          "detail": "entries: 537"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_tax-filing-document-checklist_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1616 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_tax-filing-document-checklist_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1616 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        }
+      ],
+      "warnings": [],
+      "failures": [
+        "meta_description_ko: 필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
+      ]
+    },
+    {
+      "slug": "tax-settlement-balance-calculator",
+      "name": "연말정산 차감징수세액 계산기",
+      "url": "https://abreda.com/tools/tax-settlement-balance-calculator/",
+      "type": "public",
+      "status": "fail",
+      "checks": [
+        {
+          "check": "page_ko",
+          "status": "pass",
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_ko",
+          "status": "pass",
+          "detail": "연말정산 차감징수세액 계산기 | ABREDA"
+        },
+        {
+          "check": "meta_description_ko",
+          "status": "fail",
+          "detail": "확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
+        },
+        {
+          "check": "html_lang_ko",
+          "status": "pass",
+          "detail": "expected ko; got ko"
+        },
+        {
+          "check": "index_directive_ko",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "hreflang_ko_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "hreflang_ko_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "page_en",
+          "status": "pass",
+          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
+        },
+        {
+          "check": "title_en",
+          "status": "pass",
+          "detail": "Tax Refund or Balance Due Calculator | ABREDA"
+        },
+        {
+          "check": "meta_description_en",
+          "status": "pass",
+          "detail": "Compare known total federal tax and total payments to calculate the arithmetic refund or balance due."
+        },
+        {
+          "check": "html_lang_en",
+          "status": "pass",
+          "detail": "expected en; got en"
+        },
+        {
+          "check": "index_directive_en",
+          "status": "pass",
+          "detail": "(meta robots unspecified)"
+        },
+        {
+          "check": "canonical_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "hreflang_en_ko",
+          "status": "pass",
+          "detail": "https://abreda.com/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "hreflang_en_en",
+          "status": "pass",
+          "detail": "https://abreda.com/en/tools/tax-settlement-balance-calculator/"
+        },
+        {
+          "check": "icon_favicon.ico",
+          "status": "pass",
+          "detail": "HTTP 200, 16958 bytes"
+        },
+        {
+          "check": "svg_favicon.svg",
+          "status": "pass",
+          "detail": "HTTP 200, 533 bytes"
+        },
+        {
+          "check": "text_robots.txt",
+          "status": "pass",
+          "detail": "HTTP 200, 145 bytes"
+        },
+        {
+          "check": "robots_publicity",
+          "status": "pass",
+          "detail": "crawlable public"
+        },
+        {
+          "check": "sitemap_sitemap.xml",
+          "status": "pass",
+          "detail": "HTTP 200, 43970 bytes"
+        },
+        {
+          "check": "sitemap_content",
+          "status": "pass",
+          "detail": "entries: 537"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_tax-settlement-balance-calculator_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1495 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        },
+        {
+          "check": "script_toolbox-ga4.js",
+          "status": "pass",
+          "detail": "HTTP 200, 5627 bytes"
+        },
+        {
+          "check": "script_tools_tax-settlement-balance-calculator_app.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1495 bytes"
+        },
+        {
+          "check": "script_toolbox-public-traffic.js",
+          "status": "pass",
+          "detail": "HTTP 200, 1431 bytes"
+        }
+      ],
+      "warnings": [],
+      "failures": [
+        "meta_description_ko: 확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
+      ]
+    },
+    {
       "slug": "text-case-converter",
       "name": "영문 대소문자 변환기",
       "url": "https://abreda.com/tools/text-case-converter/",
@@ -12410,7 +12867,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12450,7 +12907,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 98ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12510,12 +12967,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12561,7 +13018,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12601,7 +13058,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12661,12 +13118,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12712,7 +13169,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12752,7 +13209,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12812,12 +13269,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -12863,7 +13320,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 95ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12903,7 +13360,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 98ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12963,12 +13420,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13004,7 +13461,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 80ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13044,7 +13501,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13104,12 +13561,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13161,7 +13618,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 131ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13201,7 +13658,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 118ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13261,12 +13718,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13301,22 +13758,22 @@
         {
           "check": "text_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 41284 bytes"
+          "detail": "HTTP 200, 42501 bytes"
         },
         {
           "check": "rss_feed.xml",
           "status": "pass",
-          "detail": "105 valid RSS entries"
+          "detail": "108 valid RSS entries"
         },
         {
           "check": "text_en_feed.xml",
           "status": "pass",
-          "detail": "HTTP 200, 40481 bytes"
+          "detail": "HTTP 200, 41716 bytes"
         },
         {
           "check": "rss_en_feed.xml",
           "status": "pass",
-          "detail": "105 valid RSS entries"
+          "detail": "108 valid RSS entries"
         }
       ],
       "warnings": [],
@@ -13332,7 +13789,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 79ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13372,7 +13829,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13432,12 +13889,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13483,7 +13940,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13523,7 +13980,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 89ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13583,12 +14040,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13674,7 +14131,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13734,12 +14191,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -13785,7 +14242,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 118ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 123ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13825,7 +14282,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 118ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13916,7 +14373,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 120ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 133ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13956,7 +14413,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 113ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 158ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14047,7 +14504,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 152ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14087,7 +14544,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 146ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14178,7 +14635,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14218,7 +14675,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14278,12 +14735,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -14321,7 +14778,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14361,7 +14818,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14421,12 +14878,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -14477,7 +14934,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 121ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14517,7 +14974,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 84ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14608,7 +15065,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14648,7 +15105,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14708,12 +15165,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -14751,7 +15208,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14791,7 +15248,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14851,12 +15308,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -14902,7 +15359,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14942,7 +15399,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15002,12 +15459,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -15053,7 +15510,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 64ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15093,7 +15550,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 70ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15153,12 +15610,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -15194,7 +15651,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15234,7 +15691,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15294,12 +15751,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -15350,7 +15807,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15390,7 +15847,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 86ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15450,12 +15907,12 @@
         {
           "check": "sitemap_sitemap.xml",
           "status": "pass",
-          "detail": "HTTP 200, 42948 bytes"
+          "detail": "HTTP 200, 43970 bytes"
         },
         {
           "check": "sitemap_content",
           "status": "pass",
-          "detail": "entries: 525"
+          "detail": "entries: 537"
         },
         {
           "check": "script_toolbox-ga4.js",
@@ -15489,7 +15946,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Local chapter and plot thread functions",
-      "elapsedMs": 376
+      "elapsedMs": 367
     },
     {
       "name": "English plot planner",
@@ -15497,7 +15954,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English chapter and character saved locally on mobile",
-      "elapsedMs": 347
+      "elapsedMs": 292
     },
     {
       "name": "Korean manuscript",
@@ -15505,7 +15962,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Korean word repetition detection",
-      "elapsedMs": 197
+      "elapsedMs": 243
     },
     {
       "name": "English manuscript",
@@ -15513,7 +15970,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English phrase search and repetition detection",
-      "elapsedMs": 247
+      "elapsedMs": 295
     },
     {
       "name": "Korean CSV merger",
@@ -15521,7 +15978,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "CSV header mapping and deduplication",
-      "elapsedMs": 235
+      "elapsedMs": 303
     },
     {
       "name": "English CSV merger",
@@ -15529,7 +15986,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English CSV header mapping and deduplication",
-      "elapsedMs": 277
+      "elapsedMs": 325
     },
     {
       "name": "Admin authentication gate",
@@ -15537,7 +15994,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Cloudflare Access authentication gate visible",
-      "elapsedMs": 612
+      "elapsedMs": 206
     },
     {
       "name": "Toolbox hub search",
@@ -15545,7 +16002,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Curated live site directory with working search",
-      "elapsedMs": 180
+      "elapsedMs": 268
     },
     {
       "name": "Technical deployment smoke",
@@ -15553,7 +16010,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Deployment-check JavaScript functional",
-      "elapsedMs": 198
+      "elapsedMs": 213
     },
     {
       "name": "GA4 sanitized query and successful tool completion",
@@ -15561,7 +16018,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "page_view and tool_complete accepted; debug only; query/hash absent; one pageview",
-      "elapsedMs": 5748
+      "elapsedMs": 5891
     }
   ],
   "issues": [
@@ -15628,6 +16085,14 @@
     {
       "scope": "soil-volume-calculator",
       "details": "meta_description_ko: 화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다."
+    },
+    {
+      "scope": "tax-filing-document-checklist",
+      "details": "meta_description_ko: 필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
+    },
+    {
+      "scope": "tax-settlement-balance-calculator",
+      "details": "meta_description_ko: 확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
     },
     {
       "scope": "wallpaper-roll-calculator",
