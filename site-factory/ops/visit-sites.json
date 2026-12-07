@@ -458,6 +458,13 @@
       ]
     },
     {
+      "siteId": "tb-prorated-rent-calculator",
+      "url": "https://abreda.com/tools/prorated-rent-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-purchase-three-way",
       "url": "https://abreda.com/tools/purchase-three-way/",
       "origins": [

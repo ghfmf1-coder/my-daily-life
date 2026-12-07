@@ -1,0 +1,18 @@
+{
+  "slug": "prorated-rent-calculator",
+  "project": "tb-prorated-rent-calculator",
+  "title": "월세 일할 계산기",
+  "title_en": "Prorated Rent Calculator",
+  "description": "계약서에 명시된 월세와 일할 계산 기준으로 한 달의 일부 기간 월세를 계산합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}
