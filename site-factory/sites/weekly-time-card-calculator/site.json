@@ -1,0 +1,18 @@
+{
+  "slug": "weekly-time-card-calculator",
+  "project": "tb-weekly-time-card-calculator",
+  "title": "주간 출퇴근·실근로시간 계산기",
+  "title_en": "Weekly Time Card Calculator",
+  "description": "근무 주의 출퇴근 기록에서 실제 휴게시간을 빼고 야간 교대와 주간 합계를 계산합니다.",
+  "approved": true,
+  "deploy_mode": "hub_only",
+  "locales": [
+    "ko",
+    "en"
+  ],
+  "generated_en": false,
+  "canonical_url": null,
+  "blog_required": true,
+  "ga4_measurement_id": "G-YHSK49NC2E",
+  "ga4_collection_enabled": true
+}

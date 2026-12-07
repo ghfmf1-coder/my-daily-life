@@ -1,0 +1,110 @@
+{
+  "slug": "calculate-tax-inclusive-invoice-amount",
+  "type": "tool",
+  "tool": "invoice-tax-breakdown-calculator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "부가세 포함 금액에서 공급가액과 부가세를 나누는 방법",
+    "description": "한국 일반과세 거래에서 부가세 포함 가격과 별도 공급가액을 구분하여 영수증 금액을 확인합니다.",
+    "problem": "견적서에는 공급가액에 부가세를 더하는 거래와 이미 부가세가 포함된 가격이 섞여 있을 수 있습니다. 총액을 그대로 과세표준으로 삼으면 세금을 중복 계산할 수 있으므로 거래 상대방과 합의한 가격의 의미부터 확인해야 합니다.",
+    "steps": [
+      [
+        "견적서에서 부가세 포함 여부를 확인합니다",
+        "가격 옆에 부가세 별도 또는 포함이라고 적혀 있는지 확인합니다. 국세청은 일반과세자의 부가가치세 기본세율을 10%로 안내합니다. 영세율과 면세 거래는 별도 요건이 있으므로 모든 매출에 같은 세율을 입력하지 않습니다."
+      ],
+      [
+        "과세 금액과 별도 면세 금액을 구분합니다",
+        "공급가액에 세금을 더해야 하면 별도 방식을 선택하고, 이미 세금이 포함된 과세 금액이라면 포함 방식을 선택하세요. 별도로 확인된 면세 또는 비과세 금액은 별도 입력란에 넣고 과세 금액과 중복 입력하지 않습니다."
+      ],
+      [
+        "공급가액과 세액의 합계를 영수증과 대조합니다",
+        "포함 방식에서는 과세 총액을 세율에 맞게 역산하여 원 단위 세액과 나머지 공급가액을 표시합니다. 별도 방식에서는 입력한 공급가액에 세율을 곱합니다. 합계를 실제 거래명세서와 비교하고 반올림 방식이 다르면 발급 기관의 기준을 확인합니다."
+      ]
+    ],
+    "alternative": "홈택스에서 실제 전자세금계산서의 공급가액과 세액을 조회하여 비교할 수 있습니다. 신고액은 매입세액 공제 등 별도 계산이 필요합니다.",
+    "toolIntro": "입력된 거래 한 건의 금액을 공급가액과 세액으로 분리하는 브라우저 계산기입니다.",
+    "limits": "간이과세자의 납부세액, 세금계산서 발급 자격, 영세율 및 면세 판단이나 신고서는 처리하지 않습니다. 거래별 반올림 및 할인 배분은 실제 증빙을 우선합니다.",
+    "faq": [
+      [
+        "부가세 포함 금액에 다시 10%를 곱하나요?",
+        "이미 세금이 포함된 가격은 세율에 따른 포함 금액 역산이 필요합니다. 부가세 별도 가격과 구분해 해당 계산 방식을 선택하세요."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Calculate Sales Tax on an Invoice With Taxable and Nontaxable Items",
+    "description": "Use a confirmed state and local tax rate to calculate sales tax and reconcile separately stated taxable and nontaxable invoice amounts.",
+    "problem": "A US invoice may contain taxable merchandise, exempt items, shipping and discounts. A single advertised rate is not enough to decide the tax owed. Determine the applicable jurisdiction and taxable receipt before applying arithmetic to your invoice.",
+    "steps": [
+      [
+        "Verify the tax jurisdiction and the combined rate",
+        "Use the relevant state's tax department rate lookup and determine the location at which the sale is sourced. New York's tax department explains that the combined state and local rate is applied to the taxable receipt under its rules. Other states have their own sourcing requirements."
+      ],
+      [
+        "Identify the taxable receipt and separately stated items",
+        "Review the invoice's discounts, shipping and exempt items under the applicable state's guidance. Enter only the verified taxable amount in the taxable field. Enter a separate nontaxable subtotal only after confirming it is not already included in that taxable amount."
+      ],
+      [
+        "Choose tax-exclusive or tax-inclusive arithmetic",
+        "If the seller has stated a taxable subtotal before tax, select the add-tax method. If an amount already includes tax and local rules permit the calculation, select the included method. Compare the calculated tax and total with the actual receipt and retain the jurisdictional source."
+      ]
+    ],
+    "alternative": "Use the seller's compliant point-of-sale or accounting system for actual filing records. Ask the state tax agency if the taxability of delivery charges or discounts is uncertain.",
+    "toolIntro": "ABREDA applies the rate you provide and rounds once to the smallest currency unit. It does not look up a rate by address.",
+    "limits": "This is invoice arithmetic, not a taxability or sourcing determination. US state and local requirements, item-level rounding and rules requiring separate tax disclosure may differ. New York guidance is cited as an example, not a national rule.",
+    "faq": [
+      [
+        "Can I use one rate for every sale in the United States?",
+        "No. Sales tax depends on the applicable jurisdiction, sourcing and taxable items. Verify the rate and legal treatment before entering the invoice subtotal."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "국세청 — 부가가치세 개요",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=2401",
+      "locale": "ko"
+    },
+    {
+      "name": "New York Department of Taxation and Finance — Taxable Receipt",
+      "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/taxable_receipt.htm",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "money",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1686581639043-893261d6b43f?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-piece-of-paper-sitting-on-top-of-a-table-ClMubWJQgY0",
+          "credit": "Joao Viegas / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "매장 계산대 위에 인쇄된 종이 영수증",
+            "en": "Printed paper receipts resting on a counter"
+          },
+          "caption": {
+            "ko": "매장 계산대 위에 인쇄된 종이 영수증 — 설명용 사진",
+            "en": "Printed paper receipts resting on a counter — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1778795365767-816ded16356c?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/customer-paying-at-a-restaurant-counter-with-a-meal-FqV7nZhp4e4",
+          "credit": "SpotOn / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "식당 계산대에서 결제하는 고객과 단말기",
+            "en": "Customer paying at a US restaurant counter"
+          },
+          "caption": {
+            "ko": "식당 계산대에서 결제하는 고객과 단말기 — 설명용 사진",
+            "en": "Customer paying at a US restaurant counter — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

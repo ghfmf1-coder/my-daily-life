@@ -1,0 +1,110 @@
+{
+  "slug": "check-online-passport-photo-file-requirements",
+  "type": "tool",
+  "tool": "passport-photo-file-checker",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "온라인 여권 재발급 사진 파일 크기와 픽셀 규격 확인 방법",
+    "description": "외교부 온라인 여권 신청용 JPG 사진의 파일 용량 및 허용되는 픽셀 규격을 확인합니다.",
+    "problem": "온라인 재발급 과정에서 사진 파일을 올리지 못하는 경우 파일 용량이나 가로·세로 픽셀 규격부터 점검할 수 있습니다. 다만 파일 자체의 규격을 충족해도 얼굴 크기, 배경 및 촬영일 등 다른 심사 조건 때문에 반려될 수 있습니다.",
+    "steps": [
+      [
+        "외교부 온라인 재발급용 사진 기준을 확인합니다",
+        "외교부 안내는 JPG 또는 JPEG 형식, 500KB 이하, 가로 395~431픽셀 및 세로 507~550픽셀을 허용하며 413×531픽셀을 권장합니다. 최근 6개월 이내 촬영한 원본 사진인지도 별도로 확인하세요."
+      ],
+      [
+        "원본 사진 파일을 선택해 기술 항목을 확인합니다",
+        "아브레다 검사기에서 파일을 선택하면 형식의 시작 바이트와 파일 크기, 브라우저가 읽을 수 있는 픽셀 크기를 표시합니다. 파일이 열리지 않거나 확장자만 바꾼 경우 원본을 다시 확보하세요."
+      ],
+      [
+        "얼굴과 배경 등 공식 심사 항목을 별도로 확인합니다",
+        "흰색 배경과 얼굴 위치, 인화 시 머리 길이 등 외교부의 사진 규정을 검토합니다. 인위적인 보정이나 배경 제거로 변형된 사진은 사용하지 말고 외교부 온라인 여권 사진 검증 서비스로 최종 사전 점검합니다."
+      ]
+    ],
+    "alternative": "외교부 여권안내 홈페이지의 공식 사진 크기 조정 및 검증 서비스를 사용할 수 있습니다. 부적합한 원본은 사진관에서 새로 촬영하는 방법도 있습니다.",
+    "toolIntro": "사진의 기본 기술 항목만 로컬 브라우저에서 확인하며 사진을 ABREDA 서버에 보내지 않습니다.",
+    "limits": "검사기는 보수적으로 500,000바이트를 한도로 사용하며 실제 업로드 서버 기준이 다를 수 있습니다. 얼굴, 배경, 촬영일, DPI, 보정 여부는 판정하지 않으며 공식 심사 통과를 보장하지 않습니다.",
+    "faq": [
+      [
+        "규격 검사 결과가 맞으면 반드시 여권이 발급되나요?",
+        "아닙니다. 픽셀과 용량 외에도 얼굴의 크기와 위치, 배경, 촬영 시점 등 공식 요건을 충족해야 하고 발급 기관의 심사를 거쳐야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Check a Photo File Before Renewing Your US Passport Online",
+    "description": "Check the digital file type and size against the State Department's online passport renewal instructions, then review appearance requirements.",
+    "problem": "A US online passport renewal upload has different requirements from a printed passport photo or a visa photo. A correct file extension alone cannot establish that the photo is valid. Review the State Department's online renewal rules before choosing the original image.",
+    "steps": [
+      [
+        "Confirm that you are using the online renewal process",
+        "Open the State Department's digital-photo instructions specifically for online renewal. The listed file types are JPG, JPEG, PNG, HEIC and HEIF, with a file size from 54 KB to 10 MB. Do not apply visa-photo pixel limits to the online passport renewal flow."
+      ],
+      [
+        "Check the original file without altering its appearance",
+        "Select the original image on the device where you will renew. ABREDA inspects the file signature and byte size, and reports dimensions if your browser can decode it. If HEIF cannot be decoded, treat the image contents as unverified instead of assuming approval."
+      ],
+      [
+        "Review the official framing and background examples",
+        "The State Department requires a recent color photo, an appropriate plain background, a direct-facing pose and an unedited original. Check these requirements visually using the official examples. Submit the original in the government application and follow its photo review instructions."
+      ]
+    ],
+    "alternative": "The official renewal application's photo tool performs its own initial checks and allows repositioning. If the application rejects a photo, follow the specific government message or use a new compliant photo.",
+    "toolIntro": "ABREDA performs a local file-type and byte-size check, with dimensions reported only when supported by the browser. It does not submit passport photos.",
+    "limits": "State Department online renewal instructions checked December 7, 2026. This is not biometric or official photo approval. The byte thresholds use decimal units conservatively; supported HEIF brands and browser decoding can vary. The official application and employee review determine acceptance.",
+    "faq": [
+      [
+        "Does my online renewal image need to be a 600 by 600 pixel visa photo?",
+        "Do not substitute visa digital-image rules for the State Department's online passport renewal requirements. Use the specific passport renewal instructions and its photo upload tool."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "외교부 — 온라인용 사진파일 안내",
+      "url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=12",
+      "locale": "ko"
+    },
+    {
+      "name": "U.S. Department of State — Uploading a Digital Photo",
+      "url": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "photo",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1759153820013-0e42a58ac2c9?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-storefront-with-korean-signs-and-an-a-frame-sign-F3y9yY8UXU0",
+          "credit": "Onnuri Yi / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "한국어 간판이 있는 여권 사진 촬영 스튜디오",
+            "en": "Korean photography studio storefront with signage"
+          },
+          "caption": {
+            "ko": "한국어 간판이 있는 여권 사진 촬영 스튜디오 — 설명용 사진",
+            "en": "Korean photography studio storefront with signage — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1613244470504-4d0a17ce71d0?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/united-states-of-america-passport-tiKn62s3HLs",
+          "credit": "Markus Winkler / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "미국 여권 책자와 여행 준비 용품",
+            "en": "United States passport booklet and travel items"
+          },
+          "caption": {
+            "ko": "미국 여권 책자와 여행 준비 용품 — 설명용 사진",
+            "en": "United States passport booklet and travel items — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

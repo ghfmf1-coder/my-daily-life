@@ -1,0 +1,110 @@
+{
+  "slug": "calculate-weekly-work-hours-unpaid-breaks",
+  "type": "tool",
+  "tool": "weekly-time-card-calculator",
+  "status": "reviewed",
+  "published": "2026-12-07",
+  "ko": {
+    "title": "출퇴근 기록으로 주간 실근로시간과 휴게시간을 계산하는 방법",
+    "description": "회사의 근무 주와 실제 출퇴근, 자유롭게 사용한 휴게시간을 바탕으로 급여명세서 확인용 시간을 정리합니다.",
+    "problem": "교대근무자는 퇴근이 다음 날인 근무가 있을 수 있어 출근과 퇴근 시간만 단순히 빼면 오류가 발생합니다. 휴게시간 중 실제로 업무를 수행했다면 그 시간도 별도로 확인해야 합니다. 법정 연장근로수당 판단은 시간의 합계뿐 아니라 사업장 요건과 근무제도를 검토해야 합니다.",
+    "steps": [
+      [
+        "회사가 사용하는 근무 주의 시작일을 확인합니다",
+        "취업규칙, 근무표 및 급여 정산 기준에서 일주일의 시작일을 확인합니다. 서로 다른 주의 시간을 한 번에 합산하지 않고 경계를 넘는 근무는 회사의 기록 기준에 맞게 분리합니다."
+      ],
+      [
+        "실제 출퇴근 시간과 휴게시간을 기록합니다",
+        "각 날짜의 시작 및 종료 시각과 자유롭게 사용한 휴게시간을 분으로 기록합니다. 자정을 넘는 근무는 next로 구분합니다. 휴게 중 지시에 따라 일했다면 실제 근로에 해당하는지 근무 기록과 고용노동부 안내를 확인합니다."
+      ],
+      [
+        "주간 합계와 회사 기록의 차이를 대조합니다",
+        "계산기는 겹치는 근무와 잘못된 날짜를 거부하고 일별로 기록된 순근로시간과 주간 합계를 표시합니다. 40시간 초과분은 참고용 산술 결과입니다. 일별 연장, 야간, 휴일 가산수당은 회사 적용 기준 및 법령을 별도로 대조합니다."
+      ]
+    ],
+    "alternative": "급여명세서, 출퇴근 기록 및 근로계약서를 가지고 고용노동부 1350이나 관할 노동관서에 실제 근로시간 및 수당 산정 기준을 문의할 수 있습니다.",
+    "toolIntro": "이 도구는 직접 입력한 근무 기록을 분 단위로 합산하고 실제 입력된 40시간 초과분을 보여줍니다.",
+    "limits": "주간 시작 시각은 자정이며 주 경계를 넘는 기록은 분리해야 합니다. 유급휴게, 일별 연장수당, 법정 야간근로, 휴일근로 또는 탄력근무제의 법적 판단을 자동 처리하지 않습니다.",
+    "faq": [
+      [
+        "야간 교대 근무의 다음 날 퇴근은 어떻게 입력하나요?",
+        "퇴근 시간이 다음 날이면 next를 사용합니다. 선택한 근무 주의 경계를 넘는 경우에는 각 주의 실제 기록으로 분리하고 회사 정산 기준을 확인해야 합니다."
+      ]
+    ]
+  },
+  "en": {
+    "title": "How to Calculate Weekly Work Hours With Unpaid Lunch Breaks",
+    "description": "Calculate logged hours from clock-in and clock-out times in a fixed workweek, with actual unpaid breaks and overnight shifts.",
+    "problem": "A weekly time card can include late-night shifts, meal breaks and several entries on the same day. A payroll week is not necessarily a calendar week, and a meal break is not automatically unpaid if the employee remains on duty. Start from the employer's actual workweek and time records.",
+    "steps": [
+      [
+        "Find the employer's fixed workweek",
+        "The Department of Labor describes a workweek as a fixed recurring period of seven consecutive 24-hour periods. Verify the start date and time with payroll. This calculator handles a midnight start; split entries at the actual boundary or use a payroll system for another start time."
+      ],
+      [
+        "Record actual shifts and only verified unpaid breaks",
+        "Enter each clock-in and clock-out in 24-hour time and mark next when the shift ends the following day. Include the actual number of unpaid break minutes only after reviewing whether the worker was relieved of duties. Do not deduct paid rest breaks automatically."
+      ],
+      [
+        "Compare weekly totals and review overtime rules",
+        "Check for missing or overlapping entries, then compare the logged weekly hours with the pay statement. The calculator shows the arithmetic excess over forty hours. Federal overtime for covered nonexempt employees and state daily overtime or other rules require a separate wage calculation."
+      ]
+    ],
+    "alternative": "Use the employer's timekeeping system for workweeks beginning at another time of day, DST transitions, split shifts crossing the weekly boundary and actual overtime-pay computations.",
+    "toolIntro": "ABREDA subtracts the entered break minutes from clock time and sums the logged shifts, reporting hours above forty as a reference.",
+    "limits": "This calculator uses wall-clock minutes, not time-zone-aware timestamps. Overnight shifts through a DST transition, non-midnight workweeks and legal overtime or paid-break classifications require separate treatment. It does not calculate wages.",
+    "faq": [
+      [
+        "Should I deduct every thirty-minute lunch from my time card?",
+        "Only enter a break as unpaid when the actual break qualifies under applicable rules and employer records. Work performed during a meal period may need to count as work time."
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "name": "고용노동부 — 근로시간 및 연장근로 기준",
+      "url": "https://www.moel.go.kr/faq/faqView.do?seqRepeat=63",
+      "locale": "ko"
+    },
+    {
+      "name": "U.S. Department of Labor — Fact Sheet #22",
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked",
+      "locale": "en"
+    }
+  ],
+  "media": {
+    "category": "daily",
+    "photos": {
+      "ko": [
+        {
+          "url": "https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k",
+          "credit": "Kelly Sikkema / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "근무기록을 적을 수 있는 펼쳐진 수첩과 펜",
+            "en": "Open notebook and pens on a desk"
+          },
+          "caption": {
+            "ko": "근무기록을 적을 수 있는 펼쳐진 수첩과 펜 — 설명용 사진",
+            "en": "Open notebook and pens on a desk — illustrative photograph"
+          }
+        }
+      ],
+      "en": [
+        {
+          "url": "https://images.unsplash.com/photo-1642056259323-4a1fda372a79?auto=format&fit=crop&w=1400&q=78",
+          "source": "https://unsplash.com/photos/a-desk-with-a-clock-and-a-computer-on-it-OTHPKQSTsCY",
+          "credit": "Tai Bui / Unsplash (Unsplash License)",
+          "alt": {
+            "ko": "시간을 표시하는 디지털 시계와 업무용 컴퓨터",
+            "en": "Desk with a digital clock and computer"
+          },
+          "caption": {
+            "ko": "시간을 표시하는 디지털 시계와 업무용 컴퓨터 — 설명용 사진",
+            "en": "Desk with a digital clock and computer — illustrative photograph"
+          }
+        }
+      ]
+    }
+  }
+}

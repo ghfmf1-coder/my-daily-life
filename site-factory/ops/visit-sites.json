@@ -152,6 +152,13 @@
       ]
     },
     {
+      "siteId": "tb-csv-to-xlsx-text-converter",
+      "url": "https://abreda.com/tools/csv-to-xlsx-text-converter/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-cut-plan-optimizer",
       "url": "https://abreda.com/tools/cut-plan-optimizer/",
       "origins": [
@@ -334,6 +341,13 @@
       ]
     },
     {
+      "siteId": "tb-invoice-tax-breakdown-calculator",
+      "url": "https://abreda.com/tools/invoice-tax-breakdown-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
       "siteId": "tb-json-pretty-validator",
       "url": "https://abreda.com/tools/json-pretty-validator/"
     },
@@ -439,6 +453,13 @@
     {
       "siteId": "tb-paint-coverage-calculator",
       "url": "https://abreda.com/tools/paint-coverage-calculator/",
+      "origins": [
+        "https://abreda.com"
+      ]
+    },
+    {
+      "siteId": "tb-passport-photo-file-checker",
+      "url": "https://abreda.com/tools/passport-photo-file-checker/",
       "origins": [
         "https://abreda.com"
       ]
@@ -832,6 +853,13 @@
       "url": "https://abreda.com/tools/webtoon-preflight/",
       "origins": [
         "https://tb-webtoon-preflight.pages.dev"
+      ]
+    },
+    {
+      "siteId": "tb-weekly-time-card-calculator",
+      "url": "https://abreda.com/tools/weekly-time-card-calculator/",
+      "origins": [
+        "https://abreda.com"
       ]
     },
     {
