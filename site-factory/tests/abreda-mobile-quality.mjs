@@ -33,7 +33,7 @@ async function worker(){
    try{
      const response=await page.goto(url+'?tb_test=1',{waitUntil:'domcontentloaded',timeout:25000});
      row.status=response?.status();if(row.status!==200)row.errors.push('HTTP '+row.status);
-     await page.evaluate(()=>document.fonts?.ready).catch(()=>{});
+     await page.evaluate(()=>Promise.race([document.fonts?.ready,new Promise(r=>setTimeout(r,1500))])).catch(()=>{});
      const data=await page.evaluate(()=>{
        const visible=e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'};
        const controls=[...document.querySelectorAll('button, input:not([type=hidden]), select, textarea, [role=button]')].filter(visible);
@@ -44,7 +44,7 @@ async function worker(){
        return {viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,canonical:document.querySelector('link[rel=canonical]')?.href,lang:document.documentElement.lang,viewportMeta:document.querySelector('meta[name=viewport]')?.content,h1:document.querySelectorAll('h1').length,controlCount:controls.length,small,unnamed,overflowing};
      });
      Object.assign(row,data);
-     if(data.scrollWidth>width+3||data.viewport>width+3)row.errors.push('page horizontal overflow');
+     if(data.scrollWidth>width+3||data.viewport>width+3)row.errors.push('page horizontal overflow: '+data.scrollWidth+'px at '+width+'px');
      if(data.canonical!==url)row.errors.push('canonical mismatch');
      if(!data.viewportMeta)row.errors.push('missing viewport');
      if(data.h1!==1)row.warnings.push('H1 count review');
@@ -53,9 +53,9 @@ async function worker(){
      const u=new URL(url),slug=u.pathname.split('/').filter(Boolean).at(-1);
      if(/\/tools\/[^/]+\/$/.test(u.pathname)){
        if(slug==='url-component-codec'){
-         await page.locator('#qualityExample').click();await page.locator('[data-action=encode]').click();
-         assert.equal(await page.locator('#result').textContent(),'%ED%95%9C%EA%B8%80%20a%2Bb%26c');await page.locator('#useResult').click();await page.locator('[data-action=decode]').click();assert.equal(await page.locator('#result').textContent(),'한글 a+b&c');
-         await page.locator('#src').fill('%ZZ');await page.locator('[data-action=decode]').click();assert.ok(await page.locator('#copy').isDisabled());row.functional='pass';
+         await page.locator('#qualityExample').click();await page.locator('#encodeAction').click();
+         assert.equal(await page.locator('#result').textContent(),'%ED%95%9C%EA%B8%80%20a%2Bb%26c');await page.locator('#useResult').click();await page.locator('#decodeAction').click();assert.equal(await page.locator('#result').textContent(),'한글 a+b&c');
+         await page.locator('#src').fill('%ZZ');await page.locator('#decodeAction').click();assert.ok(await page.locator('#copy').isDisabled());row.functional='pass';
        }else if(slug==='business-days-calculator'){
          await page.locator('#qualityExample').click();await page.locator('#toolForm button[type=submit]').click();assert.match(await page.locator('#out').innerText(),/(영업일|Business days): 4/);row.functional='pass';
        }else if(slug==='reading-time-calculator'){
@@ -70,7 +70,7 @@ async function worker(){
  await context.close();
 }
 try{await Promise.all(Array.from({length:4},worker))}finally{await browser.close()}
-const summary={mode:live?'live':'preview',engine,width,expected:urls.length,visited:results.length,failed:results.filter(x=>x.errors.length).length,warnings:results.filter(x=>x.warnings.length).length,overflow:results.filter(x=>x.errors.includes('page horizontal overflow')).length,jsErrors:results.filter(x=>x.errors.some(e=>e.startsWith('JS:'))).length,functionalPassed:results.filter(x=>x.functional==='pass').length};
+const summary={mode:live?'live':'preview',engine,width,expected:urls.length,visited:results.length,failed:results.filter(x=>x.errors.length).length,warnings:results.filter(x=>x.warnings.length).length,overflow:results.filter(x=>x.errors.some(e=>e.startsWith('page horizontal overflow'))).length,jsErrors:results.filter(x=>x.errors.some(e=>e.startsWith('JS:'))).length,functionalPassed:results.filter(x=>x.functional==='pass').length};
 await fs.writeFile(path.join(output,'report.json'),JSON.stringify({summary,results},null,2));
 console.log('ABREDA_MOBILE_SUMMARY',JSON.stringify(summary));
 if(summary.visited!==summary.expected||summary.failed)process.exitCode=1;

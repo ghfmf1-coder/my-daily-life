@@ -43,7 +43,12 @@ for(const [p,r] of [[1,0],[-1,1],[.5,1],[1,Number.MIN_VALUE]])a.throws(()=>c(p,r
                 self.assertTrue((out/fixture.lstrip('/')).is_file())
                 for prefix in ('','en/'):
                     self.assertIn(fixture,(out/prefix/'blog'/blog/'index.html').read_text())
-                    self.assertIn('id="qualityExample"',(out/prefix/'tools'/tool/'index.html').read_text())
+                    html=(out/prefix/'tools'/tool/'index.html').read_text()
+                    self.assertIn('id="qualityExample"',html)
+                    if tool=='url-component-codec':
+                        self.assertIn('id="encodeAction"',html)
+                        self.assertIn('id="decodeAction"',html)
+                        self.assertIn('id="useResult" disabled',html)
     def test_similarity_is_flag_not_certificate(self):
         d={'description':'same','problem':'same','alternative':'A very long repeated passage intended only as a test of the similarity review queue.','limits':'different limits','steps':[['heading','Another repeated statement long enough to trigger the manual review queue.']]}
         r=report([{'slug':s,'locales':['en'],'en':d} for s in ('first','second')])

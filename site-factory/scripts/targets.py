@@ -101,7 +101,7 @@ if not a.site and changed and all(n in {
                   'site-factory/sites/weekly-time-card-calculator/')) for n in changed):
     selected=['toolbox-hub']
 # Mobile and editorial quality work is limited to the existing public hub.
-if not a.site and changed and all(n.startswith(('site-factory/sites/url-component-codec/','site-factory/sites/business-days-calculator/','site-factory/sites/reading-time-calculator/')) or n in {
+if not a.site and changed and all(n.startswith(('site-factory/sites/url-component-codec/','site-factory/sites/business-days-calculator/','site-factory/sites/reading-time-calculator/','site-factory/sites/meal-timeline/','site-factory/sites/minecraft-skin-editor/')) or n in {
     'site-factory/scripts/targets.py','site-factory/scripts/editorial_audit.py',
     'site-factory/tests/test_quality_round3.py','site-factory/tests/abreda-mobile-quality.mjs',
     'site-factory/tests/abreda-full-live-audit.mjs','.github/workflows/abreda-mobile-quality.yml',
