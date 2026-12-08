@@ -16,20 +16,32 @@ def apply_verification(out):
     if not isinstance(publisher,str) or not re.fullmatch(r'pub-[0-9]{16}',publisher):
         raise ValueError('Invalid existing AdSense publisher ID')
     if config.get('enabled') is not False:
-        raise ValueError('Advertising must remain disabled during quality reform')
+        raise ValueError('Ad unit placement must remain disabled during quality reform')
     expected = 'google.com, '+publisher+', DIRECT, f08c47fec0942fa0\n'
     (out/'ads.txt').write_text(expected,encoding='utf-8')
     tag = '<meta name="google-adsense-account" content="ca-'+publisher+'">'
-    for page in (out/'index.html',out/'en/index.html'):
+    loader_url = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+    loader = '<script async src="'+loader_url+'?client=ca-'+publisher+'" crossorigin="anonymous"></script>'
+    homepages = {out/'index.html', out/'en/index.html'}
+    review_enabled = config.get('reviewSnippetEnabled') is True
+    for page in homepages:
         html = page.read_text(encoding='utf-8')
         if 'name="google-adsense-account"' in html:
             if html.count(tag)!=1:
                 raise ValueError('Unexpected verification meta tag: '+str(page))
-            continue
-        html,n=re.subn(r'</head\s*>',lambda m:tag+'\n'+m.group(0),html,count=1,flags=re.I)
-        if n!=1: raise ValueError('Missing head for verification: '+str(page))
+        else:
+            html,n=re.subn(r'</head\s*>',lambda m:tag+'\n'+m.group(0),html,count=1,flags=re.I)
+            if n!=1: raise ValueError('Missing head for verification: '+str(page))
+        if review_enabled and loader_url not in html:
+            html,n=re.subn(r'</head\s*>',lambda m:loader+'\n'+m.group(0),html,count=1,flags=re.I)
+            if n!=1: raise ValueError('Missing head for review snippet: '+str(page))
         page.write_text(html,encoding='utf-8')
-    # Refuse to publish a real ad loader while ad readiness is unverified.
+    # Owner-authorized review snippet only. Reject foreign, duplicate or out-of-scope loaders.
     for page in out.rglob('*.html'):
-        if 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js' in page.read_text(encoding='utf-8'):
+        html=page.read_text(encoding='utf-8')
+        if review_enabled and page in homepages:
+            head=re.search(r'<head\b[^>]*>(.*?)</head\s*>',html,flags=re.I|re.S)
+            if not head or loader not in head.group(1) or html.count(loader_url)!=1:
+                raise ValueError('Unexpected review snippet: '+str(page))
+        elif loader_url in html:
             raise ValueError('Unexpected advertising loader: '+str(page))

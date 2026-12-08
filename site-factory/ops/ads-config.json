@@ -1,10 +1,11 @@
 {
   "enabled": false,
   "publisherId": "pub-1802341703309961",
-  "approvalStatus": "rejected-quality-reform",
+  "approvalStatus": "review-snippet-requested",
   "adUnits": [],
   "allowedHosts": [
     "abreda.com"
   ],
-  "note": "Publisher ID reused from existing ABREDA verification code, not independently checked in AdSense account. Ownership verification only, ads remain disabled. Confirm account ownership, policy and applicable consent requirements before enabling."
+  "note": "Owner supplied the matching AdSense review code. Install the exact loader on the Korean and English public homepages only; ad units remain disabled. AdSense account approval, Auto ads and applicable consent requirements are not independently verified.",
+  "reviewSnippetEnabled": true
 }

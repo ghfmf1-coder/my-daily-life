@@ -25,7 +25,14 @@ class QualityReformTests(unittest.TestCase):
                 self.assertIn('name="google-adsense-account" content="ca-'+cfg['publisherId']+'"',html)
                 self.assertIn('class="quick-categories"',html)
                 self.assertIn('data-category="finance"',html)
-                self.assertNotIn('pagead2.googlesyndication.com/pagead/js/adsbygoogle.js',html)
+                loader_url='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+                loader='<script async src="'+loader_url+'?client=ca-'+cfg['publisherId']+'" crossorigin="anonymous"></script>'
+                self.assertTrue(cfg['reviewSnippetEnabled'])
+                self.assertEqual(html.count(loader_url),1)
+                self.assertIn(loader,re.search(r'<head\b[^>]*>(.*?)</head\s*>',html,flags=re.I|re.S).group(1))
+            for page in out.rglob('*.html'):
+                if page not in {out/'index.html',out/'en/index.html'}:
+                    self.assertNotIn(loader_url,page.read_text())
             self.assertIn('noindex,follow',(out/'404.html').read_text())
             self.assertIn('id="editorial"',(out/'about/index.html').read_text())
             baseline=json.loads((ROOT/'ops/quality-freeze-baseline.json').read_text())
