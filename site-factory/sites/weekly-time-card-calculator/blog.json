@@ -24,7 +24,7 @@
     ],
     "alternative": "급여명세서, 출퇴근 기록 및 근로계약서를 가지고 고용노동부 1350이나 관할 노동관서에 실제 근로시간 및 수당 산정 기준을 문의할 수 있습니다.",
     "toolIntro": "이 도구는 직접 입력한 근무 기록을 분 단위로 합산하고 실제 입력된 40시간 초과분을 보여줍니다.",
-    "limits": "주간 시작 시각은 자정이며 주 경계를 넘는 기록은 분리해야 합니다. 유급휴게, 일별 연장수당, 법정 야간근로, 휴일근로 또는 탄력근무제의 법적 판단을 자동 처리하지 않습니다.",
+    "limits": "주간 시작 시각은 자정이며 주 경계를 넘는 기록은 분리해야 합니다. 유급휴게, 일별 연장수당, 법정 야간근로, 휴일근로 또는 탄력근무제의 법적 판단을 자동 처리하지 않습니다. 날짜별 표시값은 근무 시작일을 기준으로 묶은 순근로시간이며 자정 이후 근로시간을 날짜별로 나눈 값이 아닙니다.",
     "faq": [
       [
         "야간 교대 근무의 다음 날 퇴근은 어떻게 입력하나요?",
@@ -52,7 +52,7 @@
     ],
     "alternative": "Use the employer's timekeeping system for workweeks beginning at another time of day, DST transitions, split shifts crossing the weekly boundary and actual overtime-pay computations.",
     "toolIntro": "ABREDA subtracts the entered break minutes from clock time and sums the logged shifts, reporting hours above forty as a reference.",
-    "limits": "This calculator uses wall-clock minutes, not time-zone-aware timestamps. Overnight shifts through a DST transition, non-midnight workweeks and legal overtime or paid-break classifications require separate treatment. It does not calculate wages.",
+    "limits": "This calculator uses wall-clock minutes, not time-zone-aware timestamps. Overnight shifts through a DST transition, non-midnight workweeks and legal overtime or paid-break classifications require separate treatment. It does not calculate wages. Date subtotals group shifts by their start date rather than splitting worked time across calendar days.",
     "faq": [
       [
         "Should I deduct every thirty-minute lunch from my time card?",
@@ -105,6 +105,22 @@
           }
         }
       ]
+    }
+  },
+  "updated": "2026-12-08",
+  "verification": {
+    "fixture": "/tools/weekly-time-card-calculator/quality-example.txt",
+    "scope": {
+      "ko": "실제 계산 엔진의 분 단위 합계를 검사합니다. 수당 자격, 일별 법정 근로시간 또는 서머타임은 판정하지 않습니다.",
+      "en": "The actual calculation engine is checked in minutes. The result does not determine wage entitlement, statutory daily hours or daylight-saving adjustments."
+    },
+    "expected": {
+      "ko": "근무 주 시작 2026-12-07: 첫 근무 8시간, 다음 근무 7시간 30분, 합계 15시간 30분. 자정을 넘긴 근무는 시작일에 묶어 표시합니다.",
+      "en": "Workweek starting 2026-12-07: first shift 8 hours, second shift 7 hours 30 minutes, total 15 hours 30 minutes. Overnight shifts are grouped by their start date."
+    },
+    "failure": {
+      "ko": "다른 근무와 시간이 겹치거나 선택한 근무 주를 넘어가는 입력은 오류로 처리합니다.",
+      "en": "Overlapping shifts and entries that cross the selected workweek boundary are rejected."
     }
   }
 }

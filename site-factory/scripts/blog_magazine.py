@@ -1,3 +1,4 @@
+import re
 """WordPress-style bilingual editorial magazine on the existing ABREDA static hub.
 
 No WordPress, external CMS credentials, fabricated authors, AI-generated traffic
@@ -210,6 +211,18 @@ def article(post,lang,posts):
     if post['toolURLs'][lang]:
         h+='<aside class="cta"><h2>'+label(lang,'작업이 많다면 무료 도구도 활용해 보세요','An optional free browser tool')+'</h2>'
         h+='<p>'+E(d['toolIntro'])+'</p><a class="btn" href="'+E(post['toolURLs'][lang])+'" rel="noopener">'+label(lang,'관련 웹앱 바로 사용하기 →','Open the matching tool →')+'</a></aside>'
+    evidence=post.get('verification')
+    if evidence:
+        fixture=evidence['fixture']
+        # Only a known, tool-local, relative example may be linked.
+        if not re.fullmatch(r'/tools/[a-z0-9-]+/quality-example[.](?:csv|txt)',fixture):
+            raise ValueError('Invalid verification fixture path')
+        h+='<section class="box"><h2>'+label(lang,'직접 재현할 수 있는 검증 예제','Reproducible verification example')+'</h2>'
+        h+='<p>'+label(lang,'실제 사용자의 기록이 아닌 테스트용 입력입니다.','This fixture is test data, not a real user record.')+'</p>'
+        h+='<p><a href="'+E(fixture)+'" download>'+label(lang,'예제 파일 다운로드','Download the input fixture')+'</a></p>'
+        for key,ko_title,en_title in [('expected','기대 결과','Expected result'),('failure','실패 조건','Failure case'),('scope','검증 범위','Verification scope')]:
+            h+='<h3>'+label(lang,ko_title,en_title)+'</h3><p>'+E(evidence[key][lang])+'</p>'
+        h+='</section>'
     h+='<section><h2 id="limits">'+E(toc[3][1])+'</h2><div class="box warning"><p>'+E(d['limits'])+'</p></div></section>'
     h+='<section><h2 id="faq">'+E(toc[4][1])+'</h2>'
     for q,a in d['faq']:h+='<div class="faq"><strong>'+E(q)+'</strong><p>'+E(a)+'</p></div>'

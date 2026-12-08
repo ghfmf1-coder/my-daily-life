@@ -86,6 +86,28 @@ for(const [path,nav] of [['/','/blog/'],['/en/','/en/blog/']])await check(path,a
  assert.ok(sizes.every(s=>s[0]<205&&s[1]<185),JSON.stringify(sizes));
 });
 // Full consumer release: bilingual controls, calculation outputs, photo identity and PDF output.
+// Exercise the actual sample controls added during quality reform.
+for(const prefix of ['/','/en/']){
+ await check(prefix+'tools/date-column-format-converter/',async p=>{
+  await p.locator('#qualityExample').click();
+  await p.locator('#toolForm button[type=submit]').click();
+  assert.match(await p.locator('#out').innerText(),/02\/29\/2028\s+04\/03\/2026/);
+ });
+ await check(prefix+'tools/weekly-time-card-calculator/',async p=>{
+  await p.locator('#qualityExample').click();
+  await p.locator('#toolForm button[type=submit]').click();
+  assert.match(await p.locator('#out').innerText(),/15(?:h|시간)\s+30(?:m|분)/);
+ });
+ await check(prefix+'tools/csv-to-xlsx-text-converter/',async p=>{
+  await p.locator('#qualityExample').click();
+  await p.locator('#toolForm button[type=submit]').click();
+  assert.match(await p.locator('#out').innerText(),/3.*9/);
+  const downloadPromise=p.waitForEvent('download');
+  await p.locator('#download').click();
+  const download=await downloadPromise;
+  assert.equal(download.suggestedFilename(),'converted-data.xlsx');
+ });
+}
 const fixtures=[
  ['unit-price-calculator',{a:'5000',aq:'500',b:'7200',bq:'900',unit:'100'},'B'],
  ['discount-coupon-calculator',{a:'10000',ar:'20',ac:'1000',as:'3000',b:'9000',br:'10',bc:'0',bs:'0'},'B'],

@@ -2,7 +2,7 @@
 function parseCsv(text){
 if(text.charCodeAt(0)===0xfeff)text=text.slice(1);if(!text||text.length>2000000)throw Error('empty or oversized input');
 const rows=[];let row=[],field='',quoted=false,closed=false,started=false;
-const push=()=>{if(field.length>32767)throw Error('cell exceeds 32767 characters');if(/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(field))throw Error('unsupported control character');row.push(field);if(row.length>200)throw Error('maximum 200 columns');field='';closed=false;started=false};
+const push=()=>{if(field.length>32767)throw Error('cell exceeds 32767 characters');if(/[\x00-\x08\x0b\x0c\x0e-\x1f\uFFFE\uFFFF\uD800-\uDFFF]/u.test(field))throw Error('unsupported XML character');row.push(field);if(row.length>200)throw Error('maximum 200 columns');field='';closed=false;started=false};
 const finish=()=>{push();rows.push(row);if(rows.length>10000)throw Error('maximum 10000 rows');row=[]};
 for(let i=0;i<text.length;i++){const c=text[i];if(quoted){if(c==='"'){if(text[i+1]==='"'){field+='"';i++}else{quoted=false;closed=true}}else field+=c;continue}
 if(c==='"'){if(started||closed)throw Error('invalid quote');started=true;quoted=true;continue}
@@ -11,7 +11,7 @@ if(c==='\n'||c==='\r'){finish();if(c==='\r'&&text[i+1]==='\n')i++;continue}
 if(closed)throw Error('invalid data after quote');started=true;field+=c;}
 if(quoted)throw Error('unclosed quote');if(row.length||started||closed||field)finish();if(!rows.length)throw Error('empty input');return rows;
 }
-const xml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/\r/g,'&#13;');
+const xml=s=>String(s).replace(/_(?=x[0-9a-f]{4}_)/gi,'_x005F_').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/\r/g,'&#13;');
 const enc=new TextEncoder();
 function crc32(bytes){let c=0xffffffff;for(const b of bytes){c^=b;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}return (c^0xffffffff)>>>0;}
 function zip(entries){const local=[],central=[];let offset=0;const buf=n=>{const a=new Uint8Array(n);return [a,new DataView(a.buffer)]};
@@ -39,3 +39,7 @@ const data=file?new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuf
 dl.addEventListener('click',()=>{if(!result)return;const url=URL.createObjectURL(new Blob([result.bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));const a=document.createElement('a');a.href=url;a.download='converted-data.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 }
 
+
+if(typeof document!=='undefined'){
+ const btn=document.getElementById('qualityExample');if(btn)btn.addEventListener('click',()=>{const form=document.getElementById('toolForm');form.reset();document.getElementById('csv').value="id,name,note\r\n001,한글,\"first line\nsecond line\"\r\n000123,상품,\"=1+1\"\r\n";document.getElementById('file').value='';document.getElementById('csv').focus();});
+}

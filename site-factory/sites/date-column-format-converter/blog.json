@@ -114,5 +114,21 @@
         }
       ]
     }
+  },
+  "updated": "2026-12-08",
+  "verification": {
+    "fixture": "/tools/date-column-format-converter/quality-example.txt",
+    "scope": {
+      "ko": "이 예제는 실제 변환 엔진과 달력 검증을 검사합니다. 원본 엑셀 파일을 복구하거나 잘못 지정한 날짜 순서를 추측하지 않습니다.",
+      "en": "The fixture checks the actual conversion engine and calendar validation. It does not recover an overwritten workbook or guess the original date order."
+    },
+    "expected": {
+      "ko": "원본 DMY, 출력 MDY 설정: 02/29/2028, 빈 줄, 04/03/2026 순서로 변환됩니다.",
+      "en": "Input DMY and output MDY: 02/29/2028, a blank line, then 04/03/2026."
+    },
+    "failure": {
+      "ko": "2026년 2월 29일은 존재하지 않아 오류로 처리하며, 공백만 입력한 경우에도 결과를 만들지 않습니다.",
+      "en": "February 29, 2026 is rejected as impossible, and whitespace-only input does not produce a result."
+    }
   }
 }
