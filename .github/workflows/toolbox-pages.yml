@@ -6,6 +6,8 @@ on:
       - 'site-factory/sites/**'
       - 'site-factory/content/blog/**'
       - 'site-factory/content/blog-media.json'
+      - 'site-factory/ops/ads-config.json'
+      - 'site-factory/ops/quality-freeze-baseline.json'
       - 'site-factory/marketing/briefs.json'
       - 'work-sites/**/blog.json'
       - 'site-factory/scripts/**'
@@ -43,6 +45,15 @@ jobs:
           fetch-depth: 0
       - name: Run local factory tests
         run: python3 -m unittest discover -s site-factory/tests -v
+      - name: Enforce ABREDA editorial freeze and audit public build
+        run: python3 site-factory/scripts/quality_audit.py --report /tmp/abreda-quality-audit.json --enforce-freeze
+      - name: Preserve ABREDA quality inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: abreda-quality-audit
+          path: /tmp/abreda-quality-audit.json
+          if-no-files-found: warn
       - name: Run CSV core regression tests
         run: node site-factory/tests/test_csv_core.js
       - name: Run subtitle timing and format regression tests

@@ -9,6 +9,13 @@ on:
       - 'site-factory/content/blog-media.json'
       - 'site-factory/scripts/blog_magazine.py'
       - 'site-factory/scripts/factory.py'
+      - 'site-factory/scripts/quality_reform.py'
+      - 'site-factory/scripts/quality_audit.py'
+      - 'site-factory/ops/quality-freeze-baseline.json'
+      - 'site-factory/ops/ads-config.json'
+      - 'site-factory/sites/**/blog.json'
+      - 'site-factory/sites/**/site.json'
+      - 'work-sites/**/blog.json'
       - 'site-factory/scripts/new_site.py'
       - 'site-factory/sites/toolbox-hub/public/**'
       - 'site-factory/tests/test_blog_articles.py'
@@ -25,6 +32,15 @@ jobs:
           node-version: '22'
       - name: Run existing tests plus bilingual article integration
         run: python3 -m unittest discover -s site-factory/tests -v
+      - name: Enforce ABREDA editorial freeze and audit public build
+        run: python3 site-factory/scripts/quality_audit.py --report /tmp/abreda-quality-audit.json --enforce-freeze
+      - name: Preserve ABREDA quality inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: abreda-quality-audit
+          path: /tmp/abreda-quality-audit.json
+          if-no-files-found: warn
       - name: Check existing JS functions
         run: |
           node site-factory/tests/test_csv_core.js

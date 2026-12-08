@@ -33,6 +33,12 @@ class AnalyticsBuildTests(unittest.TestCase):
             factory.prepare('toolbox-hub', out)
             for page in out.rglob('*.html'):
                 text = page.read_text()
+                if page.relative_to(out).as_posix() == '404.html':
+                    self.assertIn('noindex,follow',text)
+                    self.assertNotIn('data-measurement-id=',text)
+                    self.assertNotIn('toolbox-traffic.js',text)
+                    self.assertNotIn('toolbox-public-traffic.js',text)
+                    continue
                 self.assertEqual(1, text.count('data-measurement-id="G-TESTONLY01"'), str(page))
                 self.assertEqual(1, text.count('src="/toolbox-ga4.js"'), str(page))
                 self.assertIn('toolbox-public-traffic.js', text) if '/tools/' in page.as_posix() else None

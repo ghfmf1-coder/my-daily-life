@@ -200,14 +200,14 @@ GUIDES = {
   },
   "toolbox-hub": {
     "en": [
-      "Find browser-based tools for CSV cleanup, writing drafts and daily routines.",
-      "Browse by task or search for a specific problem, then open the corresponding tool.",
-      "The catalog lists independent tools; check each tool's supported inputs."
+      "Find tools for spreadsheets, files, documents, work records, images and everyday calculations.",
+      "Choose a category or search for the problem. Read supported inputs and known limitations before using the tool.",
+      "Each tool has a separate scope. Confirm tax, legal and other regulated decisions with the applicable official source."
     ],
     "ko": [
-      "CSV 정리·원고 퇴고·루틴 관리 도구를 찾을 때.",
-      "문제나 작업 유형으로 탐색한 뒤 해당 도구를 열어 사용하세요.",
-      "도구별 지원 파일과 처리 한계는 각 서비스에서 확인하세요."
+      "엑셀·CSV 데이터 정리, PDF·이미지 처리, 업무 기록과 생활 비용을 계산할 때.",
+      "분야별 도구 목록을 선택하거나 해결하려는 문제를 검색하세요. 각 도구의 입력 형식과 한계를 확인합니다.",
+      "도구별 처리 범위는 다릅니다. 세금·법률 등 제도 관련 판단은 해당 공식 자료와 대조하세요."
     ]
   },
   "used-car-inspection": {
@@ -286,7 +286,7 @@ def enrich_public_guide(slug, rel, html):
         html = html.replace('</main>', section + '</main>', 1) if '</main>' in html else html.replace('</body>', section + '</body>', 1)
     # Short or generic descriptions should tell readers which action is possible.
     match = re.search(r'<meta\s+name=["\x27]description["\x27]\s+content=["\x27]([^"\x27]*)["\x27]', html, re.I)
-    if match and len(unescape(match.group(1))) < 85:
+    if match and slug != 'toolbox-hub' and len(unescape(match.group(1))) < 85:
         summary = (when + ' ' + how).strip()
         if len(summary) > 165:
             summary = when
