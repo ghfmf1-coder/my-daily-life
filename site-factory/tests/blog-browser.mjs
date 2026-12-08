@@ -76,6 +76,12 @@ for(const [path,nav] of [['/','/blog/'],['/en/','/en/blog/']])await check(path,a
  assert.ok(await p.locator('a[href="'+nav+'"]').count());
  const cards=p.locator('#toolGrid .tool');
  assert.ok(await cards.count()>15);
+ await p.locator('.quick-categories button[data-filter="finance"]').click();
+ assert.equal(await p.locator('#toolCategory').inputValue(),'finance');
+ assert.ok(await p.locator('#toolGrid .tool[data-category="finance"]:visible').count()>0);
+ assert.equal(await p.locator('#toolGrid .tool:not([data-category="finance"]):visible').count(),0);
+ await p.locator('.quick-categories button[data-filter="all"]').click();
+ assert.equal(await p.locator('#toolCategory').inputValue(),'all');
  const sizes=await cards.evaluateAll(xs=>xs.slice(0,5).map(x=>[x.getBoundingClientRect().width,x.getBoundingClientRect().height]));
  assert.ok(sizes.every(s=>s[0]<205&&s[1]<185),JSON.stringify(sizes));
 });

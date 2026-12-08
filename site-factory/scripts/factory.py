@@ -567,6 +567,9 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
     for p in html_pages:
         content = p.read_text(encoding='utf-8')
         rel = p.relative_to(out).as_posix()
+        # An error document is not a content page. No canonical, SEO filler or tracking.
+        if slug == 'toolbox-hub' and rel == '404.html':
+            continue
         # Human-visible, genuinely tool-specific SEO guidance in both languages.
         from seo_guides import enrich_public_guide
         content = enrich_public_guide(slug, rel, content)
