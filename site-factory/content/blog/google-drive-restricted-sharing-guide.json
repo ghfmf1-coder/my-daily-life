@@ -7,6 +7,14 @@
     {
       "name": "Google Drive Help — Share and manage access to files and folders",
       "url": "https://support.google.com/drive/answer/7166529"
+    },
+    {
+      "name": "Google Drive Help — Limited access to files and folders",
+      "url": "https://support.google.com/drive/answer/14254362?hl=en"
+    },
+    {
+      "name": "Google Drive Help — File sharing and permissions",
+      "url": "https://support.google.com/drive/answer/7166529?hl=en"
     }
   ],
   "ko": {
@@ -23,21 +31,33 @@
         "읽기만 필요하면 뷰어, 의견만 받으려면 댓글 작성자, 공동 수정이 필요할 때만 편집자를 선택하세요. Google 공식 문서에 따르면 편집자는 공유·변경 권한을 보유할 수도 있으므로 신중하게 부여합니다."
       ],
       [
-        "상위 폴더에서 상속받은 권한도 검사하세요",
-        "파일이 속한 폴더 자체가 넓게 공유되어 있다면 파일만 권한을 낮추기 어렵습니다. 민감한 자료는 제한된 새 폴더로 옮겨 공유하고 수신자 화면에서 접근을 시험하세요."
+        "상위 폴더와 제한된 액세스 기능을 구분하세요",
+        "상위 폴더의 편집자에게 그 안의 파일만 뷰어로 바꿔 접근을 줄일 수는 없습니다. 별도 폴더를 만들고 컴퓨터 Drive 웹에서 폴더의 공유 설정을 열어 액세스 제한을 켠 뒤 필요한 사람만 추가하는 방법을 검토하세요. 파일 하나에 수동으로 이 설정을 켜는 것은 지원되지 않습니다."
       ],
       [
         "수신자 계정에서 실제 열람 권한 확인하기",
         "공유 목록에서 정확한 이메일 주소와 역할을 확인하고 일반 액세스가 제한됨인지 점검하세요. 조직 외부 사용자가 열 수 없는 경우에는 관리자의 공유 정책이 적용되는지 확인하고 임의로 전체 공개하지 마세요."
+      ],
+      [
+        "편집자가 다른 사람에게 권한을 나눠 주는 설정을 확인하세요",
+        "파일 소유자라면 공유 설정에서 편집자의 권한 변경 및 공유 허용 항목을 점검합니다. 필요한 경우 비활성화합니다. 파일이 공유 폴더 안에 있으면 상위 폴더의 권한이 파일 단위 설정에 우선할 수 있습니다."
+      ],
+      [
+        "공개 링크와 그룹 권한을 마지막으로 대조하세요",
+        "액세스 제한에서 제외된 사람도 접근 허용된 그룹의 구성원이거나 일반 액세스 범위에 포함돼 있으면 파일을 열 수 있습니다. 접근 권한이 있는 사용자와 일반 액세스를 모두 확인하고 다른 계정으로 열람 가능 여부를 검사하세요."
       ]
     ],
     "alternative": "상대방에게 읽기 전용 사본을 별도로 전달하는 방법도 있습니다. 그러나 사본의 보안 수준은 포함된 정보와 전달 경로에 따라 달라집니다.",
     "toolIntro": "이 작업에는 구글 드라이브의 공식 공유 메뉴를 사용하는 것이 정확합니다. 외부 사이트에 민감한 파일을 업로드할 필요가 없습니다.",
-    "limits": "회사·학교 계정의 관리자 정책과 상위 폴더 권한에 따라 선택 가능한 공유 범위가 달라질 수 있습니다. 뷰어 권한이 파일 내용의 재촬영·재기록까지 막지는 못합니다.",
+    "limits": "2026년 12월 8일 Google Drive 공식 도움말을 대조했습니다. 내 드라이브 소유자와 공유 드라이브 관리자 등은 액세스 제한 기능의 예외입니다. 조직의 관리 정책도 적용되며 뷰어 권한은 화면 촬영까지 막지는 않습니다. 실제 계정별 공유 권한은 시험하지 않았습니다.",
     "faq": [
       [
         "파일 권한을 뷰어로 바꾸면 인터넷 전체에서 안 보이게 되나요?",
         "아니요. 뷰어는 수정 권한을 제한하는 역할이고 공개 범위와는 다릅니다. 일반 액세스가 제한됨인지도 별도로 확인해야 합니다."
+      ],
+      [
+        "공유 드라이브 관리자도 액세스 제한으로 차단할 수 있나요?",
+        "공유 드라이브 관리자와 내 드라이브의 항목 소유자는 해당 제한으로 접근권을 제거할 수 없습니다. 조직 관리 정책과 소유권을 먼저 확인하세요."
       ]
     ]
   },
@@ -55,21 +75,33 @@
         "Choose Viewer for reading, Commenter for feedback and Editor only for actual collaboration. Google documents that editors may have broad modification and sharing permissions."
       ],
       [
-        "Inspect permissions inherited from parent folders",
-        "A file inside a broadly shared folder may remain accessible through that folder. Move sensitive material to a separate restricted folder if necessary and test the recipient's actual access."
+        "Resolve inherited access with a dedicated limited-access folder",
+        "A person who edits a parent folder cannot be downgraded to Viewer only for an ordinary file inside it. If one file needs tighter access, create a dedicated folder, open its sharing settings in Drive on the web, turn on Limit access and review the permitted users. Manual limited access is a folder feature."
       ],
       [
         "Verify access for the intended recipient",
         "Review the exact email address and role, and check whether general access is restricted. If an external recipient cannot open the file, inspect organization sharing policies rather than making the file public."
+      ],
+      [
+        "Review whether editors can change permissions",
+        "As the owner, inspect the sharing settings for the option that lets editors change permissions and share. Disable it where appropriate. A file inside a shared folder may still be governed by the parent folder's permissions."
+      ],
+      [
+        "Check groups and general access separately",
+        "A person listed under removed access may retain access via an allowed group or general-access setting. Review the people-with-access list, group membership and link scope together before testing the link with an intended recipient."
       ]
     ],
     "alternative": "Sending a purpose-built read-only copy can be appropriate, but consider what information the file itself reveals and how it will be distributed.",
     "toolIntro": "Google Drive's own Share dialog is the correct tool for controlling access. Avoid uploading confidential files to unrelated third-party services.",
-    "limits": "Organization policies and inherited permissions can override your expectations. Viewer access cannot prevent someone from manually recording or photographing visible content.",
+    "limits": "Google Drive documentation checked December 8, 2026. Owners, shared drive managers and organization rules can affect the result. Viewer restrictions do not prevent someone from photographing visible content. No account-specific sharing test was performed.",
     "faq": [
       [
         "Does setting someone to Viewer also make the file private from the public internet?",
         "No. Viewer is a role, while Restricted versus Anyone with the link controls the audience. Check both settings separately."
+      ],
+      [
+        "Can limited access block a shared drive manager?",
+        "No. Shared drive managers and the owner of an item in My Drive retain access under the documented exceptions. Check the ownership and organization policy before treating a folder as private."
       ]
     ]
   },
@@ -89,5 +121,5 @@
     },
     "category": "knowledge"
   },
-  "updated": "2026-11-25"
+  "updated": "2026-12-08"
 }
