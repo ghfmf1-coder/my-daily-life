@@ -117,6 +117,7 @@ abreda_followup_tools={
 abreda_followup_paths={
     'docs/CURRENT-STATE.md','site-factory/scripts/targets.py',
     'site-factory/scripts/blog_magazine.py','site-factory/content/blog-media.json',
+    'site-factory/scripts/hub_domains.py','site-factory/tests/test_domain_integration.py',
     'site-factory/content/blog/fix-csv-empty-rows.json',
     'site-factory/sites/toolbox-hub/public/privacy.html',
     'site-factory/sites/toolbox-hub/public/en/privacy.html',

@@ -60,6 +60,9 @@ def mount_html(text,row,language,config):
         path=p.path
         if path in ('/','/index.html','/ko/','/ko/index.html'):target=row['ko_url']
         elif path in ('/en','/en/','/en/index.html'):target=row['en_url']
+        # Preserve explicit hub URLs embedded before the tool is mounted.
+        elif value.startswith(urlsplit(row['ko_url']).path):
+            target='https://abreda.com'+path
         elif re.fullmatch(r'/(?:en/)?(?:privacy|terms|contact)(?:[.]html|/)?',path):
             target='https://abreda.com'+path
         else:target=row['ko_url']+path.lstrip('/')
