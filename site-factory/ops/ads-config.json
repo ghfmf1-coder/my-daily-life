@@ -1,10 +1,10 @@
 {
   "enabled": false,
-  "publisherId": null,
-  "approvalStatus": "unverified",
+  "publisherId": "pub-1802341703309961",
+  "approvalStatus": "rejected-quality-reform",
   "adUnits": [],
   "allowedHosts": [
     "abreda.com"
   ],
-  "note": "Do not enable before account/site readiness and consent requirements are verified. No ad loader is installed."
+  "note": "Publisher ID reused from existing ABREDA verification code, not independently checked in AdSense account. Ownership verification only, ads remain disabled. Confirm account ownership, policy and applicable consent requirements before enabling."
 }

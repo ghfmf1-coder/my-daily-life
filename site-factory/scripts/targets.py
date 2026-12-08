@@ -81,6 +81,15 @@ if not a.site and 'site-factory/ops/domain-integration-request.json' in changed:
     if control.get('purpose')=='permanent-canonical-aliases':
         from canonical_redirects import native_aliases
         selected=[r['slug'] for r in native_aliases()]
+# ABREDA quality reform touches only the public hub. Do not republish
+# admin or standalone Pages projects for this release.
+if not a.site and changed and all(n.startswith('site-factory/sites/toolbox-hub/public/') or n in {
+    'site-factory/scripts/factory.py','site-factory/scripts/quality_reform.py','site-factory/scripts/quality_audit.py',
+    'site-factory/scripts/targets.py','site-factory/ops/ads-config.json','site-factory/ops/editorial-policy.md',
+    'site-factory/ops/quality-freeze-baseline.json','site-factory/tests/test_quality_reform.py',
+    '.github/workflows/toolbox-pages.yml','.github/workflows/abreda-blog-validation.yml'
+} for n in changed) and 'site-factory/scripts/quality_reform.py' in changed:
+    selected=['toolbox-hub']
 approved=[]
 for slug in selected:
     try:

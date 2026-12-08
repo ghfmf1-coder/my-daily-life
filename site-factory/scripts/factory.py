@@ -262,20 +262,10 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
                 if prior and (prior.get('title_en') or site.get('title_en')):
                     raise SiteError(f"{language}: duplicate tool title for {prior['slug']} and {site['slug']}")
                 titles[title_key]=site
-                category=category_map.get(site['slug'],'other')
                 slug=site['slug'].lower()
-                if any(word in slug for word in ('csv','tsv','json','jsonl','table','column','row','data')):
-                    category='data'
-                elif any(word in slug for word in ('novel','manuscript','markdown','writing')):
-                    category='writing'
-                elif any(word in slug for word in ('subtitle','srt','vtt')):
-                    category='data'
-                elif any(word in slug for word in ('daily','habit','routine')):
-                    category='routine'
-                cat_label={
-                    'ko':{'routine':'일상·루틴','data':'데이터·파일','writing':'웹소설·글쓰기','other':'기타 도구'},
-                    'en':{'routine':'Daily life','data':'Data & files','writing':'Writing','other':'Other tools'},
-                }[language][category]
+                from quality_reform import category_for, CATEGORY_LABELS
+                category=category_for(slug)
+                cat_label=CATEGORY_LABELS[language][category]
                 pair=canonical_pair(site['slug'])
                 if site['slug'] in {'csv-column-extractor','csv-empty-row-remover','jsonl-validator','srt-sdh-cleaner','vtt-cleaner'} or site['slug'] in NATIVE_ROOT_TOOLS:
                     target='https://abreda.com/'+('en/' if language=='en' else '')+'tools/'+site['slug']+'/'
@@ -721,23 +711,9 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
         patch_hub(out)
         from seo_quality import improve_hub
         improve_hub(out)
-        # AdSense ownership verification: only the public ABREDA hub, including
-        # generated bilingual tools and articles, after all HTML generation.
-        adsense_tag = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/'
-                       'adsbygoogle.js?client=ca-pub-1802341703309961" crossorigin="anonymous"></script>')
-        for page in out.rglob('*.html'):
-            if any(part in {'admin', 'private'} for part in page.relative_to(out).parts):
-                continue
-            markup = page.read_text(encoding='utf-8')
-            if re.search(r'<meta\b[^>]*\bname=["\']robots["\'][^>]*\bnoindex\b[^>]*>', markup, re.I):
-                continue
-            if 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js' in markup:
-                if markup.count(adsense_tag) != 1:
-                    raise SiteError(f'Unexpected AdSense configuration: {page}')
-                continue
-            markup, count = re.subn(r'</head\s*>', lambda m: adsense_tag + '\n' + m.group(0), markup, count=1, flags=re.I)
-            if count:
-                page.write_text(markup, encoding='utf-8')
+        # Ownership verification only: no advertising script or ad units.
+        from quality_reform import apply_verification
+        apply_verification(out)
         from canonical_redirects import native_aliases, write_hub_alias
         from hub_domains import legacy_routes
         write_hub_alias(out, [*legacy_routes(), *native_aliases()])
