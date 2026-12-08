@@ -45,11 +45,19 @@
       [
         "구글 계정이 없는 수신자에게 보내는 경우",
         "민감하지 않은 자료에 한해 파일 공유의 일반 액세스를 링크가 있는 모든 사용자, 역할을 뷰어로 설정할 수 있습니다. 링크가 전달되면 제삼자도 접근할 수 있으므로 개인정보가 있는 파일에는 사용하지 마세요. 조직 계정은 관리자의 외부 공유 제한을 따릅니다."
+      ],
+      [
+        "업로드 실패와 열람 실패를 구분해 해결하세요",
+        "보내기 전에 첨부가 멈췄다면 Google 계정의 Drive·Gmail·Photos 공용 저장공간과 네트워크를 확인하고 파일을 제거한 뒤 다시 추가합니다. 메일이 이미 전달됐지만 링크가 열리지 않는다면 발신자가 공유 대상 주소와 현재 계정을 대조해야 합니다. 두 오류는 해결 위치가 다릅니다."
+      ],
+      [
+        "전송 직전에는 수신자와 접근 범위를 다시 확인하세요",
+        "Drive 첨부를 보낼 때 Gmail이 수신자의 접근 여부를 검사하여 설정 변경을 요구할 수 있습니다. 민감한 파일이면 더 많은 옵션에서 메일 수신자에게만 공유하는 설정을 검토하세요. 메일링 리스트, Google 계정과 다른 수신 주소, 외부 공유 제한은 별도로 확인해야 합니다."
       ]
     ],
     "alternative": "파일의 일부만 필요하다면 압축보다 필요한 페이지만 추려 별도 파일로 보내는 방법도 있습니다. 단 원본의 중요한 정보가 빠지지 않았는지 확인하세요.",
     "toolIntro": "대용량 이메일 전송은 Gmail과 Google Drive의 공식 기능으로 처리할 수 있습니다. 외부 업로드 사이트에 민감한 파일을 옮길 필요는 없습니다.",
-    "limits": "직장·학교 Gmail의 한도는 조직 관리자가 다르게 설정할 수 있습니다. 드라이브 공유 권한이 없으면 링크를 보냈더라도 수신자가 파일을 열지 못합니다.",
+    "limits": "2026년 12월 8일 Gmail 공식 도움말을 대조했습니다. 개인 계정의 총 첨부 제한은 25MB이며 직장·학교 계정은 관리자 설정이 다를 수 있습니다. 계정별 실제 전송은 시험하지 않았습니다. 보안 차단을 우회하거나 민감한 파일을 전체 공개하지 마세요.",
     "faq": [
       [
         "25MB를 넘는 파일을 첨부하면 무조건 실패하나요?",
@@ -62,6 +70,10 @@
       [
         "ZIP 파일이 25MB 미만인데도 전송되지 않나요?",
         "압축 파일 안에 Gmail이 차단하는 확장자 또는 보안상 제한되는 콘텐츠가 있는지 확인하세요. 용량 문제와 보안 차단은 서로 다릅니다."
+      ],
+      [
+        "저장공간이 가득 차도 드라이브 링크로 보내면 해결되나요?",
+        "아닙니다. Gmail·Drive·Photos는 Google 계정 저장공간을 공유하며 용량이 부족하면 Drive 업로드도 실패할 수 있습니다. 저장공간을 먼저 점검하세요."
       ]
     ]
   },
@@ -89,11 +101,19 @@
       [
         "Share with a recipient without a Google account",
         "For non-sensitive files only, General access can be set to Anyone with the link, with Viewer permissions. A forwarded link can grant access to others; do not use this option for confidential records. Organization administrators may restrict external sharing."
+      ],
+      [
+        "Diagnose the failed stage instead of repeating the send",
+        "If the upload stalls before sending, check the Google storage shared by Gmail, Drive and Photos and your network connection. Remove and re-add the attachment if necessary. If the message has arrived but the file will not open, the sender needs to check the link permissions and recipient identity instead."
+      ],
+      [
+        "Check the permission prompt before sending",
+        "Gmail checks whether recipients can open attached Drive files and may ask you to adjust sharing. For confidential material, inspect the more restricted recipient-only option rather than opening access to everyone with the link. A mailing list, an address not associated with a Google account, or organizational policy may require a different sharing arrangement."
       ]
     ],
     "alternative": "If only part of a document is required, exporting the necessary pages to a smaller file can be more appropriate than uploading the full original, provided no essential context is lost.",
     "toolIntro": "Gmail and Drive already provide official large-file sharing workflows. Sensitive attachments need not be moved to an unrelated upload service.",
-    "limits": "Google Workspace administrators may set different attachment limits. Recipients can still be denied access when a Drive link is shared without appropriate permission.",
+    "limits": "Google's Gmail documentation was checked December 8, 2026. Personal accounts have a 25 MB total limit; organization policies may differ. No live account-specific delivery test was performed. Do not bypass security restrictions or publish confidential files by link.",
     "faq": [
       [
         "Will an attachment larger than 25 MB necessarily make the email fail?",
@@ -106,6 +126,10 @@
       [
         "Why is a ZIP smaller than 25 MB blocked?",
         "Check whether the archive contains file types or content prohibited by Gmail security rules. A security block is different from a size-limit error."
+      ],
+      [
+        "Can switching to Drive fix a full Google storage account?",
+        "No. Gmail, Drive and Photos share Google storage. A failed Drive upload may require freeing storage before attempting the send again."
       ]
     ]
   },
@@ -125,5 +149,5 @@
     },
     "category": "knowledge"
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-08"
 }

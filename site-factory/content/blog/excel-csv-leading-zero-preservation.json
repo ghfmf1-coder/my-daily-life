@@ -5,12 +5,29 @@
   "status": "reviewed",
   "sources": [
     {
-      "name": "Microsoft Support — Keeping leading zeros and large numbers",
-      "url": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers"
+      "name": "Microsoft 지원 — 앞에 오는 0과 더 큰 숫자를 유지",
+      "url": "https://support.microsoft.com/ko-kr/excel/keeping-leading-zeros-and-large-numbers",
+      "locale": "ko"
     },
     {
-      "name": "Microsoft Support — Format numbers to keep leading zeros in Excel for the web",
-      "url": "https://support.microsoft.com/en-us/excel/format-numbers-to-keep-leading-zeros-in-excel-for-the-web"
+      "name": "Microsoft 지원 — Power Query 데이터 형식",
+      "url": "https://support.microsoft.com/ko-kr/excel/add-or-change-data-types-power-query",
+      "locale": "ko"
+    },
+    {
+      "name": "Microsoft Support — Keeping leading zeros and large numbers",
+      "url": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers",
+      "locale": "en"
+    },
+    {
+      "name": "Microsoft Support — Import or export text files",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+      "locale": "en"
+    },
+    {
+      "name": "Microsoft Support — Excel for the web text formatting",
+      "url": "https://support.microsoft.com/en-gb/excel/format-numbers-to-keep-leading-zeros-in-excel-for-the-web",
+      "locale": "en"
     }
   ],
   "ko": {
@@ -19,29 +36,29 @@
     "problem": "CSV에는 값의 형식을 강제하는 엑셀 셀 서식이 저장되지 않습니다. 따라서 엑셀이 자동으로 숫자라고 판단하면 앞에 붙은 0을 제거하거나 긴 숫자를 다른 표기 방식으로 보여줄 수 있습니다. 코드와 식별번호는 계산 대상 숫자와 구분해야 합니다.",
     "steps": [
       [
-        "문제가 생긴 열이 식별번호인지 확인하세요",
-        "우편번호·상품코드·전화번호처럼 앞자리 0이 의미 있는 값은 숫자 계산 대상이 아니라 텍스트 식별자로 다루어야 합니다. 날짜 열도 원본 표기를 점검하세요."
+        "CSV 원본을 복사하고 식별번호 열부터 확인하세요",
+        "메모장으로 CSV 사본을 열고 001 또는 000123 같은 값이 남아 있는지 확인합니다. 원본에 남아 있으면 가져오기 설정의 문제입니다. 원본에 이미 1 또는 123만 남았다면 원래 자릿수를 확인할 수 있는 시스템에서 다시 내려받아야 합니다."
       ],
       [
-        "가져오기 과정에서 텍스트 열 형식을 선택하세요",
-        "사용 중인 Excel의 데이터 가져오기 기능으로 CSV를 열고, 식별번호 열을 텍스트로 지정하세요. 버전에 따라 데이터 자동 변환 설정이나 가져오기 화면이 다릅니다. Microsoft의 공식 안내를 확인하세요."
+        "엑셀의 텍스트·CSV 가져오기로 파일을 여세요",
+        "지원되는 데스크톱 Excel에서 데이터 탭의 텍스트/CSV에서 가져오기 기능으로 사본을 선택합니다. 미리보기에서 열 구분이 정확한지 확인한 뒤 곧바로 로드하지 말고 데이터 변환 또는 편집으로 이동합니다."
       ],
       [
-        "원본 CSV와 엑셀 결과를 비교하세요",
-        "앞자리 0과 긴 번호가 그대로 남았는지 확인하고 정리된 파일을 별도 저장하세요. 이미 0이 삭제된 결과만 남았다면 원본 없이는 정확한 값을 복원할 수 없습니다."
+        "Power Query의 자동 숫자 변환 단계부터 점검하세요",
+        "적용된 단계에 자동 형식 변경이 있다면 원본 값을 잃기 전에 해당 단계를 삭제하거나 수정합니다. 상품코드 열의 머리글을 선택하고 데이터 형식을 텍스트로 지정한 후 변경을 현재 단계에 적용합니다. 숫자 변환이 이미 끝난 결과를 다시 텍스트로 바꾸는 것과는 다릅니다."
       ],
       [
-        "동료에게 전달할 때 열 형식을 함께 안내하세요",
-        "다른 사람이 CSV를 열 때도 자동 변환이 발생할 수 있습니다. 중요한 식별번호를 전달한다면 열을 텍스트로 가져오는 절차를 함께 알려주세요."
+        "변환을 마친 뒤 원본과 셀 내용을 대조하세요",
+        "닫기 및 로드 후 수식 입력줄에서 실제 값을 확인합니다. 예제의 A2는 001, A3는 000123이어야 합니다. 16자리 이상의 식별번호도 원본과 문자 단위로 비교하세요. Excel의 숫자 정밀도는 유효숫자 15자리로 제한되므로 표시 형태만 보고 정상으로 판단하지 않습니다."
       ],
       [
-        "앞자리 0이 사라졌을 때 원본부터 검사하기",
-        "텍스트 편집기에서 CSV의 식별번호를 열어 00123이 그대로 남아 있는지 확인합니다. 남아 있다면 열을 텍스트로 지정해 다시 가져올 수 있습니다. 원본에도 123만 있다면 필요한 자릿수를 별도 원천에서 확인해야 합니다."
+        "결과를 XLSX로 별도 저장하고 전달하세요",
+        "CSV에는 열의 텍스트 형식이 저장되지 않으므로 다시 CSV로 저장하고 더블클릭하면 문제가 반복될 수 있습니다. 텍스트 셀이 유지되는 XLSX를 별도 파일로 전달하거나, 상대방에게 같은 가져오기 규칙을 안내합니다."
       ]
     ],
-    "alternative": "소량 자료를 새로 입력한다면 해당 셀을 먼저 텍스트 서식으로 설정할 수도 있습니다. 이미 변환된 파일을 되살리는 방법과 앞으로 변환을 막는 방법은 서로 다릅니다.",
+    "alternative": "Microsoft 365 및 Excel 2024의 자동 데이터 변환 설정에서 앞자리 0과 긴 숫자의 자동 변환을 끌 수도 있습니다. 모든 열을 텍스트로 유지해야 하는 경우에는 아브레다 CSV→XLSX 변환기의 예제도 사용할 수 있습니다. 금액·수량을 계산할 열은 이후에 의도적으로 숫자로 변환하세요.",
     "toolIntro": "아브레다의 CSV 정리 도구는 자료를 다루는 과정에서 사용할 수 있지만, 이미 제거된 원본 숫자를 복원하는 기능이 있다고 홍보하지 않습니다.",
-    "limits": "손실된 앞자리 숫자를 임의로 채워 넣으면 잘못된 상품코드나 식별번호가 됩니다. 원본 시스템에서 다시 내보내는 것이 필요한 경우가 있습니다.",
+    "limits": "2026년 12월 8일 Microsoft 공식 문서를 확인했습니다. 메뉴 명칭과 자동 변환 설정은 Excel 버전마다 다릅니다. 이 글의 아브레다 예제는 XLSX ZIP·XML 구조와 텍스트 셀을 검증한 것으로 설치형 Excel에서 화면을 직접 조작한 시험은 아닙니다.",
     "faq": [
       [
         "이미 0이 없어진 데이터를 열 서식만 바꾸면 복구되나요?",
@@ -59,29 +76,29 @@
     "problem": "A CSV file does not carry Excel-specific cell formatting instructions. Automatic type detection can turn an identifier into a number, removing leading zeros or displaying a large value in scientific notation.",
     "steps": [
       [
-        "Identify text-like codes before import",
-        "Postal codes, product identifiers and phone numbers are not quantities to calculate. Mark the columns where the original character sequence matters."
+        "Inspect a copy of the CSV before opening it in Excel",
+        "Open a copy in a plain-text editor. If a product ID still reads 001 or 000123, the import process can preserve it. If the source contains only 1 or 123, use the authoritative export rather than guessing the lost digits."
       ],
       [
-        "Import the CSV and set those columns to text",
-        "Use the Excel import process and choose Text for identifier columns. Microsoft documents version-specific data conversion controls, which may differ by Excel release."
+        "Import through the desktop Excel Data tab",
+        "Choose From Text/CSV in the Data tab on a supported desktop edition, select the file and check the delimiter preview. Open the transformation or editing view before loading the data into the worksheet."
       ],
       [
-        "Compare the result with the original CSV",
-        "Check leading zeros, long digits and date formatting. Save the corrected workbook separately. If the original data has already been lost, do not invent missing digits."
+        "Prevent automatic numeric conversion in Power Query",
+        "Inspect Applied Steps for an automatic Changed Type step. Remove or revise it before the identifier is converted, then select the identifier column and assign the Text data type. Converting a number back to text after digits are lost cannot recover them."
       ],
       [
-        "Document the import rules for teammates",
-        "A second person opening the same CSV may encounter the same automatic conversion. Include clear guidance about importing identifier columns as text."
+        "Verify the actual cell values against the CSV",
+        "After loading, inspect the formula bar and compare each sample ID. In our downloadable sample, A2 must remain 001 and A3 must remain 000123. Numeric Excel values have a 15-significant-digit precision limit, so compare longer identifiers character by character."
       ],
       [
-        "Inspect the CSV before attempting to restore zeros",
-        "Open a copy in a text editor and check whether 00123 is still present. If it is, reimport the column as text; if the file itself only contains 123, consult the original data source."
+        "Save a workbook that preserves the text cell types",
+        "Keep the original CSV unchanged and save a separate XLSX. If you export a CSV and someone opens it directly, automatic detection may run again. Provide the import rules when passing the data to another person."
       ]
     ],
-    "alternative": "If entering a few new values, preformatting cells as text may work. Preventing future conversion is different from restoring values that have already been corrupted.",
+    "alternative": "Supported Microsoft 365 and Excel 2024 editions also offer automatic data conversion settings. For a file in which every value should remain text, the ABREDA CSV-to-XLSX tool is another option. Convert only actual quantities or amounts to numeric types afterwards.",
     "toolIntro": "ABREDA CSV tools can assist with file cleanup, but they do not magically restore leading zeros missing from the source data.",
-    "limits": "Guessing a lost identifier can create incorrect product or account references. Re-export from the authoritative source if the original values are no longer available.",
+    "limits": "Microsoft documentation checked December 8, 2026. Menu labels and automatic conversion settings vary by Excel edition. The ABREDA fixture is checked at the generated XLSX ZIP/XML and text-cell level, not by operating an installed copy of Excel.",
     "faq": [
       [
         "Will changing the cell format restore deleted zeros?",
@@ -93,5 +110,20 @@
       ]
     ]
   },
-  "updated": "2026-11-25"
+  "updated": "2026-12-08",
+  "verification": {
+    "fixture": "/tools/csv-to-xlsx-text-converter/quality-example.csv",
+    "expected": {
+      "ko": "기존 변환기 검증 자료: A2=001, A3=000123. C3의 =1+1도 계산 수식이 아닌 텍스트입니다.",
+      "en": "Existing converter test fixture: A2=001, A3=000123; C3 contains =1+1 as text, not a formula."
+    },
+    "failure": {
+      "ko": "원본에 앞자리 0이 이미 없다면 정확한 원래 코드를 복구할 수 없습니다.",
+      "en": "If the original file has already lost the zeros, this method cannot reconstruct the original identifier."
+    },
+    "scope": {
+      "ko": "실제 아브레다 변환 엔진의 구조 검사와 Microsoft 문서 대조를 구분합니다.",
+      "en": "The ABREDA converter structure test and the Microsoft documentation review are separate checks."
+    }
+  }
 }
