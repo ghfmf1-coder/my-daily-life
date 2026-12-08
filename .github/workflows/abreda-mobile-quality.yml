@@ -1,0 +1,71 @@
+name: ABREDA all-page mobile quality
+on:
+  pull_request:
+    paths:
+      - 'site-factory/sites/**'
+      - 'site-factory/content/blog/**'
+      - 'site-factory/scripts/**'
+      - 'site-factory/tests/abreda-mobile-quality.mjs'
+      - '.github/workflows/abreda-mobile-quality.yml'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Toolbox approved-site auto-deploy']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  mobile:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - engine: chromium
+            width: 320
+          - engine: webkit
+            width: 390
+    env:
+      ENGINE: ${{ matrix.engine }}
+      WIDTH: ${{ matrix.width }}
+      LIVE: ${{ github.event_name == 'workflow_run' && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps "$ENGINE"
+      - name: Build public preview
+        if: env.LIVE != '1'
+        run: |
+          PYTHONPATH=site-factory/scripts python3 - <<'PY'
+          from pathlib import Path
+          from factory import prepare
+          prepare('toolbox-hub',Path('/tmp/abreda-mobile-preview'))
+          PY
+          python3 - <<'PY' >/tmp/abreda-mobile-server.log 2>&1 &
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from pathlib import Path
+          import os
+          os.chdir('/tmp/abreda-mobile-preview')
+          class Handler(SimpleHTTPRequestHandler):
+              def translate_path(self,path):
+                  p=Path(super().translate_path(path))
+                  if not p.exists() and p.with_suffix('.html').is_file():
+                      return str(p.with_suffix('.html'))
+                  return str(p)
+          ThreadingHTTPServer(('127.0.0.1',8088),Handler).serve_forever()
+          PY
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8088/sitemap.xml >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Scan every sitemap page in the mobile browser
+        run: node site-factory/tests/abreda-mobile-quality.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abreda-mobile-${{ matrix.engine }}-${{ matrix.width }}
+          path: /tmp/abreda-mobile-quality/
+          if-no-files-found: warn

@@ -14,17 +14,17 @@
         "검색 주소를 만들 때 스킴, 호스트, 경로와 쿼리 값을 먼저 구분하세요. 입력할 검색어에 주소 구분 문자와 동일한 기호가 있더라도 그것은 데이터입니다."
       ],
       [
-        "공백과 앰퍼샌드가 포함된 값 변환하기",
-        "'a b&c'를 인코딩하면 a%20b%26c가 된다. 이 문자열을 검색어 값으로 사용하고 디코딩을 실행해 원문이 돌아오는지 확인한다."
+        "한글·공백·플러스가 포함된 값 변환하기",
+        "도구에서 구성 요소 모드를 선택한 뒤 예제 입력 버튼을 누르세요. 한글 a+b&c를 인코딩한 값은 %ED%95%9C%EA%B8%80%20a%2Bb%26c입니다. 결과를 입력란으로 옮기고 디코딩해 원문과 일치하는지 확인하세요."
       ],
       [
-        "이중 인코딩과 플러스 기호 확인하기",
-        "이미 퍼센트 인코딩이 적용된 값을 중복 변환하지 않았는지 확인하세요. 폼 인코딩에서 사용하는 플러스 기호는 이 디코더에서 공백으로 자동 변환되지 않습니다."
+        "플러스의 의미에 맞는 변환 방식 고르기",
+        "구성 요소 모드로 a+b를 디코딩하면 a+b가 유지됩니다. 폼 쿼리 값 모드에서는 a b가 됩니다. 폼에서 실제 플러스를 보내려면 %2B로 기록해야 하므로 원본 데이터와 형식을 먼저 확인하세요."
       ]
     ],
     "alternative": "개발 환경에서는 URLSearchParams로 쿼리 문자열을 구성할 수 있다. 이미 인코딩된 값은 다시 변환하기 전에 퍼센트 표기를 확인한다.",
-    "toolIntro": "아브레다 URL 인코딩·디코딩는 입력한 텍스트를 서버로 전송하지 않고 브라우저에서 처리하는 도구입니다.",
-    "limits": "전체 주소를 인코딩하면 주소 구분자까지 변환된다. decodeURIComponent는 플러스 기호를 공백으로 바꾸지 않으며 잘못된 퍼센트 표기에서 오류가 난다.",
+    "toolIntro": "입력한 값 하나를 구성 요소 또는 폼 쿼리 값으로 변환하고 결과를 다시 입력해 복원 여부를 확인할 수 있습니다.",
+    "limits": "전체 주소를 구성 요소 모드에 넣으면 구분자도 변환됩니다. 잘못된 퍼센트 표기, 잘못된 UTF-8, 빈 입력은 결과 대신 오류를 표시합니다. 폼 모드는 URLSearchParams의 인코딩 규칙을 따르되 잘못된 이스케이프를 엄격히 거부합니다.",
     "faq": [
       [
         "이미 %20으로 바뀐 문자열을 다시 인코딩해도 되나요?",
@@ -42,17 +42,17 @@
         "Separate the scheme, host, path and query values when building an address. A delimiter that occurs inside the actual search term is data rather than URL syntax."
       ],
       [
-        "Encode spaces and ampersands in a sample",
-        "Encode 'a b&c' to get a%20b%26c. Use it as the parameter value and decode it to check that the original text is recovered."
+        "Encode a value with Korean text, spaces and a plus sign",
+        "Select component mode and load the sample. Encoding 한글 a+b&c produces %ED%95%9C%EA%B8%80%20a%2Bb%26c. Move the result into the input field, decode, and compare it with the original."
       ],
       [
-        "Avoid double encoding and plus-sign confusion",
-        "Verify that existing percent escapes were not encoded again. A plus sign used for a space in form encoding is not automatically converted by this decoder."
+        "Choose the right interpretation of plus signs",
+        "Decoding a+b in component mode preserves the literal plus. In form mode it yields a b. A literal plus in form data is represented by %2B. Identify the format before decoding; never blindly replace every plus in an entire URL."
       ]
     ],
     "alternative": "In application code, use URLSearchParams when assembling query parameters. Check for existing percent escapes before encoding a value again.",
-    "toolIntro": "ABREDA URL Encoder & Decoder performs this task directly in the browser without sending your text to a server.",
-    "limits": "Encoding a complete address also escapes its delimiters. decodeURIComponent does not turn plus signs into spaces and rejects malformed percent escapes.",
+    "toolIntro": "Transform one value using component or form encoding, then move the result back to the input to verify the round trip.",
+    "limits": "Encoding a full URL as a component also escapes its delimiters. Empty input, malformed percent escapes and invalid UTF-8 are rejected. Form encoding uses URLSearchParams; form decoding deliberately rejects malformed escapes instead of recovering them.",
     "faq": [
       [
         "Should I encode a value that already contains %20?",
@@ -76,5 +76,30 @@
     },
     "category": "knowledge"
   },
-  "updated": "2026-11-25"
+  "updated": "2026-12-08",
+  "sources": [
+    {
+      "name": "ECMA International — ECMAScript 2024 URI encoding and decoding",
+      "url": "https://tc39.es/ecma262/2024/multipage/global-object.html#sec-uri-handling-functions"
+    },
+    {
+      "name": "WHATWG — URL Standard, form URL encoding",
+      "url": "https://url.spec.whatwg.org/#application/x-www-form-urlencoded"
+    }
+  ],
+  "verification": {
+    "fixture": "/tools/url-component-codec/quality-example.txt",
+    "expected": {
+      "ko": "구성 요소 모드: %ED%95%9C%EA%B8%80%20a%2Bb%26c",
+      "en": "Component mode: %ED%95%9C%EA%B8%80%20a%2Bb%26c"
+    },
+    "failure": {
+      "ko": "%ZZ 또는 불완전한 UTF-8 인코딩을 디코딩하면 실패합니다. a+b의 두 방식 결과는 서로 다릅니다.",
+      "en": "Decoding %ZZ or incomplete UTF-8 fails. The two modes give different results for a+b."
+    },
+    "scope": {
+      "ko": "브라우저와 Node.js의 변환 엔진에 같은 입력을 적용해 왕복 변환 및 오류를 확인합니다.",
+      "en": "The same input is exercised in the browser and Node.js to check round trips and invalid input."
+    }
+  }
 }

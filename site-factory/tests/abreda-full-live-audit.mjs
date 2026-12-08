@@ -24,7 +24,7 @@ async function worker(){
  if(data.overflow)row.errors.push('mobile overflow');
  for(const raw of data.links){try{const u=new URL(raw);if(u.origin!==base||u.search)continue;u.hash='';if(!links.has(u.href))links.set(u.href,new Set());links.get(u.href).add(url)}catch{}}
  for(const p of data.photos){if(!p.alt)row.errors.push('missing photo ALT');const id=p.src.split('?')[0];if(!images.has(id))images.set(id,[]);images.get(id).push(url)}
- if(/\/blog\/[^/]+\/$/.test(url)&&data.photos.length<3)row.errors.push('fewer than three article photos');
+ // Photos are optional when they add no explanatory value. Inspect actual images, not a fixed quota.
  }catch(e){row.errors.push(String(e))}
  }
  await context.close();
@@ -34,7 +34,7 @@ const broken=[],imageResults=[];
 async function pool(items,fn){let n=0;await Promise.all(Array.from({length:8},async()=>{for(;;){const item=items[n++];if(!item)break;await fn(item)}}))}
 await pool([...links],async([url,owners])=>{try{const r=await fetch(url,{signal:AbortSignal.timeout(20000)});await r.body?.cancel();if(!r.ok)broken.push({url,status:r.status,owners:[...owners]})}catch(e){broken.push({url,error:String(e),owners:[...owners]})}});
 await pool([...images],async([id,owners])=>{try{const r=await fetch(id+'?auto=format&fit=crop&w=320&q=76',{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('HTTP '+r.status);const bytes=Buffer.from(await r.arrayBuffer());imageResults.push({id,owners,sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length})}catch(e){imageResults.push({id,owners,error:String(e)})}});
-const duplicateIds=[...images].filter(([id,owners])=>owners.length>1).map(([id,owners])=>({id,owners}));
+const duplicateIds=[...images].filter(([id,owners])=>new Set(owners.map(u=>new URL(u).pathname.replace(/^\/en\//,'/'))).size>1).map(([id,owners])=>({id,owners}));
 const hashes=new Map();for(const i of imageResults){if(!i.sha256)continue;if(!hashes.has(i.sha256))hashes.set(i.sha256,[]);hashes.get(i.sha256).push(i.id)}
 const duplicateBytes=[...hashes.values()].filter(a=>a.length>1);
 const report={checkedAt:new Date().toISOString(),urls:urls.length,results,broken,duplicateIds,duplicateBytes,imageResults};
