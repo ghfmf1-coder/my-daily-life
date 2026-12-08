@@ -61,6 +61,7 @@ def audit(out,baseline):
             row['unresolved_internal_paths']=sorted(missing)
         if kind=='blog':
             post=posts.get(path.rstrip('/').split('/')[-1])
+            row['reproducible_fixture_documented']=bool((post or {}).get('verification'))
             row['primary_source_links']=sum(1 for s in (post or {}).get('sources',[]) if s.get('locale',lang)==lang)
             if not row['primary_source_links']:flags.append('primary_source_review')
             flags.append('editorial_originality_and_evidence_review')

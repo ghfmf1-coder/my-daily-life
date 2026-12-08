@@ -91,6 +91,15 @@ if not a.site and changed and all(n.startswith('site-factory/sites/toolbox-hub/p
     '.github/workflows/toolbox-pages.yml','.github/workflows/abreda-blog-validation.yml'
 } for n in changed) and 'site-factory/scripts/quality_reform.py' in changed:
     selected=['toolbox-hub']
+# Evidence-only amendments to three existing ABREDA hub tools.
+if not a.site and changed and all(n in {
+    'site-factory/scripts/blog_magazine.py','site-factory/scripts/quality_audit.py',
+    'site-factory/scripts/targets.py','site-factory/tests/test_quality_evidence.py',
+    'site-factory/tests/blog-browser.mjs'
+} or n.startswith(('site-factory/sites/csv-to-xlsx-text-converter/',
+                  'site-factory/sites/date-column-format-converter/',
+                  'site-factory/sites/weekly-time-card-calculator/')) for n in changed):
+    selected=['toolbox-hub']
 approved=[]
 for slug in selected:
     try:

@@ -2,7 +2,7 @@
 function compute(v,lang='en'){
  const ko=lang==='ko',order=v.order,target=v.target;
  if(!['YMD','MDY','DMY'].includes(order)||!['YMD','MDY','DMY'].includes(target))throw Error('date format');
- const text=String(v.dates||'');if(text.length>500000)throw Error('maximum 500,000 characters');
+ const text=String(v.dates||'');if(!text.trim())throw Error(ko?'날짜를 입력하세요.':'Enter at least one date.');if(text.length>500000)throw Error('maximum 500,000 characters');
  const rows=text.replace(/\r\n?/g,'\n').split('\n');if(rows.length>10000)throw Error('maximum 10,000 lines');
  const bad=[],out=rows.map((line,i)=>{if(!line.trim())return '';const m=line.trim().match(/^(\d{1,4})([-/.])(\d{1,2})\2(\d{1,4})$/);if(!m){bad.push(i+1);return line}
  const p=[m[1],m[3],m[4]],y=p[order.indexOf('Y')],mo=p[order.indexOf('M')],d=p[order.indexOf('D')];
@@ -22,4 +22,8 @@ if(typeof document!=='undefined'){
  form.addEventListener('reset',clear);
  document.getElementById('copy').addEventListener('click',async()=>{try{if(!out.textContent)throw Error();await navigator.clipboard.writeText(out.textContent);status.textContent=ko?'복사했습니다.':'Copied.'}catch{status.textContent=ko?'결과를 직접 선택해 복사하세요.':'Select and copy the result manually.'}});
  if(dl)dl.addEventListener('click',()=>{if(!csv)return;const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='abreda-result.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});
+}
+
+if(typeof document!=='undefined'){
+ const btn=document.getElementById('qualityExample');if(btn)btn.addEventListener('click',()=>{const form=document.getElementById('toolForm');form.reset();document.getElementById('dates').value="29/02/2028\n\n03/04/2026";document.getElementById('order').value='DMY';document.getElementById('target').value='MDY';document.getElementById('dates').focus();});
 }

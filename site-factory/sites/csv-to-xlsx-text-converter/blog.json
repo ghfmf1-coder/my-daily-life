@@ -24,7 +24,7 @@
     ],
     "alternative": "엑셀의 텍스트 또는 CSV 가져오기에서 코드 열의 데이터 형식을 텍스트로 지정하고 다른 이름으로 저장에서 XLSX를 선택할 수도 있습니다.",
     "toolIntro": "UTF-8 CSV를 로컬 브라우저에서 읽어 압축 패키지 형식의 실제 XLSX 통합문서를 생성합니다.",
-    "limits": "UTF-8 쉼표 구분 자료만 지원하고 한 시트의 최대 10,000행, 200열, 250,000셀 제한을 적용합니다. 원본 스타일, 여러 시트 및 수식은 재현하지 않으며 모든 값이 텍스트입니다.",
+    "limits": "UTF-8 쉼표 구분 자료만 지원하고 한 시트의 최대 10,000행, 200열, 250,000셀 제한을 적용합니다. 원본 스타일, 여러 시트 및 수식은 재현하지 않으며 모든 값이 텍스트입니다. XML에서 허용하지 않는 문자는 변환을 중단하며, 특수 이스케이프 형태의 일반 텍스트는 문자 그대로 보존하도록 처리합니다.",
     "faq": [
       [
         "변환한 엑셀에서 수량 합계가 자동 계산되나요?",
@@ -52,7 +52,7 @@
     ],
     "alternative": "Microsoft's Text Import Wizard or Get Data from Text/CSV can preserve selected columns as text before saving an Excel workbook. Use that workflow for files beyond the browser tool's supported limits.",
     "toolIntro": "ABREDA generates a genuine single-sheet XLSX file entirely in the browser using text cells. No source data is sent to a conversion server.",
-    "limits": "Only valid UTF-8 comma-delimited CSV is supported, with limits on file size, rows, columns and cell length. Formatting, formulas, macros and multiple sheets are not created. Values intentionally remain text.",
+    "limits": "Only valid UTF-8 comma-delimited CSV is supported, with limits on file size, rows, columns and cell length. Formatting, formulas, macros and multiple sheets are not created. Values intentionally remain text. XML-prohibited characters are rejected, and literal spreadsheet escape-like sequences are escaped in the generated workbook.",
     "faq": [
       [
         "Will a CSV value starting with an equals sign run as a formula?",
@@ -70,6 +70,16 @@
       "name": "Microsoft Support — Save a workbook in another file format",
       "url": "https://support.microsoft.com/en-us/excel/save-a-workbook-in-another-file-format",
       "locale": "en"
+    },
+    {
+      "name": "Microsoft Learn — ST_Xstring (Escaped String)",
+      "url": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oi29500/d34ae755-c53f-4a44-a363-c6dd3ee018a4",
+      "locale": "en"
+    },
+    {
+      "name": "W3C — XML 1.0 (Fifth Edition), 허용 문자",
+      "url": "https://www.w3.org/TR/REC-xml/#charsets",
+      "locale": "ko"
     }
   ],
   "media": {
@@ -105,6 +115,22 @@
           }
         }
       ]
+    }
+  },
+  "updated": "2026-12-08",
+  "verification": {
+    "fixture": "/tools/csv-to-xlsx-text-converter/quality-example.csv",
+    "scope": {
+      "ko": "변환 엔진을 실행하고 생성한 XLSX의 ZIP·XML 구조와 셀 유형을 검사합니다. Microsoft Excel의 설치 환경에서 열어 본 시험과는 구분됩니다.",
+      "en": "The conversion engine is executed and the resulting ZIP/XML structure and cell types are checked. This is not an installed Microsoft Excel application test."
+    },
+    "expected": {
+      "ko": "원본 3행과 9개 셀. A2는 001, A3는 000123, C3는 =1+1이라는 텍스트로 저장됩니다.",
+      "en": "3 rows and 9 cells. A2 remains 001, A3 remains 000123 and C3 stores =1+1 as text."
+    },
+    "failure": {
+      "ko": "닫히지 않은 큰따옴표 및 XML에서 금지된 문자는 변환을 중단합니다.",
+      "en": "An unclosed quote or a character prohibited by XML stops conversion."
     }
   }
 }
