@@ -209,7 +209,7 @@ GUIDES = {
       "분야별 도구 목록을 선택하거나 해결하려는 문제를 검색하세요. 각 도구의 입력 형식과 한계를 확인합니다.",
       "도구별 처리 범위는 다릅니다. 세금·법률 등 제도 관련 판단은 해당 공식 자료와 대조하세요."
     ]
-  }
+  },
   "used-car-inspection": {
     "en": [
       "Organize visible used-car condition notes and paint-thickness readings.",
