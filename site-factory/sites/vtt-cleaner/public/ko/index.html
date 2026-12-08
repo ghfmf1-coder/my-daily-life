@@ -14,7 +14,32 @@ function csvParse(s){let rows=[],row=[],v='',q=false;for(let i=0;i<s.length;i++)
 function csvWrite(rows){return rows.map(r=>r.map(x=>/[",\r\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x).join(',')).join('\r\n')}
 function columns(){try{let r=csvParse($('source').value),h=r[0]||[];$('columns').replaceChildren(...h.map((v,i)=>{let l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=i;c.checked=true;l.append(c,document.createTextNode(' '+(v||'Column '+(i+1))));return l}))}catch(e){$('status').textContent=e.message}}
 function srt(s){return s.replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.split('\n').filter(x=>!(/^\d+$/.test(x.trim())||/^\d{2}:\d{2}:\d{2}[,.]\d+\s*-->/.test(x))).map(x=>x.replace(/\[[^\]]{1,120}\]|\([^)]{1,120}\)/g,'').replace(/^\s*(?:[-–]\s*)?[\p{L}][\p{L}0-9 _-]{0,35}:\s*/u,'').replace(/<[^>]*>/g,'').trim()).filter(Boolean).join('\n')).filter(Boolean).join('\n\n')}
-function vtt(s){return s.replace(/\r/g,'').split('\n').filter(x=>!(/^(WEBVTT|NOTE|STYLE|REGION)\b/.test(x.trim())||/-->/.test(x)||/^\d+$/.test(x.trim()))).map(x=>x.replace(/<v(?:\s+[^>]*)?>/gi,'').replace(/<[^>]*>/g,'').replace(/^\s*(?:[-–]\s*)?[\p{L}][\p{L}0-9 _-]{0,35}:\s*/u,'').trim()).filter(Boolean).join('\n')}
+function vtt(source){
+  const blocks=source.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim().split(/\n(?:[ \t]*\n)+/);
+  const timing=/^(?:\d{2,}:)?[0-5]\d:[0-5]\d\.\d{3}[ \t]+-->[ \t]+(?:\d{2,}:)?[0-5]\d:[0-5]\d\.\d{3}(?:[ \t]|$)/;
+  const header=/^WEBVTT(?:[ \t]|$)/;
+  const note=/^NOTE(?:[ \t]|$)/;
+  const cueLines=[];
+  let hasHeader=false;
+  for(const block of blocks){
+    const lines=block.split('\n');
+    const first=lines[0].trim();
+    if(header.test(first)){hasHeader=true;continue;}
+    if(note.test(first))continue;
+    const timingIndex=lines.slice(0,2).findIndex(line=>timing.test(line.trim()));
+    if(timingIndex!==-1)cueLines.push(lines.slice(timingIndex+1));
+  }
+  if(!cueLines.length&&!hasHeader){
+    // Keep accepting a plain-text transcript or a pasted cue fragment.
+    return blocks.filter(block=>!/^(?:NOTE(?:[ \t]|$)|STYLE(?:\n|$)|REGION(?:\n|$))/.test(block))
+      .join('\n').split('\n').map(stripVttTags).filter(Boolean).join('\n');
+  }
+  return cueLines.flat().map(stripVttTags).filter(Boolean).join('\n');
+}
+function stripVttTags(line){
+  const entities={amp:'&',lt:'<',gt:'>',nbsp:'\u00A0',lrm:'\u200E',rlm:'\u200F'};
+  return line.replace(/<[^>]*>/g,'').replace(/&(amp|lt|gt|nbsp|lrm|rlm);/g,(_,key)=>entities[key]).trim();
+}
 function run(){clearResult();try{const s=$('source').value;if(!s.trim())throw Error('Input required');let result='',note='Done',ext='txt';if(kind==='csv-column-extractor'){let r=csvParse(s),sel=[...document.querySelectorAll('#columns input:checked')].map(x=>+x.value);if(!r.length||!sel.length)throw Error('Choose at least one column');result=csvWrite(r.map(row=>sel.map(i=>row[i]||'')));ext='csv'}else if(kind==='csv-empty-row-remover'){let r=csvParse(s),kept=r.filter(row=>row.some(x=>x.trim()));result=csvWrite(kept);note=(r.length-kept.length)+' empty rows removed';ext='csv'}else if(kind==='srt-sdh-cleaner')result=srt(s);else if(kind==='vtt-cleaner')result=vtt(s);else{let errs=[],good=0;s.split(/\r?\n/).forEach((line,i)=>{if(!line.trim())return;try{JSON.parse(line);good++}catch(e){errs.push('Line '+(i+1)+': '+e.message)}});result=errs.length?errs.join('\n'):'All '+good+' lines valid';note=good+' valid, '+errs.length+' errors'}$('output').value=result;downloadText=result;outExt=ext;$('copy').disabled=!result;$('download').disabled=false;$('status').textContent=note;document.dispatchEvent(new Event('toolbox:complete'))}catch(e){$('status').textContent='Error: '+e.message}}
 let readVersion=0;
 $('file').onchange=async e=>{
@@ -22,6 +47,7 @@ $('file').onchange=async e=>{
   if(!file)return;
   const version=++readVersion;
   clearResult();
+  $('source').value='';
   try {
     const source=await file.text();
     if(version!==readVersion)return;

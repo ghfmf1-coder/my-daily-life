@@ -19,6 +19,10 @@ function run(){clearResult();try{const s=$('source').value;if(!s)throw Error(isE
 if(lines.at(-1)==='')lines.pop();
 lines.forEach((line,i)=>{
   const at=isEnglish?'Line '+(i+1):(i+1)+'행';
+  if(i===0&&line.startsWith('\uFEFF')){
+    errs.push(at+': '+(isEnglish?'UTF-8 BOM is not allowed in JSON Lines.':'JSON Lines에서는 UTF-8 BOM을 사용할 수 없습니다.'));
+    return;
+  }
   if(!line.trim()){
     errs.push(at+': '+(isEnglish?'Blank lines are not JSON values.':'빈 줄은 JSON 값이 아닙니다.'));
     return;
@@ -33,14 +37,15 @@ $('file').onchange=async e=>{
   if(!file)return;
   const version=++readVersion;
   clearResult();
+  $('source').value='';
   try {
-    const source=await file.text();
+    const source=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(await file.arrayBuffer());
     if(version!==readVersion)return;
     name=file.name.replace(/\.[^.]+$/,'');
     $('source').value=source;
     if(kind==='csv-column-extractor')columns();
   } catch {
-    if(version===readVersion)$('status').textContent=isEnglish?'Could not read the file.':'파일을 읽을 수 없습니다.';
+    if(version===readVersion)$('status').textContent=isEnglish?'Choose a valid UTF-8 file.':'UTF-8로 저장된 파일을 선택하세요.';
   }
 };
 $('reset').onclick=()=>{

@@ -130,6 +130,16 @@ if not a.site and 'site-factory/content/blog/fix-csv-empty-rows.json' in changed
     for n in changed
 ):
     selected=['toolbox-hub']
+# These format fixes are for the existing public hub routes only.
+file_parsing_release={
+    'docs/CURRENT-STATE.md','site-factory/scripts/targets.py',
+}
+if not a.site and changed and any(n.startswith('site-factory/sites/vtt-cleaner/public/') for n in changed) and all(
+    n in file_parsing_release or n.startswith(('site-factory/sites/vtt-cleaner/public/',
+                                               'site-factory/sites/jsonl-validator/public/'))
+    for n in changed
+):
+    selected=['toolbox-hub']
 approved=[]
 for slug in selected:
     try:
