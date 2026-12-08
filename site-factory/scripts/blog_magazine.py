@@ -1,4 +1,3 @@
-import re
 """WordPress-style bilingual editorial magazine on the existing ABREDA static hub.
 
 No WordPress, external CMS credentials, fabricated authors, AI-generated traffic
@@ -6,6 +5,7 @@ claims or automatic publishing of unreviewed source copy. Published photos are
 curated per article with verified Unsplash licensing and explicit photo credits.
 """
 from __future__ import annotations
+import re
 import json
 from html import escape
 from pathlib import Path
