@@ -6,28 +6,24 @@
   "ko": {
     "title": "CSV 빈 행 제거하는 법: 엑셀 파일 정리 전 확인할 것",
     "description": "CSV 데이터에 빈 줄이 반복될 때 빈 행 기준을 정하고 원본 데이터를 보존하면서 정리하는 방법을 소개합니다.",
-    "problem": "CSV 파일에 빈 행이 섞이면 다른 프로그램으로 데이터를 옮길 때 불필요한 항목이 생길 수 있습니다. 하지만 일부 열만 비어 있는 정상 행도 있으니 무엇을 빈 행으로 볼지 먼저 정해야 합니다.",
+    "problem": "재고 수량이 비어 있어도 품명이 남아 있으면 나중에 확인할 기록입니다. CSV를 납품 양식으로 옮기기 전에 모든 필드가 비어 있는 행과 수량만 빠진 품목을 구분하세요.",
     "steps": [
       [
-        "원본 CSV에서 빈 행의 의미부터 확인하기",
-        "엑셀이나 텍스트 편집기로 CSV를 열고 값이 모두 없는 행과 일부 필드만 비어 있는 행을 구분하세요. 일부 값이 비어 있는 행을 무조건 삭제하면 중요한 기록이 사라질 수 있습니다."
+        "엑셀에 다시 저장하기 전에 사본부터 만들기",
+        "원본 CSV는 보관하고 복사본을 메모장이나 도구에서 열어 보세요. 숫자처럼 보이는 품번의 앞자리 0을 보존해야 한다면 스프레드시트에서 가져올 때 해당 열을 텍스트로 지정합니다."
       ],
       [
-        "데이터를 새 파일로 복사해 작업하기",
-        "원본 파일을 별도로 보관하고 사본에서 정리하세요. CSV를 엑셀로 열었다가 다시 저장하면 날짜와 긴 숫자의 형식이 바뀔 수 있으니 주의해야 합니다."
+        "빈 행 제거기에서 예제 실행하기",
+        "아래 예제 CSV를 파일 선택으로 불러온 뒤 처리를 누르세요. 쉼표만 있는 행과 공백만 있는 행이 제거됩니다. 큰따옴표로 감싼 \"Washer, zinc\"는 쉼표가 있어도 한 필드로 남습니다."
       ],
       [
-        "정리 후 행과 열 구성을 비교하기",
-        "빈 행을 제거했다면 첫 행의 열 제목과 각 열의 순서가 그대로인지 확인하세요. 중요한 항목이 빠지지 않았는지 원본과 비교하고 실제 사용할 시스템에서 테스트하세요."
-      ],
-      [
-        "빈 행과 값이 없는 셀 구별하기",
-        "예시 CSV에 name,qty 머리글과 Kim,2 행, 쉼표만 있는 행, Lee, 행이 있다면 쉼표만 있는 행이 제거 후보입니다. Lee, 행에는 이름이 있으므로 수량이 비어 있어도 유지할지 확인하세요."
+        "수량이 비어 있는 품목이 남았는지 확인하기",
+        "결과에서 Bolt, 행을 찾아 빈 수량 필드가 유지됐는지 확인하세요. 헤더, 열 순서, 남아야 할 품목을 비교한 뒤 결과 파일을 내려받으세요."
       ]
     ],
     "alternative": "엑셀에서 필요한 범위를 선택해 불필요한 빈 행을 직접 삭제할 수도 있습니다. 다만 필터와 선택 범위가 다른 실제 데이터를 포함하지 않는지 확인하세요.",
     "toolIntro": "아브레다 CSV 빈 행 제거기는 파일의 빈 행을 정리해 새 CSV로 저장하도록 돕습니다. 원본 파일과 정리된 결과를 비교해 사용하세요.",
-    "limits": "파일 안의 숫자나 날짜가 텍스트로 저장된 경우 프로그램에서 해석 방식이 달라질 수 있습니다. 열 일부가 비어 있는 정상 기록을 잘못 삭제하지 않도록 확인하세요.",
+    "limits": "이 도구는 모든 필드를 공백 제거한 뒤 비어 있으면 행을 삭제합니다. 공백만 있는 레코드 자체에 의미가 있다면 사본에서 선택적으로 정리하세요. 출력은 쉼표로 구분한 CSV입니다.",
     "faq": [
       [
         "값이 한 칸이라도 비어 있으면 행을 삭제해야 하나요?",
@@ -42,28 +38,24 @@
   "en": {
     "title": "How to Remove Empty Rows from CSV Files Without Losing Records",
     "description": "Distinguish truly empty CSV rows from incomplete records, preserve a copy and check the cleaned output.",
-    "problem": "Blank lines in a CSV can be inconvenient for importing data. However, a row with one empty field may still contain important information and should not automatically be treated as an empty record.",
+    "problem": "A warehouse CSV might have blank spacer rows alongside products whose quantity is pending. Keep the pending records so they can be reconciled after import.",
     "steps": [
       [
-        "Check what an empty row means in your dataset",
-        "Inspect the source CSV with a spreadsheet or text editor. Distinguish entirely empty records from rows with missing but meaningful fields."
+        "Keep a copy of the source export",
+        "Open a copy in a text editor if you need to inspect the raw separators. If you import it into a spreadsheet, set SKU columns to text where leading zeros must survive."
       ],
       [
-        "Edit a copy, not the original file",
-        "Keep a backup before cleaning. Opening a CSV in spreadsheet software can also change how dates and large numbers are displayed or saved."
+        "Check a quoted field and a missing count",
+        "Load the fixture and process it. A comma-only row and a whitespace-only row are removed. The comma in \"Washer, zinc\" stays inside the quoted product name."
       ],
       [
-        "Verify the header and rows after cleanup",
-        "Compare column names, order and critical values against the original. Test the exported file in the system where it will actually be used."
-      ],
-      [
-        "Distinguish an empty row from an empty field",
-        "In a sample CSV headed name,qty, compare Kim,2, a line containing only a comma, and Lee, with a missing quantity. The comma-only row is a removal candidate; Lee still contains a name."
+        "Download and check the receiving system",
+        "Confirm that Bolt still appears with a blank quantity and that the header and column order match. Import the cleaned copy into the receiving system before replacing a working file."
       ]
     ],
     "alternative": "You can filter and remove truly blank rows in a spreadsheet editor. Check the selected range carefully to avoid deleting legitimate records.",
     "toolIntro": "ABREDA CSV Empty Row Remover helps remove empty records and save a cleaned CSV copy. Inspect the result against the original data.",
-    "limits": "CSV programs may interpret text, dates and numbers differently. Incomplete but valid records must not be removed without checking your data rules.",
+    "limits": "The remover treats a row as empty when every field is empty after trimming whitespace. If whitespace-only records are meaningful to your system, remove rows selectively in a copy. Output uses comma-separated CSV.",
     "faq": [
       [
         "Should I remove a row if one field is empty?",
@@ -75,5 +67,26 @@
       ]
     ]
   },
-  "updated": "2026-11-25"
+  "updated": "2026-12-08",
+  "sources": [
+    {
+      "name": "IETF RFC 4180 (2005) — Common Format and MIME Type for CSV Files",
+      "url": "https://www.rfc-editor.org/rfc/rfc4180"
+    }
+  ],
+  "verification": {
+    "fixture": "/tools/csv-empty-row-remover/quality-example.csv",
+    "expected": {
+      "ko": "빈 행 2개가 제거됩니다. 헤더, \"Washer, zinc\",2 및 Bolt,는 남습니다.",
+      "en": "Two empty rows are removed. The header, \"Washer, zinc\",2 and Bolt, remain."
+    },
+    "failure": {
+      "ko": "예제에서 Washer, zinc의 닫는 큰따옴표를 지우면 인용 필드 오류가 표시됩니다.",
+      "en": "Delete the closing quote from the Washer, zinc field to reproduce an unclosed quoted field error."
+    },
+    "scope": {
+      "ko": "쉼표가 포함된 필드, 공백만 있는 행, 일부 필드가 비어 있는 행을 구분하는 예제입니다.",
+      "en": "This fixture covers commas inside quotes, whitespace-only rows and records with a missing field."
+    }
+  }
 }

@@ -11,6 +11,7 @@ class Assets(HTMLParser):
   a=dict(items)
   if t in ('script','img') and a.get('src'):self.assets.append(a['src'])
   if t=='link' and a.get('rel') in ('stylesheet','icon') and a.get('href'):self.assets.append(a['href'])
+  if t=='a' and 'download' in a and a.get('href'):self.assets.append(a['href'])
 class DomainIntegration(unittest.TestCase):
  def test_mounted_pages_keep_asset_tree_and_language_destinations(self):
   with tempfile.TemporaryDirectory() as tmp:
