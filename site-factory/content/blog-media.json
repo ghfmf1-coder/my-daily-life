@@ -658,20 +658,7 @@
       }
     },
     "convert-unix-timestamps-utc-local": {
-      "category": "knowledge",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1662920390970-512b5279ad27?auto=format&fit=crop&w=1400&q=78",
-        "source": "https://unsplash.com/photos/person-wearing-black-leather-strap-watch-reading-book-LsaNmO-KrsA",
-        "credit": "Unsplash",
-        "alt": {
-          "ko": "시계를 찬 사람이 책을 읽는 모습",
-          "en": "Person wearing a wristwatch while reading a book"
-        },
-        "caption": {
-          "ko": "글의 주제와 관련된 실제 자료 사진입니다. 아브레다 웹앱 화면은 아닙니다.",
-          "en": "Real topic-related stock photograph, not an ABREDA app screenshot."
-        }
-      }
+      "category": "knowledge"
     },
     "guide-url-component-codec": {
       "category": "knowledge",

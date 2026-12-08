@@ -108,6 +108,27 @@ if not a.site and changed and all(n.startswith(('site-factory/sites/url-componen
     '.github/workflows/abreda-blog-validation.yml'
 } for n in changed):
     selected=['toolbox-hub']
+# These changes affect migrated ABREDA routes, its articles and public policy.
+# Keep the automatic release on the hub that serves those routes.
+abreda_followup_tools={
+    'csv-column-extractor','csv-empty-row-remover','jsonl-validator',
+    'minecraft-skin-editor','srt-sdh-cleaner','unix-time-converter','vtt-cleaner',
+}
+abreda_followup_paths={
+    'docs/CURRENT-STATE.md','site-factory/scripts/targets.py',
+    'site-factory/scripts/blog_magazine.py','site-factory/content/blog-media.json',
+    'site-factory/content/blog/fix-csv-empty-rows.json',
+    'site-factory/sites/toolbox-hub/public/privacy.html',
+    'site-factory/sites/toolbox-hub/public/en/privacy.html',
+}
+if not a.site and 'site-factory/content/blog/fix-csv-empty-rows.json' in changed and all(
+    n in abreda_followup_paths or any(
+        n.startswith(f'site-factory/sites/{slug}/public/') or n == f'site-factory/sites/{slug}/blog.json'
+        for slug in abreda_followup_tools
+    )
+    for n in changed
+):
+    selected=['toolbox-hub']
 approved=[]
 for slug in selected:
     try:

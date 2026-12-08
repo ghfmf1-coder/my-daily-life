@@ -10,16 +10,16 @@
     "problem": "로그와 API의 숫자형 시간값은 초인지 밀리초인지 명세를 확인해야 한다. 숫자 자릿수만 보고 단위를 확정하면 오래된 기록에서 오류가 생길 수 있다.",
     "steps": [
       [
-        "타임스탬프 단위 명세부터 확인하기",
-        "로그 제공 시스템의 시간 필드 설명에서 단위를 확인하고 해당 이벤트의 원본 숫자를 보관하세요. 자릿수는 힌트일 뿐 확정 기준이 아닙니다."
+        "로그 원본에서 시간 단위 확인하기",
+        "같은 숫자 1000을 초로 읽으면 UTC 1970-01-01T00:16:40.000Z, 밀리초로 읽으면 UTC 1970-01-01T00:00:01.000Z입니다. 서버 명세의 필드 단위를 먼저 확인하고 숫자와 단위를 함께 기록하세요."
       ],
       [
-        "유닉스 기준 시각을 직접 변환하기",
-        "입력에 0을 넣고 초 단위로 변환하면 UTC는 1970-01-01T00:00:00.000Z로 표시된다. 기기 현지 시간은 시간대에 따라 달라진다."
+        "한국 시각과 UTC를 한 번에 확인하기",
+        "타임스탬프 0을 초로 선택하고 변환하세요. UTC가 1970-01-01T00:00:00.000Z이고 기기 시간대가 서울이면 현지 시각은 같은 날 오전 9시입니다. 결과에 표시된 기기 시간대가 Asia/Seoul인지 확인하세요."
       ],
       [
-        "기기 시간대와 UTC의 차이 검토하기",
-        "변환된 UTC 값과 기기의 현지 시각을 각각 확인하세요. 다른 시스템의 기록과 대조할 때는 타임스탬프 단위와 시간대 설정을 함께 기록합니다."
+        "장애 보고에 사용할 시각 복사하기",
+        "결과 복사로 두 줄을 복사한 뒤 UTC 줄과 원본 로그 값을 보고에 같이 남겨 두세요. 타임스탬프 입력을 바꾸면 결과가 지워지므로 새 값을 변환하고 다시 복사하세요."
       ]
     ],
     "alternative": "JavaScript Date나 운영체제의 날짜 변환 기능으로 확인할 수 있다. 서버 기록과 비교할 때 원본 숫자와 단위, UTC 값을 함께 보관한다.",
@@ -38,16 +38,16 @@
     "problem": "A numeric timestamp in a log or API needs a documented unit: seconds or milliseconds. Digit length alone is not a reliable way to determine the unit.",
     "steps": [
       [
-        "Identify seconds or milliseconds",
-        "Read the field definition in the system that generated the timestamp and preserve its original numeric value. Digit count is only a clue, not a definitive unit."
+        "Identify the timestamp unit in the export",
+        "Convert 1000 twice to see the failure mode. Seconds yields 1970-01-01T00:16:40.000Z, while milliseconds yields 1970-01-01T00:00:01.000Z. Use the field definition from the API or export."
       ],
       [
-        "Convert the Unix epoch as a reference",
-        "Enter 0 with seconds selected and convert. UTC displays 1970-01-01T00:00:00.000Z; the local display depends on your device time zone."
+        "Keep the UTC result when teams cross time zones",
+        "Enter 0 seconds. UTC gives 1970-01-01T00:00:00.000Z. In America/New_York, the same instant was 7:00 PM on December 31, 1969. Check the zone displayed with the device-local result before comparing dates."
       ],
       [
-        "Check the browser time zone against UTC",
-        "Compare the UTC output with the device-local time. When reconciling logs from different systems, record both the source unit and the relevant time zone."
+        "Copy the result into a ticket",
+        "Use Copy result and include the source timestamp and unit in the ticket alongside the UTC value. Editing the input clears the previous result. Convert again before copying."
       ]
     ],
     "alternative": "Use JavaScript Date or an operating-system date utility to cross-check. Preserve the original numeric timestamp, unit and UTC value when reconciling logs.",
@@ -60,20 +60,26 @@
       ]
     ]
   },
-  "media": {
-    "image": {
-      "url": "https://images.unsplash.com/photo-1621600411688-4be93cd68504?auto=format&fit=crop&w=1400&q=78",
-      "source": "https://unsplash.com/photos/Da0pdCekeUs",
-      "alt": {
-        "ko": "컴퓨터 화면에서 디지털 파일을 확인하는 작업 환경 자료 사진",
-        "en": "Illustrative photograph of a computer workspace used for digital tasks"
-      },
-      "caption": {
-        "ko": "도구 화면이 아닌 작업 환경 자료 사진입니다.",
-        "en": "Illustrative workspace image, not a screenshot of the tool."
-      }
+  "updated": "2026-12-08",
+  "sources": [
+    {
+      "name": "Ecma International TC39 — ECMAScript Date time values and range",
+      "url": "https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-time-values-and-time-range"
+    }
+  ],
+  "verification": {
+    "fixture": "/tools/unix-time-converter/quality-example.txt",
+    "expected": {
+      "ko": "1000 밀리초 → 1970-01-01T00:00:01.000Z. -1초 → 1969-12-31T23:59:59.000Z.",
+      "en": "1000 milliseconds gives 1970-01-01T00:00:01.000Z. Minus one second gives 1969-12-31T23:59:59.000Z."
     },
-    "category": "knowledge"
-  },
-  "updated": "2026-11-25"
+    "failure": {
+      "ko": "1.5초나 8640000000000001밀리초는 오류가 표시되고 기존 결과는 지워집니다.",
+      "en": "1.5 seconds or 8640000000000001 milliseconds gives a validation error and clears the old result."
+    },
+    "scope": {
+      "ko": "정수 타임스탬프의 변환과 오류 표시를 확인하는 예제입니다. 현지 시각은 결과에 표시된 기기 시간대로 해석하세요.",
+      "en": "These inputs exercise integer conversion and validation. Interpret the local display using the device zone shown in the result."
+    }
+  }
 }

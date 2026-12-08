@@ -1,0 +1,5 @@
+0 | seconds
+1000 | milliseconds
+-1 | seconds
+1.5 | seconds (invalid)
+8640000000000001 | milliseconds (out of range)
