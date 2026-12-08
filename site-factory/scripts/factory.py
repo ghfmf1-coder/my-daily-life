@@ -714,7 +714,7 @@ def prepare(slug: str, out: Path) -> tuple[dict, str]:
         patch_hub(out)
         from seo_quality import improve_hub
         improve_hub(out)
-        # Ownership verification only: no advertising script or ad units.
+        # Ownership verification and owner-authorized homepage review snippet; no ad units.
         from quality_reform import apply_verification
         apply_verification(out)
         from canonical_redirects import native_aliases, write_hub_alias
