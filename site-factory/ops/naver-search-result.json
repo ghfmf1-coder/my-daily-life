@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T11:33:45.578610+00:00",
+  "checkedAt": "2026-12-09T12:02:51.069310+00:00",
   "limitations": [
     "IndexNow is not Search Advisor console registration or sitemap submission.",
     "No indexing guarantee.",
@@ -135,5 +135,5 @@
       "url": "https://watch-inspection-lab.abreda.com/"
     }
   ],
-  "sourceCommit": "d3760de7681f600de3c301f02cd1e406bbba8e31"
+  "sourceCommit": "f9e5f5008363fd1ebdc5c1745d6c43c8cdf327ab"
 }
