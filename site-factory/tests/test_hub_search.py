@@ -38,3 +38,12 @@ class HubSearch(unittest.TestCase):
                 report = (root / lang / 'tools/detail-image-review/index.html').read_text()
                 self.assertIn('20,000', report)
                 self.assertIn('/'+lang+'tools/image-compress-lab/', report)
+                for source, destination in [
+                    ('csv-column-extractor', 'csv-file-splitter'),
+                    ('csv-empty-row-remover', 'csv-file-splitter'),
+                    ('image-compress-lab', 'detail-image-review'),
+                    ('pdf-page-workshop', 'pdf-compressor'),
+                ]:
+                    content = (root / lang / 'tools' / source / 'index.html').read_text()
+                    self.assertIn('/'+lang+'tools/'+destination+'/', content)
+                    self.assertIn('https://abreda.com/'+lang+'tools/'+destination+'/', urls)

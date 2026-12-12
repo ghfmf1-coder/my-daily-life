@@ -165,11 +165,15 @@ def integrate(out,config):
                                 'url':row[language+'_url'],'operatingSystem':'Any'}
                         payload=json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')
                         text=text.replace('</head>','<script type="application/ld+json">'+payload+'</script></head>',1)
-                (target/'index.html').write_text(add_context(text, slug, language))
+                (target/'index.html').write_text(text)
     # Update catalogues, blog tool links, JSON-LD and published navigation together.
     for path in out.rglob('*'):
         if path.is_file() and path.suffix in ('.html','.xml','.json'):
             content=path.read_text();updated=rewrite_links(content)
+            # Native tools are already in the hub before migrated routes are mounted.
+            match = re.fullmatch(r'(en/)?tools/([^/]+)/index[.]html', path.relative_to(out).as_posix())
+            if match:
+                updated = add_context(updated, match[2], 'en' if match[1] else 'ko')
             if content!=updated:path.write_text(updated)
     sitemap=out/'sitemap.xml';xml=sitemap.read_text()
     urls=[row[lang+'_url'] for row in ROUTES for lang in ('ko','en')]
