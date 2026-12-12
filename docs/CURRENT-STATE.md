@@ -1,3 +1,9 @@
+# 2026-12-12 15:05 KST 검색 유입 도구 후속 확인
+
+- [운영 점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938588908)에서 사이트 115개와 브라우저 10건 통과. GA4 디버그 요청 수신 확인은 개별 도구 전체의 완료 이벤트를 보증하지 않음.
+- 검색 설명 수정 대상 22개에서 성공 신호 누락을 확인해 기존 동의 기반 수집기에 연결. 입력 데이터는 이벤트에 넣지 않음. 입력 변경 시 이전 결과와 다운로드를 비우며 독서 시간 계산기에도 동일한 초기화 적용. Chromium 빌드 검사에서 한영 46개 화면의 성공, 변경, 초기화 및 이벤트 검증. 정기 모바일 검사에도 추가.
+- [색인 현황](https://search.google.com/search-console/index?resource_id=sc-domain%3Aabreda.com)은 Google의 후속 처리 대상. 기존 요청을 중복 제출하지 않음.
+
 # 2026-12-12 운영 후속 검사
 - [허브 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938199729) 성공. [운영 전체 검사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938233030) 562개 실패·깨진 링크·이미지 오류 없음. 14:52 KST [점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938232938) 115개 사이트 모두 통과. 한영 상품 이미지 도구의 이전 pages.dev 주소에서 운영 주소로 HTTP 301 확인 후 Google 우선 크롤링 요청 2건 접수. 색인 완료는 별도 확인.
 - JSONL 한국어 화면에서 영어 성공 문자열을 찾던 통계 검사 오류를 수정. 운영 HTML로 정상·오류 입력을 구분하고 동의 후 이벤트 대기열 확인. 실제 GA4 응답은 다음 브라우저 점검 결과를 기준으로 판단.

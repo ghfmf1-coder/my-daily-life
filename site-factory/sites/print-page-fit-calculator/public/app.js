@@ -13,6 +13,7 @@ function compute(v){
 if(typeof module!=='undefined')module.exports={compute};
 if(typeof document!=='undefined'){
  const ko=document.documentElement.lang==='ko',f=document.getElementById('toolForm'),out=document.getElementById('out'),s=document.getElementById('status'),fmt=x=>new Intl.NumberFormat(ko?'ko-KR':'en-US',{maximumFractionDigits:3}).format(x);
- f.addEventListener('submit',e=>{e.preventDefault();out.textContent='';s.textContent='';try{const r=compute(Object.fromEntries(new FormData(f)));out.textContent=[r.fits?(ko?'100% 크기로 배치 가능':'Fits at 100%'):(ko?'축소 필요':'Reduction required'),(ko?'권장 배율: ':'Scale: ')+fmt(r.scale)+'%',(ko?'사용 가능 영역: ':'Available area: ')+fmt(r.w)+' × '+fmt(r.h),(ko?'배율 적용 크기: ':'Scaled size: ')+fmt(r.ow)+' × '+fmt(r.oh)].join('\n');s.textContent=ko?'입력한 여백 기준입니다. 시험 인쇄를 확인하세요.':'Calculated using your margins. Verify with a test print.';}catch{s.textContent=ko?'용지와 여백 및 입력 숫자를 확인하세요.':'Check dimensions, paper and margins.';}});
- f.addEventListener('reset',()=>{out.textContent='';s.textContent=''});
+ f.addEventListener('submit',e=>{e.preventDefault();out.textContent='';s.textContent='';try{const r=compute(Object.fromEntries(new FormData(f)));out.textContent=[r.fits?(ko?'100% 크기로 배치 가능':'Fits at 100%'):(ko?'축소 필요':'Reduction required'),(ko?'권장 배율: ':'Scale: ')+fmt(r.scale)+'%',(ko?'사용 가능 영역: ':'Available area: ')+fmt(r.w)+' × '+fmt(r.h),(ko?'배율 적용 크기: ':'Scaled size: ')+fmt(r.ow)+' × '+fmt(r.oh)].join('\n');s.textContent=ko?'입력한 여백 기준입니다. 시험 인쇄를 확인하세요.':'Calculated using your margins. Verify with a test print.';document.dispatchEvent(new Event('toolbox:complete'));}catch{s.textContent=ko?'용지와 여백 및 입력 숫자를 확인하세요.':'Check dimensions, paper and margins.';}});
+ f.addEventListener('input',()=>{out.textContent='';s.textContent=''});
+f.addEventListener('reset',()=>{out.textContent='';s.textContent=''});
 }

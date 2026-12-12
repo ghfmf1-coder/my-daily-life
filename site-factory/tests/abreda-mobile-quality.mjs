@@ -12,6 +12,60 @@ const xml=await sitemap.text(),urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].ma
 assert.ok(urls.length>0);assert.equal(new Set(urls).size,urls.length);
 assert.ok(urls.every(u=>new URL(u).origin===origin));
 const browser=await ({chromium,webkit}[engine]).launch();
+// These forms dispatch a local completion signal. QA never sends analytics.
+const completionTools = new Set([
+  "aspect-ratio-calculator",
+  "business-mileage-log-generator",
+  "concrete-volume-calculator",
+  "date-column-format-converter",
+  "download-storage-calculator",
+  "expense-receipt-category-ledger",
+  "fabric-length-calculator",
+  "gravel-volume-calculator",
+  "invoice-tax-breakdown-calculator",
+  "meeting-cost-calculator",
+  "moving-truck-volume",
+  "paint-coverage-calculator",
+  "payday-schedule-calendar",
+  "print-page-fit-calculator",
+  "print-resolution-calculator",
+  "recipe-serving-calculator",
+  "screen-pixel-density",
+  "soil-volume-calculator",
+  "tax-filing-document-checklist",
+  "tax-settlement-balance-calculator",
+  "wallpaper-roll-calculator",
+  "water-tank-volume"
+]);
+async function verifyCompletion(page) {
+  const check = await page.evaluate(async () => {
+    const form = document.querySelector('#calc,#toolForm');
+    const output = document.querySelector('#result,#out');
+    let events = 0;
+    document.addEventListener('toolbox:complete', () => events++);
+    const fields = {first:'2026-12-07', records:'2026-12-07\tSupplies\tStore\t12\t2',
+      from:'2', to:'4', items:'Flour,2,g', order:'YMD', dates:'2026-12-07'};
+    for (const el of form.elements) {
+      if (el.name === 'need0') el.checked = true;
+      if (el.name === 'trips') el.value = el.placeholder;
+      else if (Object.hasOwn(fields,el.name)) el.value = fields[el.name];
+      else if (el.type === 'number' && !el.value) el.value = '10';
+    }
+    form.requestSubmit();
+    await Promise.resolve();
+    const success = events === 1 && !!output.textContent;
+    const control = form.querySelector('[required]') || form.querySelector('input');
+    if (control.type === 'checkbox') control.checked = false;
+    else control.value = '';
+    control.dispatchEvent(new Event('input', {bubbles:true}));
+    const cleared = !output.textContent && !document.querySelector('#download:enabled');
+    if (control.required) form.requestSubmit();
+    form.reset();
+    await Promise.resolve();
+    return {success, cleared, events, reset:!output.textContent};
+  });
+  assert.deepEqual(check,{success:true,cleared:true,events:1,reset:true});
+}
 const results=[];let cursor=0,screenshots=0;
 async function worker(){
  const context=await browser.newContext({viewport:{width,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true,serviceWorkers:'block'});
@@ -52,14 +106,17 @@ async function worker(){
      if(data.unnamed.length)row.warnings.push('potentially unnamed controls: accessible names require manual review');
      const u=new URL(url),slug=u.pathname.split('/').filter(Boolean).at(-1);
      if(/\/tools\/[^/]+\/$/.test(u.pathname)){
-       if(slug==='url-component-codec'){
+       if(completionTools.has(slug)){
+         await verifyCompletion(page);row.functional='pass';
+       }else if(slug==='url-component-codec'){
          await page.locator('#qualityExample').click();await page.locator('#encodeAction').click();
          assert.equal(await page.locator('#result').textContent(),'%ED%95%9C%EA%B8%80%20a%2Bb%26c');await page.locator('#useResult').click();await page.locator('#decodeAction').click();assert.equal(await page.locator('#result').textContent(),'한글 a+b&c');
          await page.locator('#src').fill('%ZZ');await page.locator('#decodeAction').click();assert.ok(await page.locator('#copy').isDisabled());row.functional='pass';
        }else if(slug==='business-days-calculator'){
          await page.locator('#qualityExample').click();await page.locator('#toolForm button[type=submit]').click();assert.match(await page.locator('#out').innerText(),/(영업일|Business days): 4/);row.functional='pass';
        }else if(slug==='reading-time-calculator'){
-         await page.locator('#qualityExample').click();await page.locator('#calc button').first().click();assert.match(await page.locator('#result').innerText(),/2(?:시간| h) 30(?:분| min)/);row.functional='pass';
+         await page.locator('#qualityExample').click();await page.locator('#calc button').first().click();assert.match(await page.locator('#result').innerText(),/2(?:시간| h) 30(?:분| min)/);
+         await page.locator('#calc [name=b]').fill('');assert.equal(await page.locator('#result').innerText(),'');row.functional='pass';
        }else row.functional='not exercised: requires tool-specific fixture';
      }
    }catch(e){row.errors.push(String(e).slice(0,500));if(!row.functional)row.functional='not completed'}

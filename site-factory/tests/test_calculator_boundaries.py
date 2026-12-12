@@ -15,14 +15,20 @@ class WholeCountTests(unittest.TestCase):
     def test_round_integer_counts_without_hiding_fractional_material(self):
         runner = """
 const [source, cases] = JSON.parse(process.argv[1]);
-let submit;
+let submit, edits, completions=0;
 const result = {};
-const form = {addEventListener(type, listener) { if (type === 'submit') submit = listener; }};
-global.document = {getElementById(id) { return id === 'calc' ? form : result; }};
+const form = {addEventListener(type, listener) { if (type === 'submit') submit = listener; if(type==='input') edits=listener; }};
+global.document = {dispatchEvent(e){require('node:assert/strict').equal(e.type,'toolbox:complete');completions++},getElementById(id) { return id === 'calc' ? form : result; }};
 require('node:vm').runInThisContext(source);
 for (const [inputs, count] of cases) {
+  const before=completions;
   submit({preventDefault() {}, target: {querySelectorAll: () => inputs.map(valueAsNumber => ({valueAsNumber}))}});
   require('node:assert/strict').equal(Number(result.textContent.split(':').at(-1).trim()), count);
+  if(edits){
+    require('node:assert/strict').equal(completions,before+1);
+    edits();
+    require('node:assert/strict').equal(result.textContent,'');
+  }
 }
 """
         for slug, cases in CASES.items():

@@ -15,6 +15,7 @@ return {text:[(ko?'과세 공급가액: ':'Taxable subtotal: ')+m(net),(ko?'세�
 if(typeof module!=='undefined')module.exports={compute};
 if(typeof document!=='undefined'){
 const ko=document.documentElement.lang==='ko',form=document.getElementById('toolForm'),out=document.getElementById('out'),status=document.getElementById('status');
-form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en').text;status.textContent=ko?'처리 완료. 입력 기준과 대조하세요.':'Calculated. Verify against your source records.'}catch(e){status.textContent=(ko?'처리 실패: ':'Unable to process: ')+e.message}});
+form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en').text;status.textContent=ko?'처리 완료. 입력 기준과 대조하세요.':'Calculated. Verify against your source records.';document.dispatchEvent(new Event('toolbox:complete'));}catch(e){status.textContent=(ko?'처리 실패: ':'Unable to process: ')+e.message}});
+form.addEventListener('input',()=>{out.textContent='';status.textContent=''});
 form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
 }
