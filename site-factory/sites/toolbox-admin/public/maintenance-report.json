@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T15:23:47+00:00",
+  "checkedAt": "2026-12-12T05:52:03+00:00",
   "status": "fail",
   "summary": {
     "sites": 115,
-    "sitePassed": 93,
+    "sitePassed": 115,
     "siteWarnings": 0,
-    "siteFailed": 22,
+    "siteFailed": 0,
     "browserPassed": 9,
-    "browserFailed": 0,
+    "browserFailed": 1,
     "sourceTestsPassed": true,
-    "issues": 22
+    "issues": 1
   },
   "sites": [
     {
@@ -23,7 +23,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 462ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 106ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -63,7 +63,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 238ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -133,7 +133,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_appliance-energy-calculator_app.js",
@@ -148,7 +148,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_appliance-energy-calculator_app.js",
@@ -174,7 +174,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 378ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -214,7 +214,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 263ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 111ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -300,12 +300,12 @@
       "name": "이미지 가로세로 비율 계산기",
       "url": "https://abreda.com/tools/aspect-ratio-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 223ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 133ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -314,8 +314,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다."
+          "status": "pass",
+          "detail": "원본 이미지의 가로·세로 픽셀과 변경할 가로 너비를 입력하면 원래 비율을 유지하는 새 높이를 계산합니다. 사진 자르기나 여백 추가가 필요한 경우도 확인하세요."
         },
         {
           "check": "html_lang_ko",
@@ -345,7 +345,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 208ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 253ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -415,7 +415,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -425,7 +425,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -434,9 +434,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다."
-      ]
+      "failures": []
     },
     {
       "slug": "base64-text-codec",
@@ -448,7 +446,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 211ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -488,7 +486,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 157ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -558,7 +556,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_base64-text-codec_app.js",
@@ -573,7 +571,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_base64-text-codec_app.js",
@@ -599,7 +597,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 197ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -639,7 +637,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 150ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -709,7 +707,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -719,7 +717,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -740,7 +738,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 311ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -780,7 +778,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 165ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -850,7 +848,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -860,7 +858,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -881,7 +879,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 211ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -921,7 +919,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 167ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -991,7 +989,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_bulk-file-renamer_zipstore.js",
@@ -1011,7 +1009,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_bulk-file-renamer_zipstore.js",
@@ -1047,7 +1045,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 380ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1087,7 +1085,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 218ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1157,7 +1155,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_business-days-calculator_app.js",
@@ -1172,7 +1170,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_business-days-calculator_app.js",
@@ -1193,12 +1191,12 @@
       "name": "업무용 차량 주행기록 CSV 작성기",
       "url": "https://abreda.com/tools/business-mileage-log-generator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 131ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 91ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1207,8 +1205,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "차량 한 대의 날짜별 주행거리와 운행 목적을 기록하고 CSV로 정리합니다."
+          "status": "pass",
+          "detail": "날짜와 출발·도착 계기판, 운행 목적 등을 붙여넣어 단일 차량의 주행거리를 정리하고 CSV로 내려받으세요. 세법상 업무용 인정 여부는 별도로 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -1238,7 +1236,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 198ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1308,7 +1306,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_business-mileage-log-generator_app.js",
@@ -1323,7 +1321,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_business-mileage-log-generator_app.js",
@@ -1337,9 +1335,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 차량 한 대의 날짜별 주행거리와 운행 목적을 기록하고 CSV로 정리합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "camera-lens-check",
@@ -1351,7 +1347,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 501ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 310ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1391,7 +1387,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 365ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1482,7 +1478,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 329ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1522,7 +1518,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 212ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1613,7 +1609,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 207ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1653,7 +1649,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 186ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1723,7 +1719,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_color-contrast-audit_app.js",
@@ -1738,7 +1734,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_color-contrast-audit_app.js",
@@ -1769,7 +1765,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 431ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 140ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1809,7 +1805,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 288ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 118ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -1900,7 +1896,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 180ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 57ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -1940,7 +1936,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2010,7 +2006,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2020,7 +2016,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2036,12 +2032,12 @@
       "name": "콘크리트 부피 계산기",
       "url": "https://abreda.com/tools/concrete-volume-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2050,8 +2046,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다."
+          "status": "pass",
+          "detail": "직사각형 타설 구역의 길이와 너비는 미터, 두께는 센티미터로 입력해 콘크리트 부피를 세제곱미터로 계산하세요. 구조 안전성이나 배합은 판단하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -2081,7 +2077,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 147ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2151,7 +2147,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2161,7 +2157,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2170,9 +2166,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다."
-      ]
+      "failures": []
     },
     {
       "slug": "crossword-puzzle-maker",
@@ -2184,7 +2178,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 172ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2224,7 +2218,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 136ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2294,7 +2288,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2304,7 +2298,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -2325,7 +2319,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 475ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 327ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2365,7 +2359,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 278ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 100ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2456,7 +2450,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 409ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 294ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2496,7 +2490,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 276ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2587,7 +2581,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2627,7 +2621,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 237ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2697,7 +2691,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_csv-file-splitter_app.js",
@@ -2712,7 +2706,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_csv-file-splitter_app.js",
@@ -2738,7 +2732,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 343ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 74ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2778,7 +2772,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 275ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 68ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -2899,7 +2893,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 164ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -2939,7 +2933,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 127ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3009,7 +3003,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_csv-to-xlsx-text-converter_app.js",
@@ -3024,7 +3018,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_csv-to-xlsx-text-converter_app.js",
@@ -3050,7 +3044,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 170ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3090,7 +3084,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3160,7 +3154,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_cut-plan-optimizer_app.js",
@@ -3175,7 +3169,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_cut-plan-optimizer_app.js",
@@ -3201,12 +3195,12 @@
       "name": "날짜 형식 일괄 변환기",
       "url": "https://abreda.com/tools/date-column-format-converter/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 109ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3215,8 +3209,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "엑셀에서 복사한 날짜 열의 연·월·일 순서를 지정해 일괄 변환합니다."
+          "status": "pass",
+          "detail": "엑셀에서 복사한 날짜 열의 연·월·일 순서를 지정해 여러 날짜를 한꺼번에 변환하세요. 빈 행을 유지하고 존재하지 않는 날짜를 검출하며, 결과를 복사할 수 있습니다."
         },
         {
           "check": "html_lang_ko",
@@ -3246,7 +3240,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 202ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3316,7 +3310,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_date-column-format-converter_app.js",
@@ -3331,7 +3325,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_date-column-format-converter_app.js",
@@ -3345,9 +3339,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 엑셀에서 복사한 날짜 열의 연·월·일 순서를 지정해 일괄 변환합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "deployment-check",
@@ -3359,7 +3351,7 @@
         {
           "check": "page_internal",
           "status": "pass",
-          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 75ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3430,7 +3422,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 217ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3470,7 +3462,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3540,7 +3532,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_dimensional-weight-calculator_app.js",
@@ -3555,7 +3547,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_dimensional-weight-calculator_app.js",
@@ -3581,7 +3573,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 311ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3621,7 +3613,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 198ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3691,7 +3683,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_discount-coupon-calculator_app.js",
@@ -3706,7 +3698,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_discount-coupon-calculator_app.js",
@@ -3732,7 +3724,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 159ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3772,7 +3764,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 205ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3842,7 +3834,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_document-scan-studio_app.js",
@@ -3857,7 +3849,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_document-scan-studio_app.js",
@@ -3883,12 +3875,12 @@
       "name": "영상 저장 공간 계산기",
       "url": "https://abreda.com/tools/download-storage-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 165ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -3897,8 +3889,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "같은 해상도의 영상이라도 비트레이트와 재생시간에 따라 파일 용량이 달라진다."
+          "status": "pass",
+          "detail": "영상의 평균 비트레이트와 재생시간을 입력해 저장에 필요한 용량을 계산하세요. 가변 비트레이트 영상은 실제 평균 비트레이트를 확인해야 파일 크기를 검산할 수 있습니다."
         },
         {
           "check": "html_lang_ko",
@@ -3928,7 +3920,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -3998,7 +3990,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4008,7 +4000,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4017,9 +4009,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 같은 해상도의 영상이라도 비트레이트와 재생시간에 따라 파일 용량이 달라진다."
-      ]
+      "failures": []
     },
     {
       "slug": "electricity-cost-comparison",
@@ -4031,7 +4021,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 165ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4071,7 +4061,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 128ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4141,7 +4131,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4151,7 +4141,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4167,12 +4157,12 @@
       "name": "사업 지출 증빙 분류 합계 도구",
       "url": "https://abreda.com/tools/expense-receipt-category-ledger/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 152ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4181,8 +4171,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "영수증의 날짜·분류·거래처·지출액을 붙여넣어 분류별 지출을 정리합니다."
+          "status": "pass",
+          "detail": "날짜, 분류, 거래처, 지출액과 환불액을 붙여넣어 분류별 순지출을 확인하세요. 입력한 금액의 합계를 정리하며 세무 공제 여부나 증빙 적격성은 판정하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -4212,7 +4202,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 196ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4282,7 +4272,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_expense-receipt-category-ledger_app.js",
@@ -4297,7 +4287,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_expense-receipt-category-ledger_app.js",
@@ -4311,21 +4301,19 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 영수증의 날짜·분류·거래처·지출액을 붙여넣어 분류별 지출을 정리합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "fabric-length-calculator",
       "name": "원단 필요 길이 계산기",
       "url": "https://abreda.com/tools/fabric-length-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4334,8 +4322,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다."
+          "status": "pass",
+          "detail": "한 장에 필요한 원단 길이와 장수, 추가 여유 길이를 입력해 총 필요 원단 길이를 미터로 계산하세요. 원단 폭과 무늬를 고려한 실제 재단 배치는 별도로 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -4365,7 +4353,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4435,7 +4423,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4445,7 +4433,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -4454,9 +4442,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다."
-      ]
+      "failures": []
     },
     {
       "slug": "file-transfer-time-calculator",
@@ -4468,7 +4454,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 236ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4508,7 +4494,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4578,7 +4564,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_file-transfer-time-calculator_app.js",
@@ -4593,7 +4579,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_file-transfer-time-calculator_app.js",
@@ -4619,7 +4605,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 167ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4659,7 +4645,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4729,7 +4715,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_fuel-cost-calculator_app.js",
@@ -4744,7 +4730,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_fuel-cost-calculator_app.js",
@@ -4770,7 +4756,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 358ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 164ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4810,7 +4796,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 306ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 82ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -4901,7 +4887,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 201ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -4941,7 +4927,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 157ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5011,7 +4997,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5021,7 +5007,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5037,12 +5023,12 @@
       "name": "자갈 필요 부피 계산기",
       "url": "https://abreda.com/tools/gravel-volume-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 220ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5051,8 +5037,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다."
+          "status": "pass",
+          "detail": "시공 면적과 자갈을 깔 깊이를 입력해 필요한 자갈 부피를 세제곱미터로 계산하세요. 자갈의 무게와 다짐 전후 부피는 재료 특성 및 판매 기준을 별도로 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -5082,7 +5068,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 173ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5152,7 +5138,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5162,7 +5148,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5171,9 +5157,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다."
-      ]
+      "failures": []
     },
     {
       "slug": "group-order-summary",
@@ -5185,7 +5169,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 149ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 58ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5225,7 +5209,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 192ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5295,7 +5279,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_group-order-summary_app.js",
@@ -5310,7 +5294,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_group-order-summary_app.js",
@@ -5341,7 +5325,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5381,7 +5365,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5451,7 +5435,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5461,7 +5445,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -5482,7 +5466,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 129ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5522,7 +5506,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5592,7 +5576,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_handover-checklist_app.js",
@@ -5607,7 +5591,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_handover-checklist_app.js",
@@ -5638,7 +5622,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 186ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 155ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5678,7 +5662,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 165ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 153ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5748,7 +5732,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_image-compress-lab_zipstore.js",
@@ -5768,7 +5752,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_image-compress-lab_zipstore.js",
@@ -5804,7 +5788,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5844,7 +5828,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 107ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -5914,7 +5898,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_installment-payment-cost-calculator_app.js",
@@ -5929,7 +5913,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_installment-payment-cost-calculator_app.js",
@@ -5955,7 +5939,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -5995,7 +5979,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 101ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6065,7 +6049,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -6075,7 +6059,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -6091,12 +6075,12 @@
       "name": "부가세 포함·별도 공급가액 계산기",
       "url": "https://abreda.com/tools/invoice-tax-breakdown-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6105,8 +6089,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "확정 세율을 입력해 공급가액, 부가세와 합계 금액을 구분합니다."
+          "status": "pass",
+          "detail": "세금 포함 또는 별도 방식, 과세 금액과 비과세 금액, 확인된 세율을 입력해 공급가액·부가세·합계를 구분하세요. 면세 자격과 실제 신고 세액은 판단하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -6136,7 +6120,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 200ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6206,7 +6190,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_invoice-tax-breakdown-calculator_app.js",
@@ -6221,7 +6205,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_invoice-tax-breakdown-calculator_app.js",
@@ -6235,9 +6219,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 확정 세율을 입력해 공급가액, 부가세와 합계 금액을 구분합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "json-pretty-validator",
@@ -6249,7 +6231,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 138ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6289,7 +6271,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 176ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6359,7 +6341,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_json-pretty-validator_app.js",
@@ -6374,7 +6356,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_json-pretty-validator_app.js",
@@ -6400,7 +6382,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 383ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 186ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6440,7 +6422,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 290ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6531,7 +6513,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 356ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 334ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6571,7 +6553,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 249ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6662,7 +6644,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6702,7 +6684,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 209ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6772,7 +6754,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_label-sheet-maker_app.js",
@@ -6787,7 +6769,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_label-sheet-maker_app.js",
@@ -6818,7 +6800,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -6858,7 +6840,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 157ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -6928,7 +6910,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_line-sort-deduplicate_app.js",
@@ -6943,7 +6925,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_line-sort-deduplicate_app.js",
@@ -6969,7 +6951,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 206ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 88ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7009,7 +6991,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 224ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 59ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7120,7 +7102,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7160,7 +7142,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 182ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7230,7 +7212,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_markdown-preview-lite_app.js",
@@ -7245,7 +7227,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_markdown-preview-lite_app.js",
@@ -7271,7 +7253,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 166ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7311,7 +7293,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 213ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 56ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7381,7 +7363,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_meal-timeline_app.js",
@@ -7396,7 +7378,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_meal-timeline_app.js",
@@ -7422,12 +7404,12 @@
       "name": "회의 인건비 계산기",
       "url": "https://abreda.com/tools/meeting-cost-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 166ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7436,8 +7418,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다."
+          "status": "pass",
+          "detail": "참석 인원과 평균 시간당 인건비, 회의 시간을 입력해 회의에 투입된 인건비를 계산하세요. 복리후생비와 간접비가 제외된 경우 전체 사업 비용과는 다를 수 있습니다."
         },
         {
           "check": "html_lang_ko",
@@ -7467,7 +7449,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7537,7 +7519,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7547,7 +7529,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7556,9 +7538,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다."
-      ]
+      "failures": []
     },
     {
       "slug": "meeting-time-zone-planner",
@@ -7570,7 +7550,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7610,7 +7590,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 252ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7680,7 +7660,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_meeting-time-zone-planner_app.js",
@@ -7695,7 +7675,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_meeting-time-zone-planner_app.js",
@@ -7721,7 +7701,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 131ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7761,7 +7741,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 169ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7831,7 +7811,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7841,7 +7821,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7857,12 +7837,12 @@
       "name": "이삿짐 박스 총 부피 계산기",
       "url": "https://abreda.com/tools/moving-truck-volume/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 150ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -7871,8 +7851,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다."
+          "status": "pass",
+          "detail": "같은 크기의 이삿짐 박스 길이·너비·높이와 개수를 입력해 총 부피를 세제곱미터로 계산하세요. 차량의 적재중량이나 박스 사이 빈 공간은 포함하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -7902,7 +7882,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 156ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -7972,7 +7952,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7982,7 +7962,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -7991,9 +7971,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다."
-      ]
+      "failures": []
     },
     {
       "slug": "novel-planner",
@@ -8005,7 +7983,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 265ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 113ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8045,7 +8023,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 182ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8156,7 +8134,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8196,7 +8174,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8266,7 +8244,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -8276,7 +8254,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -8292,12 +8270,12 @@
       "name": "페인트 필요량 계산기",
       "url": "https://abreda.com/tools/paint-coverage-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 183ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8306,8 +8284,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다."
+          "status": "pass",
+          "detail": "칠할 면적과 제품의 리터당 도포 면적, 칠하는 횟수를 입력해 필요한 페인트 용량을 계산하세요. 벽면 상태와 제품별 실제 도포 조건은 별도로 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -8337,7 +8315,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 105ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8407,7 +8385,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -8417,7 +8395,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -8426,9 +8404,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다."
-      ]
+      "failures": []
     },
     {
       "slug": "passport-photo-file-checker",
@@ -8440,7 +8416,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 99ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8480,7 +8456,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 153ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8550,7 +8526,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_passport-photo-file-checker_app.js",
@@ -8565,7 +8541,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_passport-photo-file-checker_app.js",
@@ -8586,12 +8562,12 @@
       "name": "급여 지급일 일정 계산기",
       "url": "https://abreda.com/tools/payday-schedule-calendar/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 83ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8600,8 +8576,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "확인된 급여 지급일과 주기를 입력해 이후 지급 예정일을 정리합니다."
+          "status": "pass",
+          "detail": "확인된 첫 급여 지급일을 입력하고 매월 같은 날짜, 말일, 7일 또는 14일 주기를 선택해 이후 지급 일정을 확인하세요. 휴일 조정이나 실제 입금은 반영하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -8631,7 +8607,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8701,7 +8677,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_payday-schedule-calendar_app.js",
@@ -8716,7 +8692,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_payday-schedule-calendar_app.js",
@@ -8730,9 +8706,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 확인된 급여 지급일과 주기를 입력해 이후 지급 예정일을 정리합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "paystub-net-payment-reconciliation",
@@ -8744,7 +8718,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8784,7 +8758,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -8854,7 +8828,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_paystub-net-payment-reconciliation_app.js",
@@ -8869,7 +8843,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_paystub-net-payment-reconciliation_app.js",
@@ -8895,7 +8869,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 250ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -8935,7 +8909,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 153ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 38ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9005,7 +8979,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_pdf-compressor_app.js",
@@ -9020,7 +8994,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_pdf-compressor_app.js",
@@ -9046,7 +9020,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 175ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9086,7 +9060,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 298ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 174ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9156,7 +9130,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_pdf-page-workshop_app.js",
@@ -9171,7 +9145,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_pdf-page-workshop_app.js",
@@ -9197,12 +9171,12 @@
       "name": "용지 맞춤 인쇄 배율 계산기",
       "url": "https://abreda.com/tools/print-page-fit-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9211,8 +9185,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "원본 문서 크기와 용지 규격, 여백을 입력해 잘림 없는 인쇄 배율을 계산합니다."
+          "status": "pass",
+          "detail": "원본 크기와 A4·A3·Letter·Legal 용지, 방향 및 네 방향 여백을 입력해 원본 비율을 유지하는 인쇄 배율을 계산하세요. 프린터의 실제 인쇄 가능 영역은 별도로 확인하세요."
         },
         {
           "check": "html_lang_ko",
@@ -9242,7 +9216,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 183ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 202ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9312,7 +9286,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_print-page-fit-calculator_app.js",
@@ -9327,7 +9301,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_print-page-fit-calculator_app.js",
@@ -9341,21 +9315,19 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 원본 문서 크기와 용지 규격, 여백을 입력해 잘림 없는 인쇄 배율을 계산합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "print-resolution-calculator",
       "name": "사진 인쇄 크기 계산기",
       "url": "https://abreda.com/tools/print-resolution-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9364,8 +9336,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다."
+          "status": "pass",
+          "detail": "사진의 가로 픽셀 수와 인쇄 해상도인 PPI를 입력해 인쇄할 때의 가로 길이를 센티미터로 계산하세요. 원본의 선명도와 실제 인쇄 품질은 별도로 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -9395,7 +9367,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 118ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9465,7 +9437,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -9475,7 +9447,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -9484,9 +9456,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다."
-      ]
+      "failures": []
     },
     {
       "slug": "privacy-redactor",
@@ -9498,7 +9468,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 154ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 69ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9538,7 +9508,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 141ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9608,7 +9578,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_privacy-redactor_app.js",
@@ -9623,7 +9593,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_privacy-redactor_app.js",
@@ -9654,7 +9624,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 112ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9694,7 +9664,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9764,7 +9734,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_prorated-rent-calculator_app.js",
@@ -9779,7 +9749,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_prorated-rent-calculator_app.js",
@@ -9805,7 +9775,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9845,7 +9815,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 195ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -9915,7 +9885,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_pto-accrual-calculator_app.js",
@@ -9930,7 +9900,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_pto-accrual-calculator_app.js",
@@ -9956,7 +9926,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -9996,7 +9966,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 191ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10066,7 +10036,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_quote-document-maker_app.js",
@@ -10081,7 +10051,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_quote-document-maker_app.js",
@@ -10112,7 +10082,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 409ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10152,7 +10122,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10222,7 +10192,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10232,7 +10202,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10253,7 +10223,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 287ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10293,7 +10263,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 149ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10363,7 +10333,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10373,7 +10343,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10394,7 +10364,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 148ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10434,17 +10404,17 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 200ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
           "status": "pass",
-          "detail": "Book Reading Time Calculator | ABREDA"
+          "detail": "Book Reading Time Calculator by Pages and Reading Speed | ABREDA"
         },
         {
           "check": "meta_description_en",
           "status": "pass",
-          "detail": "Page count alone cannot account for reading speed or the difficulty of a particular book."
+          "detail": "Enter pages remaining and pages per hour to see how many hours and minutes you need to finish a book. Try the "
         },
         {
           "check": "html_lang_en",
@@ -10504,12 +10474,12 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_reading-time-calculator_app.js",
           "status": "pass",
-          "detail": "HTTP 200, 1338 bytes"
+          "detail": "HTTP 200, 1394 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10519,12 +10489,12 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_reading-time-calculator_app.js",
           "status": "pass",
-          "detail": "HTTP 200, 1338 bytes"
+          "detail": "HTTP 200, 1394 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10540,12 +10510,12 @@
       "name": "레시피 인분 계산기",
       "url": "https://abreda.com/tools/recipe-serving-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10554,8 +10524,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "원래 인분과 원하는 인분을 입력하고 여러 재료의 수량을 같은 비율로 변환합니다."
+          "status": "pass",
+          "detail": "원래 인분과 원하는 인분을 지정하고 재료명·수량·단위를 입력해 여러 재료의 양을 한꺼번에 변환하세요. 향신료나 조리 시간은 실제 조리 조건에 맞게 조절해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -10585,7 +10555,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 94ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10655,7 +10625,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_recipe-serving-calculator_app.js",
@@ -10670,7 +10640,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_recipe-serving-calculator_app.js",
@@ -10684,9 +10654,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 원래 인분과 원하는 인분을 입력하고 여러 재료의 수량을 같은 비율로 변환합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "recurring-payment-finder",
@@ -10698,7 +10666,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10738,7 +10706,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 171ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10808,7 +10776,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_recurring-payment-finder_app.js",
@@ -10823,7 +10791,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_recurring-payment-finder_app.js",
@@ -10854,7 +10822,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -10894,7 +10862,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 135ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -10964,7 +10932,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10974,7 +10942,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -10995,7 +10963,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 134ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11035,7 +11003,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 151ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11105,7 +11073,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_rental-deposit-rent-cost-comparison_app.js",
@@ -11120,7 +11088,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_rental-deposit-rent-cost-comparison_app.js",
@@ -11146,7 +11114,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11186,7 +11154,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 233ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11256,7 +11224,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_room-layout-planner_app.js",
@@ -11271,7 +11239,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_room-layout-planner_app.js",
@@ -11297,12 +11265,12 @@
       "name": "모니터 픽셀 밀도 계산기",
       "url": "https://abreda.com/tools/screen-pixel-density/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 172ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11311,8 +11279,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다."
+          "status": "pass",
+          "detail": "모니터의 가로·세로 해상도와 대각선 화면 크기를 인치로 입력해 픽셀 밀도인 PPI를 계산하세요. 운영체제 표시 배율을 바꾸어도 물리적 픽셀 밀도는 변하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -11342,7 +11310,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11412,7 +11380,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -11422,7 +11390,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -11431,9 +11399,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다."
-      ]
+      "failures": []
     },
     {
       "slug": "secure-password-maker",
@@ -11445,7 +11411,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 262ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11485,7 +11451,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 124ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11555,7 +11521,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_secure-password-maker_app.js",
@@ -11570,7 +11536,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_secure-password-maker_app.js",
@@ -11596,7 +11562,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 160ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11636,7 +11602,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 177ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11706,7 +11672,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_seller-profit-math_app.js",
@@ -11721,7 +11687,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_seller-profit-math_app.js",
@@ -11752,7 +11718,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 155ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11792,7 +11758,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -11862,7 +11828,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_sha256-file-checksum-verifier_app.js",
@@ -11877,7 +11843,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_sha256-file-checksum-verifier_app.js",
@@ -11903,7 +11869,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -11943,7 +11909,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12013,7 +11979,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_share-qr-card_app.js",
@@ -12028,7 +11994,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_share-qr-card_app.js",
@@ -12059,7 +12025,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 152ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12099,7 +12065,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 128ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12169,7 +12135,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_shift-calendar_app.js",
@@ -12184,7 +12150,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_shift-calendar_app.js",
@@ -12215,7 +12181,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 303ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 192ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12255,7 +12221,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 195ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 117ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12341,12 +12307,12 @@
       "name": "화분 흙 용량 계산기",
       "url": "https://abreda.com/tools/soil-volume-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 155ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12355,8 +12321,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다."
+          "status": "pass",
+          "detail": "직육면체 화분의 내부 길이와 너비, 흙을 채울 깊이를 입력해 필요한 흙 용량을 리터로 계산하세요. 아래로 좁아지거나 둥근 화분에는 이 공식이 정확하지 않습니다."
         },
         {
           "check": "html_lang_ko",
@@ -12386,7 +12352,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 135ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12456,7 +12422,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -12466,7 +12432,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -12475,9 +12441,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다."
-      ]
+      "failures": []
     },
     {
       "slug": "spreadsheet-keyed-row-compare",
@@ -12489,7 +12453,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 102ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12529,7 +12493,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 161ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12599,7 +12563,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_spreadsheet-keyed-row-compare_app.js",
@@ -12614,7 +12578,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_spreadsheet-keyed-row-compare_app.js",
@@ -12640,7 +12604,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 382ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 146ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12680,7 +12644,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 592ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 90ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12771,7 +12735,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 216ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 92ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12811,7 +12775,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 174ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 62ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -12902,7 +12866,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 175ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -12942,7 +12906,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 122ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13012,7 +12976,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_submission-auditor_app.js",
@@ -13027,7 +12991,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_submission-auditor_app.js",
@@ -13058,7 +13022,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 370ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 246ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13098,7 +13062,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 255ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 85ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13189,7 +13153,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 206ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13229,7 +13193,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 320ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 51ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13299,7 +13263,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -13309,7 +13273,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -13325,12 +13289,12 @@
       "name": "연말정산 서류 체크리스트",
       "url": "https://abreda.com/tools/tax-filing-document-checklist/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 117ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13339,8 +13303,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
+          "status": "pass",
+          "detail": "원천징수영수증, 간소화 자료, 부양가족·의료비·교육비 등의 준비 여부를 기록해 미확보 서류를 확인하세요. 공제 자격이나 실제 제출 요건은 공식 안내에서 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -13370,7 +13334,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 189ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13440,7 +13404,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_tax-filing-document-checklist_app.js",
@@ -13455,7 +13419,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_tax-filing-document-checklist_app.js",
@@ -13469,21 +13433,19 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "tax-settlement-balance-calculator",
       "name": "연말정산 차감징수세액 계산기",
       "url": "https://abreda.com/tools/tax-settlement-balance-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 166ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 54ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13492,8 +13454,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
+          "status": "pass",
+          "detail": "연말정산 영수증에 표시된 결정세액과 기납부세액, 해당하는 납부특례세액을 입력해 차감징수세액을 검산하세요. 총급여로 결정세액을 산출하는 도구는 아닙니다."
         },
         {
           "check": "html_lang_ko",
@@ -13523,7 +13485,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 163ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13593,7 +13555,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_tax-settlement-balance-calculator_app.js",
@@ -13608,7 +13570,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_tax-settlement-balance-calculator_app.js",
@@ -13622,9 +13584,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
-      ]
+      "failures": []
     },
     {
       "slug": "text-case-converter",
@@ -13636,7 +13596,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 181ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13676,7 +13636,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 132ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13746,7 +13706,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-case-converter_app.js",
@@ -13761,7 +13721,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-case-converter_app.js",
@@ -13787,7 +13747,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 124ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13827,7 +13787,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 115ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -13897,7 +13857,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-diff-checker_app.js",
@@ -13912,7 +13872,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-diff-checker_app.js",
@@ -13938,7 +13898,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 276ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -13978,7 +13938,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 144ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14048,7 +14008,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-to-columns-converter_app.js",
@@ -14063,7 +14023,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_text-to-columns-converter_app.js",
@@ -14089,7 +14049,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 304ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 52ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14129,7 +14089,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 190ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14199,7 +14159,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -14209,7 +14169,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -14230,7 +14190,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 275ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 50ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14270,7 +14230,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 121ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14340,7 +14300,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -14350,7 +14310,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -14387,7 +14347,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 145ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 55ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14427,7 +14387,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 150ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 53ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14497,7 +14457,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_app.js",
@@ -14512,7 +14472,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_app.js",
@@ -14558,7 +14518,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 281ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14598,7 +14558,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 136ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 41ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14668,7 +14628,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_unit-price-calculator_app.js",
@@ -14683,7 +14643,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_unit-price-calculator_app.js",
@@ -14709,7 +14669,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 139ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14749,7 +14709,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 119ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14819,7 +14779,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_unix-time-converter_app.js",
@@ -14834,7 +14794,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_unix-time-converter_app.js",
@@ -14860,7 +14820,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 237ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -14900,7 +14860,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 140ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 40ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -14970,7 +14930,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_url-component-codec_app.js",
@@ -14985,7 +14945,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_url-component-codec_app.js",
@@ -15011,7 +14971,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 329ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 166ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15051,7 +15011,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 221ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 103ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15142,7 +15102,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 415ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 197ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15182,7 +15142,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 215ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 87ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15273,7 +15233,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 394ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 236ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15313,7 +15273,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 235ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 114ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15399,12 +15359,12 @@
       "name": "벽지 롤 수량 계산기",
       "url": "https://abreda.com/tools/wallpaper-roll-calculator/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 169ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15413,8 +15373,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다."
+          "status": "pass",
+          "detail": "벽의 전체 너비와 높이, 벽지 롤의 너비와 길이를 입력해 필요한 롤 수량을 계산하세요. 무늬 반복 간격과 상하 재단 여유를 고려해 실제 시공 길이를 확인해야 합니다."
         },
         {
           "check": "html_lang_ko",
@@ -15444,7 +15404,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 39ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15514,7 +15474,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -15524,7 +15484,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -15533,9 +15493,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다."
-      ]
+      "failures": []
     },
     {
       "slug": "warranty-deadline-tracker",
@@ -15547,7 +15505,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 180ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 44ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15587,7 +15545,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 185ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15657,7 +15615,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_warranty-deadline-tracker_app.js",
@@ -15672,7 +15630,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_warranty-deadline-tracker_app.js",
@@ -15703,7 +15661,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 246ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 71ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15743,7 +15701,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 228ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 67ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15829,12 +15787,12 @@
       "name": "원통형 물탱크 용량 계산기",
       "url": "https://abreda.com/tools/water-tank-volume/",
       "type": "public",
-      "status": "fail",
+      "status": "pass",
       "checks": [
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 126ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 46ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -15843,8 +15801,8 @@
         },
         {
           "check": "meta_description_ko",
-          "status": "fail",
-          "detail": "물통의 최대 용량과 현재 물이 차 있는 용량은 다르다."
+          "status": "pass",
+          "detail": "수직 원통형 물탱크의 내부 지름과 현재 물 높이를 센티미터로 입력해 물의 용량을 리터로 계산하세요. 수평 탱크나 둥근 바닥의 탱크에는 다른 공식이 필요합니다."
         },
         {
           "check": "html_lang_ko",
@@ -15874,7 +15832,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 147ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -15944,7 +15902,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -15954,7 +15912,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -15963,9 +15921,7 @@
         }
       ],
       "warnings": [],
-      "failures": [
-        "meta_description_ko: 물통의 최대 용량과 현재 물이 차 있는 용량은 다르다."
-      ]
+      "failures": []
     },
     {
       "slug": "weekly-time-card-calculator",
@@ -15977,7 +15933,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 143ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 61ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -16017,7 +15973,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 142ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 48ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -16087,7 +16043,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_weekly-time-card-calculator_app.js",
@@ -16102,7 +16058,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_weekly-time-card-calculator_app.js",
@@ -16128,7 +16084,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 162ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -16168,7 +16124,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 190ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 43ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -16238,7 +16194,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_word-character-counter_app.js",
@@ -16253,7 +16209,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_word-character-counter_app.js",
@@ -16279,7 +16235,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 240ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 47ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -16319,7 +16275,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 166ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 49ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -16389,7 +16345,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -16399,7 +16355,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -16420,7 +16376,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 119ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 45ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -16460,7 +16416,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 136ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 42ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -16530,7 +16486,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_tools_worktime-analyzer_app.js",
@@ -16545,7 +16501,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_en_tools_worktime-analyzer_app.js",
@@ -16576,7 +16532,7 @@
         {
           "check": "page_ko",
           "status": "pass",
-          "detail": "HTTP 200, 267ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 60ms, text/html; charset=utf-8"
         },
         {
           "check": "title_ko",
@@ -16616,7 +16572,7 @@
         {
           "check": "page_en",
           "status": "pass",
-          "detail": "HTTP 200, 275ms, text/html; charset=utf-8"
+          "detail": "HTTP 200, 63ms, text/html; charset=utf-8"
         },
         {
           "check": "title_en",
@@ -16686,7 +16642,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -16696,7 +16652,7 @@
         {
           "check": "script_toolbox-ga4.js",
           "status": "pass",
-          "detail": "HTTP 200, 5627 bytes"
+          "detail": "HTTP 200, 6006 bytes"
         },
         {
           "check": "script_toolbox-public-traffic.js",
@@ -16715,7 +16671,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Local chapter and plot thread functions",
-      "elapsedMs": 511
+      "elapsedMs": 282
     },
     {
       "name": "English plot planner",
@@ -16723,7 +16679,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English chapter and character saved locally on mobile",
-      "elapsedMs": 526
+      "elapsedMs": 377
     },
     {
       "name": "Korean manuscript",
@@ -16731,7 +16687,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Korean word repetition detection",
-      "elapsedMs": 361
+      "elapsedMs": 296
     },
     {
       "name": "English manuscript",
@@ -16739,7 +16695,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English phrase search and repetition detection",
-      "elapsedMs": 461
+      "elapsedMs": 212
     },
     {
       "name": "Korean CSV merger",
@@ -16747,7 +16703,7 @@
       "device": "desktop",
       "status": "pass",
       "detail": "CSV header mapping and deduplication",
-      "elapsedMs": 451
+      "elapsedMs": 234
     },
     {
       "name": "English CSV merger",
@@ -16755,7 +16711,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "English CSV header mapping and deduplication",
-      "elapsedMs": 477
+      "elapsedMs": 227
     },
     {
       "name": "Admin authentication gate",
@@ -16763,7 +16719,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Cloudflare Access authentication gate visible",
-      "elapsedMs": 541
+      "elapsedMs": 187
     },
     {
       "name": "Toolbox hub search",
@@ -16771,7 +16727,7 @@
       "device": "mobile",
       "status": "pass",
       "detail": "Curated live site directory with working search",
-      "elapsedMs": 354
+      "elapsedMs": 194
     },
     {
       "name": "Technical deployment smoke",
@@ -16779,97 +16735,21 @@
       "device": "desktop",
       "status": "pass",
       "detail": "Deployment-check JavaScript functional",
-      "elapsedMs": 275
+      "elapsedMs": 210
+    },
+    {
+      "name": "GA4 sanitized query and successful tool completion",
+      "url": "https://abreda.com/tools/jsonl-validator/?tb_debug=1&utm_source=qa&token=QA_PRIVATE&q=QA_SEARCH#qa-anchor",
+      "device": "desktop",
+      "status": "fail",
+      "detail": "Tool success missing",
+      "elapsedMs": 198
     }
   ],
   "issues": [
     {
-      "scope": "aspect-ratio-calculator",
-      "details": "meta_description_ko: 사진을 강제로 정사각형으로 줄이면 얼굴과 물체가 찌그러질 수 있다."
-    },
-    {
-      "scope": "business-mileage-log-generator",
-      "details": "meta_description_ko: 차량 한 대의 날짜별 주행거리와 운행 목적을 기록하고 CSV로 정리합니다."
-    },
-    {
-      "scope": "concrete-volume-calculator",
-      "details": "meta_description_ko: 타설 구역의 면적만으로는 필요한 콘크리트 부피를 결정할 수 없다."
-    },
-    {
-      "scope": "date-column-format-converter",
-      "details": "meta_description_ko: 엑셀에서 복사한 날짜 열의 연·월·일 순서를 지정해 일괄 변환합니다."
-    },
-    {
-      "scope": "download-storage-calculator",
-      "details": "meta_description_ko: 같은 해상도의 영상이라도 비트레이트와 재생시간에 따라 파일 용량이 달라진다."
-    },
-    {
-      "scope": "expense-receipt-category-ledger",
-      "details": "meta_description_ko: 영수증의 날짜·분류·거래처·지출액을 붙여넣어 분류별 지출을 정리합니다."
-    },
-    {
-      "scope": "fabric-length-calculator",
-      "details": "meta_description_ko: 완성품 길이만으로 원단을 주문하면 시접과 재단 여유가 빠질 수 있다."
-    },
-    {
-      "scope": "gravel-volume-calculator",
-      "details": "meta_description_ko: 자갈은 부피 또는 무게로 판매되기 때문에 주문 단위를 먼저 구분해야 한다."
-    },
-    {
-      "scope": "invoice-tax-breakdown-calculator",
-      "details": "meta_description_ko: 확정 세율을 입력해 공급가액, 부가세와 합계 금액을 구분합니다."
-    },
-    {
-      "scope": "meeting-cost-calculator",
-      "details": "meta_description_ko: 회의 시간만 기록하면 여러 사람이 동시에 사용하는 근무시간의 비용을 놓친다."
-    },
-    {
-      "scope": "moving-truck-volume",
-      "details": "meta_description_ko: 박스 개수만으로는 운송 차량에서 차지할 부피를 비교할 수 없다."
-    },
-    {
-      "scope": "paint-coverage-calculator",
-      "details": "meta_description_ko: 페인트 통의 도포 면적과 실제 칠할 벽 면적을 혼동하면 구매량이 달라진다."
-    },
-    {
-      "scope": "payday-schedule-calendar",
-      "details": "meta_description_ko: 확인된 급여 지급일과 주기를 입력해 이후 지급 예정일을 정리합니다."
-    },
-    {
-      "scope": "print-page-fit-calculator",
-      "details": "meta_description_ko: 원본 문서 크기와 용지 규격, 여백을 입력해 잘림 없는 인쇄 배율을 계산합니다."
-    },
-    {
-      "scope": "print-resolution-calculator",
-      "details": "meta_description_ko: 사진 파일의 픽셀 수와 실제 종이에 인쇄하는 길이는 같은 개념이 아니다."
-    },
-    {
-      "scope": "recipe-serving-calculator",
-      "details": "meta_description_ko: 원래 인분과 원하는 인분을 입력하고 여러 재료의 수량을 같은 비율로 변환합니다."
-    },
-    {
-      "scope": "screen-pixel-density",
-      "details": "meta_description_ko: 같은 해상도라도 화면 크기가 다르면 물리적으로 배치된 픽셀의 밀도가 다르다."
-    },
-    {
-      "scope": "soil-volume-calculator",
-      "details": "meta_description_ko: 화분 외부 크기에는 벽 두께와 바닥 구조가 포함되어 흙 용량보다 클 수 있다."
-    },
-    {
-      "scope": "tax-filing-document-checklist",
-      "details": "meta_description_ko: 필요한 서류를 직접 선택하고 확보 여부를 기록해 미준비 항목을 정리합니다."
-    },
-    {
-      "scope": "tax-settlement-balance-calculator",
-      "details": "meta_description_ko: 확정된 결정세액과 기납부세액을 입력해 추가 납부 또는 환급 차액을 계산합니다."
-    },
-    {
-      "scope": "wallpaper-roll-calculator",
-      "details": "meta_description_ko: 벽지는 면적이 충분해도 한 장 길이가 부족하면 시공할 수 없다."
-    },
-    {
-      "scope": "water-tank-volume",
-      "details": "meta_description_ko: 물통의 최대 용량과 현재 물이 차 있는 용량은 다르다."
+      "scope": "browser:GA4 sanitized query and successful tool completion",
+      "details": "Tool success missing"
     }
   ],
   "scope": "Factory registry + Haruhankan; private manual-only records excluded",
