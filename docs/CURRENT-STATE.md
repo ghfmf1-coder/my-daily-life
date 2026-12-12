@@ -1,3 +1,7 @@
+# 2026-12-12 운영 후속 검사
+- [허브 배포](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938199729) 성공. [운영 전체 검사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938233030) 562개 실패·깨진 링크·이미지 오류 없음. 14:52 KST [점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938232938) 115개 사이트 모두 통과. 한영 상품 이미지 도구의 이전 pages.dev 주소에서 운영 주소로 HTTP 301 확인 후 Google 우선 크롤링 요청 2건 접수. 색인 완료는 별도 확인.
+- JSONL 한국어 화면에서 영어 성공 문자열을 찾던 통계 검사 오류를 수정. 운영 HTML로 정상·오류 입력을 구분하고 동의 후 이벤트 대기열 확인. 실제 GA4 응답은 다음 브라우저 점검 결과를 기준으로 판단.
+
 # 2026-12-12 아브레다 검색 및 통계 검증
 
 - 14:42 KST 기준 [PR 51](https://github.com/ghfmf1-coder/my-daily-life/pull/51)의 한국어 설명 22건만 최신 main에 대조 적용. [점검 원본](https://github.com/ghfmf1-coder/my-daily-life/commit/593a93f8c58ce21c96512dcbec20e24ba1610cd1). 영문 패스키·CSV 가이드와 독서 시간 계산기의 탐색 문구 및 상품 이미지 검사 안내와 관련 도구 링크 수정.

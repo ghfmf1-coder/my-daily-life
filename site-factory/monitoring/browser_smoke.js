@@ -117,7 +117,11 @@ function finalize(extraFailure){
   const consent=page.getByRole('button',{name:'허용',exact:true});if(await consent.isVisible())await consent.click();
   await page.locator('script[src*="googletagmanager.com/gtag/js"]').waitFor({state:'attached'});
   await page.locator('#source').fill('{"qa":true}');await page.locator('#run').click();
-  assert((await page.locator('#output').inputValue()).includes('valid'),'Tool success missing');
+  // The smoke URL is Korean. Match the full success summary so that an
+  // English error such as "Invalid JSON" cannot pass by substring.
+  assert((await page.locator('#output').inputValue()).trim()==='1행 모두 유효' &&
+         (await page.locator('#status').innerText()).trim()==='유효 1행, 오류 0행',
+         'Expected one valid JSONL row and no errors');
   const deadline=Date.now()+35000;
   while(Date.now()<deadline&&!['page_view','tool_complete'].every(event=>hits.some(h=>h.event===event&&h.status>=200&&h.status<300)))await page.waitForTimeout(500);
   assert(['page_view','tool_complete'].every(event=>hits.some(h=>h.event===event&&h.status>=200&&h.status<300)),'GA4 event responses missing: '+hits.map(h=>h.event+':'+h.status).join(','));
