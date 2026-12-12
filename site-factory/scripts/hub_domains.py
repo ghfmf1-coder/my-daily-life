@@ -84,6 +84,56 @@ def mount_html(text,row,language,config):
         text=text.replace('</body>','<script defer src="https://abreda.com/toolbox-public-traffic.js" data-toolbox-site="tb-'+row['slug']+'"></script></body>')
     return text.replace('</head>',tags+'</head>',1)
 
+def add_context(text, slug, language):
+    """Link to the relevant next task on the same language version."""
+    english = language == 'en'
+    prefix = '/en' if english else ''
+    links = {
+        'image-compress-lab': ('detail-image-review', '압축한 상품 이미지 규격 확인', 'Check product image dimensions after compression'),
+        'aspect-ratio-calculator': ('detail-image-review', '상품 사진 여러 장의 크기 검사', 'Check a batch of product photos'),
+        'csv-column-extractor': ('csv-file-splitter', '열 추출 후 CSV를 여러 파일로 나누기', 'Split the extracted CSV into smaller files'),
+        'csv-empty-row-remover': ('csv-file-splitter', '빈 행을 제거한 CSV 분할', 'Split your cleaned CSV'),
+        'pdf-page-workshop': ('pdf-compressor', '정리한 PDF 용량 줄이기', 'Compress the reordered PDF'),
+        'sha256-file-checksum-verifier': ('bulk-file-renamer', '검증한 파일 이름 일괄 변경', 'Batch rename the verified files'),
+        'word-character-counter': ('reading-time-calculator', '남은 책 분량으로 독서 시간 계산', 'Estimate reading time from pages remaining'),
+    }
+    if slug in links:
+        target, ko, en = links[slug]
+        path = f'{prefix}/tools/{target}/'
+        if path not in text and '</main>' in text:
+            text = text.replace('</main>', f'<p><a href="{path}">{en if english else ko}</a></p></main>', 1)
+    if slug == 'detail-image-review':
+        if english:
+            summary = 'Check product images for width below 800 px, height above 20,000 px or size above 5 MB. Export flagged filenames and measurements to CSV.'
+            guide = """<h2>How to read the image report</h2>
+            <p>Select images up to 20 MB each. Each row represents one warning. A tall, heavy image can appear twice. Files without warnings have no individual row.</p>
+            <p>For a width warning, check the original export before resizing. For a height warning, consider splitting the layout between sections. For a size warning, compare text sharpness after compression.</p>
+            <p>These thresholds belong to this checker. Compare them with your marketplace requirements. The checker cannot detect cropped text or verify image rights.</p>
+            <a href="/en/tools/image-compress-lab/">Compress an oversized image</a>"""
+        else:
+            summary = '상품 이미지의 너비 800px 미만, 높이 20,000px 초과, 용량 5MB 초과 항목을 찾아 파일명과 측정값을 CSV로 저장합니다.'
+            guide = """<h2>상품 이미지 검사표 읽는 법</h2>
+            <p>파일당 20MB 이하인 이미지를 선택하세요. 경고 한 건이 한 줄입니다. 세로가 길고 용량도 큰 파일은 두 줄로 나오며 경고가 없는 파일은 개별 행이 없습니다.</p>
+            <p>너비가 부족하면 원본의 내보내기 설정을 확인하세요. 세로가 긴 상세 페이지는 문단 사이에서 나누고, 용량이 큰 이미지는 압축 전후 작은 글자의 선명도를 비교하세요.</p>
+            <p>위 기준은 이 도구의 점검 기준입니다. 판매처별 등록 규정과 별도로 대조하세요. 잘린 글자나 저작권은 확인할 수 없습니다.</p>
+            <a href="/tools/image-compress-lab/">용량이 큰 사진 압축하기</a>"""
+        text = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{summary}">', text)
+        text = re.sub(r'(<h1>.*?</h1>\s*<p>).*?</p>', lambda m: m[1]+summary+'</p>', text, count=1)
+        text = re.sub(r'(<section class="toolbox-real-guide"[^>]*>).*?</section>', lambda m: m[1]+guide+'</section>', text, count=1, flags=re.S)
+        text = text.replace('이미지 파일을 선택하고 너비·높이·비율·크기 항목을 검사하세요.', '사진을 선택하고 검사·제작 실행을 누른 뒤 경고가 나온 파일명을 확인하세요.')
+        if english:
+            text = text.replace('Check image dimensions, ratio and file size before publishing a product detail page.', 'Review a batch of product photos before uploading a listing.')
+            text = text.replace('Choose product listing images and review per-image width, height and file size information.', 'Select the files, run the check and compare flagged filenames with the original exports.')
+            text = text.replace('aria-label="이용 안내"', 'aria-label="Image report guide"')
+            for ko, en in [("'검사 결과 '+rows.length+'건'", "'Results: '+rows.length"),
+                           ('기본 검사 완료','Check complete'),('탐지 항목 0개','No flags'),
+                           ('별도의 상세 검증이 필요할 수 있습니다.','Check the listing requirements separately.'),
+                           ('파일을 선택하세요','Choose an image'),('20MB 이하 파일 필요','Each file must be 20 MB or smaller'),
+                           ('처리 실패: ','Could not process image: '),('너비 점검','Width'),('세로 길이 점검','Height'),('용량 점검','File size'),
+                           ("'항목','검사 결과','상세'", "'Check','File','Measurement'")]:
+                text = text.replace(ko, en)
+    return text
+
 def integrate(out,config):
     from factory import PageParser, prepare
     from bilingual_en import generate_work
@@ -115,7 +165,7 @@ def integrate(out,config):
                                 'url':row[language+'_url'],'operatingSystem':'Any'}
                         payload=json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')
                         text=text.replace('</head>','<script type="application/ld+json">'+payload+'</script></head>',1)
-                (target/'index.html').write_text(text)
+                (target/'index.html').write_text(add_context(text, slug, language))
     # Update catalogues, blog tool links, JSON-LD and published navigation together.
     for path in out.rglob('*'):
         if path.is_file() and path.suffix in ('.html','.xml','.json'):

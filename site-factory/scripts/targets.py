@@ -140,6 +140,17 @@ if not a.site and changed and any(n.startswith('site-factory/sites/vtt-cleaner/p
     for n in changed
 ):
     selected=['toolbox-hub']
+# Aggregated site changes only. A standalone site or a shared factory edit
+# must still go through normal target selection.
+hub_files = {'docs/CURRENT-STATE.md', 'site-factory/scripts/targets.py',
+             'site-factory/scripts/hub_domains.py', 'site-factory/scripts/ga4-consent.js',
+             'site-factory/tests/test_ga4_consent.js', 'site-factory/tests/test_hub_search.py'}
+if not a.site and 'site-factory/scripts/hub_domains.py' in changed and all(
+    n in hub_files or n.startswith('site-factory/content/blog/') or
+    (n.startswith('site-factory/sites/') and hub_rollout_path(n))
+    for n in changed
+):
+    selected=['toolbox-hub']
 approved=[]
 for slug in selected:
     try:

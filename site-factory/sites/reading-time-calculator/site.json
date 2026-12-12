@@ -9,7 +9,7 @@
     "en"
   ],
   "deploy_mode": "hub_only",
-  "title_en": "Book Reading Time Calculator",
+  "title_en": "Book Reading Time Calculator by Pages and Reading Speed",
   "blog_required": true,
   "ga4_measurement_id": "G-YHSK49NC2E",
   "ga4_collection_enabled": true

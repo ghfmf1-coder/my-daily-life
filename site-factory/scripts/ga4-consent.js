@@ -31,10 +31,16 @@
   window.gtag('event','page_view',{send_to:id,page_location:safeLocation,page_referrer:referrer,page_title:title,...(debug?{debug_mode:true}:{})});
   const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(script);
  }
- function save(value){choice=value;try{localStorage.setItem(key,value)}catch{};panel.hidden=true;
+ function save(value){try{localStorage.setItem(key,value)}catch{};applyChoice(value)}
+ function applyChoice(value){choice=value;panel.hidden=value==='granted'||value==='denied';
   if(value==='granted')start();else{window['ga-disable-'+id]=true;if(window.gtag)window.gtag('consent','update',{analytics_storage:'denied'})}
  }
- const panel=document.createElement('aside');panel.setAttribute('aria-label',text.settings);panel.style.cssText='position:fixed;bottom:48px;left:12px;right:12px;max-width:580px;z-index:10000;background:#fff;color:#17243b;border:1px solid #ccd6e5;border-radius:12px;padding:14px;box-shadow:0 4px 22px #17243b22;font:14px/1.6 system-ui';
+ // Keep other open tools in sync when consent changes in this origin.
+ window.addEventListener('storage',event=>{
+  if(event.storageArea!==localStorage||(event.key!==key&&event.key!==null))return;
+  applyChoice(event.newValue);
+ });
+ const panel=document.createElement('aside');panel.setAttribute('aria-label',text.settings);panel.style.cssText='position:fixed;bottom:48px;left:12px;right:12px;box-sizing:border-box;max-width:580px;max-height:calc(100% - 60px);overflow:auto;z-index:10000;background:#fff;color:#17243b;border:1px solid #ccd6e5;border-radius:12px;padding:14px;box-shadow:0 4px 22px #17243b22;font:14px/1.6 system-ui';
  const p=document.createElement('p');p.textContent=text.ask;p.style.margin='0 0 8px';panel.append(p);
  const privacy=document.createElement('a');privacy.href='https://abreda.com/'+(english?'en/':'')+'privacy';privacy.textContent=english?'Privacy policy':'개인정보처리방침';privacy.style.marginRight='12px';panel.append(privacy);
  for(const [value,label] of [['granted',text.yes],['denied',text.no]]){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='padding:7px 12px;margin:4px;border:1px solid #bcc9db;border-radius:6px;background:#f4f7fc;color:#17243b;font:inherit';b.onclick=()=>save(value);panel.append(b)}

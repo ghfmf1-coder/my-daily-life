@@ -1,3 +1,9 @@
+# 2026-12-12 아브레다 검색 및 통계 검증
+
+- 14:42 KST 기준 [PR 51](https://github.com/ghfmf1-coder/my-daily-life/pull/51)의 한국어 설명 22건만 최신 main에 대조 적용. [점검 원본](https://github.com/ghfmf1-coder/my-daily-life/commit/593a93f8c58ce21c96512dcbec20e24ba1610cd1). 영문 패스키·CSV 가이드와 독서 시간 계산기의 탐색 문구 및 상품 이미지 검사 안내와 관련 도구 링크 수정.
+- [Search Console](https://search.google.com/search-console/index?resource_id=sc-domain%3Aabreda.com) 12월 7일 기준 색인 229, 발견 후 대기 69, 크롤링 후 제외 15, Google 대표 URL 불일치 2. Cloudflare 이메일 보호 경로 차단 유지. 12월 11일 사이트맵 처리 성공과 개별 색인 여부는 다름.
+- 배포 전 생성본 562개 URL의 대표 주소·색인 허용·동의 기반 GA4 로더 및 측정 ID 확인. 별도 탭의 선택 변경 동기화와 독서 계산 완료 이벤트 추가. 브라우저 통계 거부·자동화 제외 유지. 검색 순위 및 색인 변경과 GA4 실제 수집량은 이후 원천 보고서에서 확인해야 함.
+
 # 2026-12-08 아브레다 사용성·편집 후속 개선
 
 - 기존 [운영 모바일 검사](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48063210833)의 Chromium 320px 경고 12건과 WebKit 390px 경고 4건에서 지목된 컨트롤을 수정했습니다. 한·영 CSV·JSONL·자막 도구의 파일 선택 영역을 확대했고 Minecraft 색상 입력과 유닉스 결과창 접근성을 보완했습니다.

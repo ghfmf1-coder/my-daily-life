@@ -71,9 +71,9 @@
     ]
   },
   "en": {
-    "title": "Why Excel Removes Leading Zeros from CSV Files—and How to Prevent It",
-    "description": "Learn why Excel converts product codes and long identifiers, and how to import them as text using Microsoft guidance.",
-    "problem": "A CSV file does not carry Excel-specific cell formatting instructions. Automatic type detection can turn an identifier into a number, removing leading zeros or displaying a large value in scientific notation.",
+    "title": "How to Keep Leading Zeros When Importing a CSV into Excel",
+    "description": "Keep codes like 000123 intact in Excel. Import the CSV with From Text/CSV, set the ID column to Text in Power Query and check the result before saving.",
+    "problem": "Check the original CSV in a text editor first. If it says 000123 but Excel shows 123, import the original again and set the column type before Excel converts it. A number format alone cannot tell you how many zeros were lost.",
     "steps": [
       [
         "Inspect a copy of the CSV before opening it in Excel",
@@ -110,7 +110,7 @@
       ]
     ]
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "verification": {
     "fixture": "/tools/csv-to-xlsx-text-converter/quality-example.csv",
     "expected": {
