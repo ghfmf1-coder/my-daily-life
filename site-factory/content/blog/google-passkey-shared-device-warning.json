@@ -48,10 +48,10 @@
     "steps": [
       [
         "Remove a passkey accidentally created on a shared device",
-        "From a trusted personal device, open the Google Account passkey list and remove the shared-device credential. Review active sessions and security activity; do not assume removing an account from a device revokes every credential."
+        "On a trusted device, open your Google Account and choose Security & sign-in. In Passkeys and security keys, match the credential to the shared computer before selecting Remove. Keep a working way to sign in on your own device."
       ],
       [
-        "Check ownership and screen-lock controls first",
+        "Check who can unlock the computer",
         "Google advises using passkeys only on devices you personally own and control. Verify that the phone or computer has a functioning screen lock before setup."
       ],
       [
@@ -59,8 +59,8 @@
         "Open Google's Security and sign-in settings and find Passkeys. Follow the device's authentication prompts; support depends on the operating system, browser and security hardware."
       ],
       [
-        "Know how to revoke a passkey after losing a device",
-        "If a device is lost or a passkey was created on a shared computer, open the Google Account passkey settings from another trusted device and remove the affected passkey. Review security notifications as well."
+        "Check for other sessions and saved credentials",
+        "Review Manage all devices in your account security settings. End any remaining sessions on the shared computer. If a removed passkey still appears at sign-in, check whether your password manager has a separate saved copy."
       ]
     ],
     "alternative": "If passkeys are not available on a device, use one of the account's supported sign-in and recovery methods. Check recovery options before changing your setup.",
