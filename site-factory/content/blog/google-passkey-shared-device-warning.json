@@ -42,10 +42,14 @@
     ]
   },
   "en": {
-    "title": "Why You Should Avoid Creating Google Passkeys on Shared Devices",
-    "description": "Create account passkeys on personally controlled devices and know how to remove them after device loss.",
-    "problem": "Passkeys can reduce repeated password entry by relying on device authentication. But creating one on a computer that someone else can unlock may expose access to the account even after you sign out.",
+    "title": "How to Remove a Google Passkey from a Shared Computer",
+    "description": "Saved a Google passkey on a shared PC? Find the device in your Google Account, remove its passkey and check what signing out leaves behind.",
+    "problem": "Signing out ends a session. A saved passkey can still let someone who can unlock that computer sign in again. Use a device you control to review the passkeys on your Google Account.",
     "steps": [
+      [
+        "Remove a passkey accidentally created on a shared device",
+        "From a trusted personal device, open the Google Account passkey list and remove the shared-device credential. Review active sessions and security activity; do not assume removing an account from a device revokes every credential."
+      ],
       [
         "Check ownership and screen-lock controls first",
         "Google advises using passkeys only on devices you personally own and control. Verify that the phone or computer has a functioning screen lock before setup."
@@ -57,10 +61,6 @@
       [
         "Know how to revoke a passkey after losing a device",
         "If a device is lost or a passkey was created on a shared computer, open the Google Account passkey settings from another trusted device and remove the affected passkey. Review security notifications as well."
-      ],
-      [
-        "Remove a passkey accidentally created on a shared device",
-        "From a trusted personal device, open the Google Account passkey list and remove the shared-device credential. Review active sessions and security activity; do not assume removing an account from a device revokes every credential."
       ]
     ],
     "alternative": "If passkeys are not available on a device, use one of the account's supported sign-in and recovery methods. Check recovery options before changing your setup.",
@@ -89,5 +89,5 @@
     },
     "category": "privacy"
   },
-  "updated": "2026-11-25"
+  "updated": "2026-12-12"
 }

@@ -20,3 +20,13 @@ const blocked=setup({choice:'denied'});blocked.listeners['toolbox:complete']();a
 assert.equal(debug.ctx.dataLayer[0][0],'set');assert.equal(debug.ctx.dataLayer[0][1].send_page_view,false);assert.equal(debug.ctx.dataLayer[0][1].search_term,'[redacted]');
 
 assert.equal(normal.ctx.history.state.preserve,true);assert(!normal.ctx.localStorage.getItem('normalizedURL').includes('q='));assert(normal.ctx.localStorage.getItem('normalizedURL').includes('#PRIVATE'));assert(normal.ctx.localStorage.getItem('normalizedURL').includes('utm_source=x'));
+
+const shared=setup();
+const change=newValue=>shared.listeners.storage({storageArea:shared.ctx.localStorage,key:'toolbox-ga4-consent-v1',newValue});
+change('granted');change('granted');
+assert.equal(shared.scripts.length,1);
+assert.equal(shared.ctx.dataLayer.filter(v=>v[1]==='page_view').length,1);
+change('denied');shared.listeners['toolbox:complete']();
+assert.equal(shared.ctx['ga-disable-G-TESTONLY01'],true);
+assert.equal(shared.ctx.dataLayer.filter(v=>v[1]==='tool_complete').length,0);
+change(null);assert.equal(shared.elements[0].hidden,false);
