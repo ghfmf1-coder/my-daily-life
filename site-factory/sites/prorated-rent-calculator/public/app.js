@@ -22,7 +22,8 @@ function compute(v,lang='en'){
 if(typeof module!=='undefined')module.exports={compute};
 if(typeof document!=='undefined'){
  const lang=document.documentElement.lang==='ko'?'ko':'en',ko=lang==='ko',form=document.getElementById('toolForm'),out=document.getElementById('out'),status=document.getElementById('status');
- form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),lang).map(([k,v])=>k+': '+v).join('\n');status.textContent=ko?'계산했습니다. 계약서 기준과 대조하세요.':'Calculated. Compare with your lease.'}catch{status.textContent=ko?'금액, 날짜, 같은 달의 기간 및 계산 기준을 확인하세요.':'Check the amount, dates, same-month range and proration basis.'}});
- form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
+ form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),lang).map(([k,v])=>k+': '+v).join('\n');status.textContent=ko?'계산했습니다. 계약서 기준과 대조하세요.':'Calculated. Compare with your lease.';document.dispatchEvent(new Event('toolbox:complete'));}catch{status.textContent=ko?'금액, 날짜, 같은 달의 기간 및 계산 기준을 확인하세요.':'Check the amount, dates, same-month range and proration basis.'}});
+ form.addEventListener('input',()=>{out.textContent='';status.textContent=''});
+form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
  document.getElementById('copy').addEventListener('click',async()=>{try{if(!out.textContent)throw Error();await navigator.clipboard.writeText(out.textContent);status.textContent=ko?'복사했습니다.':'Copied.'}catch{status.textContent=ko?'계산 결과를 선택해 직접 복사하세요.':'Select and copy the result manually.'}});
 }

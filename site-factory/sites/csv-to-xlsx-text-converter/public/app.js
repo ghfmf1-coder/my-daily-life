@@ -32,10 +32,11 @@ if(typeof module!=='undefined')module.exports={parseCsv,build};
 if(typeof document!=='undefined'){
 const ko=document.documentElement.lang==='ko',f=document.getElementById('toolForm'),out=document.getElementById('out'),s=document.getElementById('status'),dl=document.getElementById('download');let result=null,seq=0;
 function clear(){seq++;result=null;dl.disabled=true;out.textContent='';s.textContent='';}
+f.addEventListener('input',clear);
 f.addEventListener('reset',clear);
 f.addEventListener('submit',async e=>{e.preventDefault();clear();const run=seq;try{const file=document.getElementById('file').files[0],pasted=document.getElementById('csv').value;if(file&&pasted.trim())throw Error(ko?'파일과 붙여넣기 중 하나만 사용하세요.':'Choose a file or paste text, not both.');if(file&&file.size>4000000)throw Error('maximum file 4 MB');
-const data=file?new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()):pasted;if(run!==seq)return;result=build(data);out.textContent=(ko?'행: ':'Rows: ')+result.rows+' / '+(ko?'셀: ':'Cells: ')+result.cells;dl.disabled=false;s.textContent=ko?'XLSX 생성 완료. 모든 셀은 텍스트입니다.':'XLSX created. All cells are stored as text.';
-}catch(e){if(run===seq)s.textContent=e.message}});
+const data=file?new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()):pasted;if(run!==seq)return;result=build(data);out.textContent=(ko?'행: ':'Rows: ')+result.rows+' / '+(ko?'셀: ':'Cells: ')+result.cells;dl.disabled=false;s.textContent=ko?'XLSX 생성 완료. 모든 셀은 텍스트입니다.':'XLSX created. All cells are stored as text.';document.dispatchEvent(new Event('toolbox:complete'));
+}catch(e){if(run===seq)s.textContent=ko?(/[가-힣]/.test(e.message)?e.message:'UTF-8 CSV 파일(4 MB 이하)의 따옴표, 행·열 수와 셀 길이를 확인하세요.'):e.message}});
 dl.addEventListener('click',()=>{if(!result)return;const url=URL.createObjectURL(new Blob([result.bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));const a=document.createElement('a');a.href=url;a.download='converted-data.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 }
 

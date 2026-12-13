@@ -106,8 +106,32 @@ async function worker(){
      if(data.unnamed.length)row.warnings.push('potentially unnamed controls: accessible names require manual review');
      const u=new URL(url),slug=u.pathname.split('/').filter(Boolean).at(-1);
      if(/\/tools\/[^/]+\/$/.test(u.pathname)){
+       const en=u.pathname.startsWith('/en/');
+       assert.equal(await page.locator('nav.ab-nav a').first().getAttribute('href'),origin+(en?'/en/':'/'));
        if(completionTools.has(slug)){
          await verifyCompletion(page);row.functional='pass';
+       }else if(['csv-column-extractor','csv-empty-row-remover','srt-sdh-cleaner','vtt-cleaner','jsonl-validator'].includes(slug)){
+         const source=page.locator('#source'), run=page.locator('#run');
+         await run.click();
+         assert.match(await page.locator('#status').innerText(),en?/Error:/:/오류:/);
+         assert.ok(await page.locator('#download').isDisabled());
+         const sample=slug.startsWith('csv')?'a,b\n,\n1,2':slug==='jsonl-validator'?'{"a":1}':slug==='vtt-cleaner'?'WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nHello':'1\n00:00:00,000 --> 00:00:01,000\nHello';
+         await source.fill(sample);await run.click();
+         assert.ok(await page.locator('#output').inputValue());
+         assert.ok(await page.locator('#download').isEnabled());
+         if(slug==='csv-column-extractor')await page.locator('#columns input').first().uncheck();
+         else await source.fill('');
+         assert.ok(await page.locator('#download').isDisabled());
+         assert.equal(await page.locator('#output').inputValue(),'');
+         row.functional='pass';
+       }else if(slug==='spreadsheet-keyed-row-compare'){
+         await page.locator('#before').fill('id\tname\n1\tA');
+         await page.locator('#after').fill('id\tname\n1\tB');
+         await page.locator('#toolForm button[type=submit]').click();
+         assert.ok(await page.locator('#out').innerText());
+         await page.locator('#after').fill('');
+         assert.equal(await page.locator('#out').innerText(),'');
+         row.functional='pass';
        }else if(slug==='url-component-codec'){
          await page.locator('#qualityExample').click();await page.locator('#encodeAction').click();
          assert.equal(await page.locator('#result').textContent(),'%ED%95%9C%EA%B8%80%20a%2Bb%26c');await page.locator('#useResult').click();await page.locator('#decodeAction').click();assert.equal(await page.locator('#result').textContent(),'한글 a+b&c');
@@ -116,6 +140,9 @@ async function worker(){
          await page.locator('#qualityExample').click();await page.locator('#toolForm button[type=submit]').click();assert.match(await page.locator('#out').innerText(),/(영업일|Business days): 4/);row.functional='pass';
        }else if(slug==='reading-time-calculator'){
          await page.locator('#qualityExample').click();await page.locator('#calc button').first().click();assert.match(await page.locator('#result').innerText(),/2(?:시간| h) 30(?:분| min)/);
+         await page.locator('#calc [name=a]').fill('-1');
+         await page.locator('#calc button').first().click();
+         assert.match(await page.locator('.ab-error').innerText(),en?/Minimum/:/최솟값/);
          await page.locator('#calc [name=b]').fill('');assert.equal(await page.locator('#result').innerText(),'');row.functional='pass';
        }else row.functional='not exercised: requires tool-specific fixture';
      }

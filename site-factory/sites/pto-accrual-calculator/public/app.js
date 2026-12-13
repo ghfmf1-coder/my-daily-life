@@ -15,6 +15,7 @@ function compute(v,lang='en'){
 if(typeof module!=='undefined')module.exports={compute};
 if(typeof document!=='undefined'){
  const ko=document.documentElement.lang==='ko',form=document.getElementById('toolForm'),out=document.getElementById('out'),status=document.getElementById('status');
- form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{let rows=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en');out.textContent=rows.map(([k,x])=>k+': '+new Intl.NumberFormat(ko?'ko-KR':'en-US',{maximumFractionDigits:2}).format(x)).join('\n');status.textContent=rows[3][1]<0?(ko?'잔여 시간이 부족합니다. 회사 규정을 확인하세요.':'Negative balance: verify the employer policy.'):(ko?'계산 완료. 공식 휴가대장과 대조하세요.':'Calculated. Reconcile against the official leave ledger.');}catch{status.textContent=ko?'필수 항목과 숫자 범위를 확인하세요.':'Check required fields and numeric ranges.';}});
- form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
+ form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{let rows=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en');out.textContent=rows.map(([k,x])=>k+': '+new Intl.NumberFormat(ko?'ko-KR':'en-US',{maximumFractionDigits:2}).format(x)).join('\n');status.textContent=rows[3][1]<0?(ko?'잔여 시간이 부족합니다. 회사 규정을 확인하세요.':'Negative balance: verify the employer policy.'):(ko?'계산 완료. 공식 휴가대장과 대조하세요.':'Calculated. Reconcile against the official leave ledger.');document.dispatchEvent(new Event('toolbox:complete'));}catch{status.textContent=ko?'필수 항목과 숫자 범위를 확인하세요.':'Check required fields and numeric ranges.';}});
+ form.addEventListener('input',()=>{out.textContent='';status.textContent=''});
+form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
 }

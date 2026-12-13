@@ -15,6 +15,7 @@ if(typeof module!=='undefined')module.exports={format,assess};
 if(typeof document!=='undefined'){
 const ko=document.documentElement.lang==='ko',f=document.getElementById('toolForm'),out=document.getElementById('out'),s=document.getElementById('status');let seq=0;
 function clear(){seq++;out.textContent='';s.textContent='';}
+f.addEventListener('input',clear);
 f.addEventListener('reset',clear);
 f.addEventListener('submit',async e=>{e.preventDefault();clear();const run=seq;
 try{const file=document.getElementById('photo').files[0];if(!file||file.size>12000000)throw Error(ko?'12 MB 이하 파일만 검사할 수 있습니다.':'Choose a file no larger than 12 MB.');
@@ -22,7 +23,7 @@ const type=format(new Uint8Array(await file.slice(0,64).arrayBuffer()));let widt
 if(type!=='unknown'){let url=URL.createObjectURL(file);try{const im=new Image();im.src=url;await im.decode();width=im.naturalWidth;height=im.naturalHeight;decoded=width>0&&height>0;}catch{}finally{URL.revokeObjectURL(url);}}
 if(seq!==run)return;const v=assess({type,size:file.size,width,height,decoded},ko?'ko':'en'),yes=x=>x?(ko?'조건 충족':'Meets check'):(ko?'조건 미충족 또는 확인 불가':'Fails or unverified');
 out.textContent=[(ko?'감지된 형식: ':'Detected format: ')+type+' — '+yes(v.type),(ko?'파일 크기: ':'File size: ')+file.size+' bytes — '+yes(v.size),(ko?'디코딩: ':'Decode: ')+yes(v.decoded),(ko?'픽셀 크기: ':'Pixel dimensions: ')+(decoded?width+' × '+height:(ko?'확인 불가':'Unavailable'))+(ko?' — '+yes(v.dimensions):''),ko?'얼굴 크기·배경·촬영일·보정 여부는 확인하지 않습니다.':'Face framing, background, photo age and edits are not checked.'].join('\n');
-s.textContent=ko?'파일 항목만 검사했습니다. 외교부 공식 검사와 심사를 이용하세요.':'File checks only. Use the official renewal photo tool and review.';
+s.textContent=ko?'파일 항목만 검사했습니다. 외교부 공식 검사와 심사를 이용하세요.':'File checks only. Use the official renewal photo tool and review.';document.dispatchEvent(new Event('toolbox:complete'));
 }catch(e){if(seq===run)s.textContent=e.message;}});
 }
 

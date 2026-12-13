@@ -1,3 +1,9 @@
+# 2026-12-13 09:49 KST 아브레다 검수 후속 조치
+
+- [도구 공통 메뉴 및 가이드 연결](../site-factory/scripts/hub_review.py)을 운영 허브에만 적용. 한영 도구 272개, 가이드 66개에 관련 도구 추가, 전체 사이트맵 562개 주소 보존. 검색 설명 중복을 빌드에서 제거. 지역별 내용이 다른 글은 대응 번역 링크가 있을 때만 본문 간 이동.
+- [모바일 검사](../site-factory/tests/abreda-mobile-quality.mjs) 로컬 Chromium 320px 및 390px에서 각각 562개 구조 검사와 62개 기능 검사 통과. 외부 리소스 제외. 실기기 및 [배포 결과](https://github.com/ghfmf1-coder/my-daily-life/actions/workflows/toolbox-pages.yml)는 별도 확인.
+- [선택적 통계](../site-factory/scripts/ga4-consent.js) 동의한 경우에만 guide_tool_click과 최초 조작 tool_start 추가, tool_complete는 성공 분기에서만 발행. 완료 신호 구현 84종. 미계측 도구 이용을 실패로 해석하지 않음. 실제 GA4 수신, 검색 및 매출 변화 미확인.
+
 # 2026-12-12 15:05 KST 검색 유입 도구 후속 확인
 
 - [운영 점검](https://github.com/ghfmf1-coder/my-daily-life/actions/runs/48938588908)에서 사이트 115개와 브라우저 10건 통과. GA4 디버그 요청 수신 확인은 개별 도구 전체의 완료 이벤트를 보증하지 않음.
