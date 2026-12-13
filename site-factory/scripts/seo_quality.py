@@ -96,3 +96,5 @@ def improve_hub(out):
     xml=re.sub(r'<loc>([^<]+)</loc>\s*(?:<lastmod>[^<]+</lastmod>\s*)?</url>',mark,xml)
     ET.fromstring(xml)
     sitemap.write_text(xml,encoding='utf-8')
+    from hub_review import improve
+    improve(out)

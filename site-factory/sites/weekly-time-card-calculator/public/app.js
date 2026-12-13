@@ -20,7 +20,8 @@ return {total,over:Math.max(0,total-2400),text:[ko?'근무 시작일 기준 합�
 if(typeof module!=='undefined')module.exports={compute};
 if(typeof document!=='undefined'){
 const ko=document.documentElement.lang==='ko',form=document.getElementById('toolForm'),out=document.getElementById('out'),status=document.getElementById('status');
-form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en').text;status.textContent=ko?'처리 완료. 입력 기준과 대조하세요.':'Calculated. Verify against your source records.'}catch(e){status.textContent=(ko?'처리 실패: ':'Unable to process: ')+e.message}});
+form.addEventListener('submit',e=>{e.preventDefault();out.textContent='';status.textContent='';try{out.textContent=compute(Object.fromEntries(new FormData(form)),ko?'ko':'en').text;status.textContent=ko?'처리 완료. 입력 기준과 대조하세요.':'Calculated. Verify against your source records.';document.dispatchEvent(new Event('toolbox:complete'));}catch(e){status.textContent=ko?(/[가-힣]/.test(e.message)?e.message:'근무일과 시각을 확인하세요. 한 번에 1~100건을 입력할 수 있습니다.'):'Unable to process: '+e.message}});
+form.addEventListener('input',()=>{out.textContent='';status.textContent=''});
 form.addEventListener('reset',()=>{out.textContent='';status.textContent=''});
 }
 

@@ -143,10 +143,15 @@ if not a.site and changed and any(n.startswith('site-factory/sites/vtt-cleaner/p
 # Aggregated site changes only. A standalone site or a shared factory edit
 # must still go through normal target selection.
 hub_files = {'docs/CURRENT-STATE.md', 'site-factory/scripts/targets.py',
+             'site-factory/scripts/hub_review.py', 'site-factory/scripts/ab-tools.css',
+             'site-factory/scripts/seo_quality.py', 'site-factory/sites/toolbox-hub/public/privacy.html',
+             'site-factory/sites/toolbox-hub/public/en/privacy.html',
+             'site-factory/scripts/ab-tools.js', 'site-factory/tests/test_hub_review.py',
              'site-factory/scripts/hub_domains.py', 'site-factory/scripts/ga4-consent.js',
              'site-factory/tests/test_ga4_consent.js', 'site-factory/tests/test_hub_search.py',
              'site-factory/tests/abreda-mobile-quality.mjs', 'site-factory/tests/test_calculator_boundaries.py'}
 if not a.site and ('site-factory/scripts/hub_domains.py' in changed or
+                   'site-factory/scripts/hub_review.py' in changed or
                    ('site-factory/tests/abreda-mobile-quality.mjs' in changed and
                     any(n.startswith('site-factory/sites/') for n in changed))) and all(
     n in hub_files or n.startswith('site-factory/content/blog/') or

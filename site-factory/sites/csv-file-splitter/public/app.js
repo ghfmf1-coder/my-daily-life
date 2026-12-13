@@ -36,6 +36,7 @@ if(typeof document!=='undefined'){
   const base=file.name.replace(/\.csv$/i,'').replace(/[^a-zA-Z0-9가-힣_-]/g,'_').slice(0,80)||'split';
   data.files.forEach((part,i)=>{const url=URL.createObjectURL(new Blob([part.text],{type:'text/csv;charset=utf-8'}));urls.push(url);const a=document.createElement('a');a.href=url;a.download=base+'-part-'+String(i+1).padStart(3,'0')+'.csv';a.textContent=a.download+' ('+part.count+(ko?'행)':' rows)');a.style.display='block';a.style.padding='10px';downloads.append(a);});
   status.textContent=ko?'각 파일을 선택해 다운로드하세요.':'Download each part using the links.';
- }catch(err){if(run===seq){clear();status.textContent=(ko?'실패: UTF-8 CSV, 동일 열 수, 올바른 따옴표, 최대 20 MB 및 200개 분할 제한을 확인하세요.':'Failed: check UTF-8 encoding, consistent columns, valid quotes, 20 MB file size and 200-part limit.');}}});
+;document.dispatchEvent(new Event('toolbox:complete')); }catch(err){if(run===seq){clear();status.textContent=(ko?'실패: UTF-8 CSV, 동일 열 수, 올바른 따옴표, 최대 20 MB 및 200개 분할 제한을 확인하세요.':'Failed: check UTF-8 encoding, consistent columns, valid quotes, 20 MB file size and 200-part limit.');}}});
+ form.addEventListener('input',()=>{seq++;clear()});
  form.addEventListener('reset',()=>{seq++;clear()});window.addEventListener('pagehide',clear);
 }
