@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T22:33:14.674109+00:00",
+  "checkedAt": "2026-12-18T05:29:52.512677+00:00",
   "limitations": [
     "IndexNow is not Search Advisor console registration or sitemap submission.",
     "No indexing guarantee.",
@@ -17,6 +17,17 @@
       "publication": "canonical_alias",
       "sitemapSubmission": "not_submitted",
       "url": "https://tb-card-grading-lab.pages.dev/"
+    },
+    {
+      "canonicalTarget": "https://stl-print-check.abreda.com/",
+      "consoleStatus": "not_registered",
+      "indexNow": {
+        "status": "canonical_alias"
+      },
+      "indexing": "unknown",
+      "publication": "canonical_alias",
+      "sitemapSubmission": "not_submitted",
+      "url": "https://tb-stl-print-check.pages.dev/"
     },
     {
       "canonicalTarget": "https://watch-inspection-lab.abreda.com/",
@@ -135,5 +146,5 @@
       "url": "https://watch-inspection-lab.abreda.com/"
     }
   ],
-  "sourceCommit": "ad657bebcf18087cba8041711c1fcbb3eba6c555"
+  "sourceCommit": "bb2b779992a2806df488603c236b57d83ae28931"
 }
